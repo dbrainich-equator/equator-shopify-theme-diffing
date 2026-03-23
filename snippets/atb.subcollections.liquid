@@ -1,0 +1,164 @@
+{% comment %}
+ATB-SCHEMA{
+  "name": "Subcollections",
+  "templates": [
+    "collection"
+  ],
+  "id": "subcollections",
+  "banner": "",
+  "icon": "",
+  "tags": "",
+  "description": "",
+  "class": "",
+  "settings": [
+    {
+      "type": "text",
+      "id": "section_id",
+      "label": "Section ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": ""
+    },
+    {
+      "type": "paragraph",
+      "content": "Create a [navigation list](/admin/menus) with the same name as this collection and link to other collections. If there is no navigation, collections from section settings will be displayed.",
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "atb_section_heading",
+      "label": "Heading",
+      "info": "By default: Shop by category"
+    },
+    {
+      "type": "wysiwyg",
+      "id": "atb_section_text",
+      "label": "Text",
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "blocks",
+      "label": "Block ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": "",
+      "repeatable": "Collection"
+    },
+    {
+      "type": "collection",
+      "id": "block_collection",
+      "label": "Collection",
+      "repeatable": "Collection",
+      "info": ""
+    }
+  ],
+  "warnings": []
+}ATB-SCHEMA
+{% endcomment %}
+
+
+{%- include 'atb-render' field:'section_id' -%}
+{%- assign section_id = val -%}
+{%- include 'atb-render' field:'undefined' -%}
+{%- assign undefined = val -%}
+{%- include 'atb-render' field:'atb_section_heading' -%}
+{%- assign atb_section_heading = val -%}
+{%- include 'atb-render' field:'atb_section_text' -%}
+{%- assign atb_section_text = val -%}
+{%- include 'atb-render' field:'blocks' -%}
+{%- assign blocks = val -%}
+{%- include 'atb-render' field:'block_collection' -%}
+{%- assign block_collection = val -%}
+{%- assign no_image = images['no_image_comparison'] -%}
+
+<section id="shopify-section-{{section_id}}" class="shopify-section ">
+{%- unless collection.metafields.custom.hide_subcollections_section -%}
+  {%- assign section_heading = atb_section_heading | default: 'Shop by category' -%}
+  {%- assign section_text = atb_section_text -%}
+  {%- assign collection_list = section.blocks | where: "type", "collection" -%}
+  {%- assign collection_title_handleize = collection.title | handleize -%}
+  {%- assign sub_collections = linklists[collection_title_handleize].links -%}
+  
+  {%- capture collections_html -%}
+    {%- if sub_collections != blank -%}
+      {%- for sublink in sub_collections -%}
+        {%- if sublink.type != 'collection_link' or sublink.object.handle == blank -%}
+          {%- continue -%}
+        {%- endif -%}
+      
+        {%- assign sub_collection_handle = sublink.object.handle -%}
+        {%- assign sub_collection_handle_separator = sub_collection_handle | append: ',' | prepend: ',' -%}
+        {%- assign sub_collection = collections[sub_collection_handle] -%}
+      
+        {%- if sublink.object.handle contains sub_collection_handle_separator or sub_collection.products.size == 0 -%}
+          {%- continue -%}
+        {%- endif -%}
+ 
+        <li class="image-list__item" data-slide="{{ froloop.index }}">
+          <a href="{{ collection.url }}">
+            {%- if sub_collection.image != blank -%}
+              <div class="image-list__image-wrapper">
+                <div class="image-list__image image_bg lazyload"
+                     aria-label="{{ sub_collection.image.alt | default: sub_collection.title }}"
+                     data-aos="img-in"
+                     data-aos-duration="800"
+                     data-aos-easing="ease-out-quart"
+                     data-bgset="{% render 'bgset', image: sub_collection.image %}">&nbsp;</div>
+              </div>
+            {%- endif -%}
+            <p class="image-list__item-text {% if sub_collection.title == collection.title %}active{% endif %}">{{ sub_collection.title }}</p>
+          </a>
+        </li>
+      {%- endfor -%}
+    {%- else -%}
+      {%- for block in collection_list -%}
+        {%- assign sub_collection = block_collection[forloop.index0] -%}
+        
+        {%- if sub_collection != blank and sub_collection.products.size > 0 -%}
+          <li class="image-list__item" data-slide="{{ blocks[forloop.index0] }}">
+            <a href="{{ sub_collection.url }}">
+              {%- if sub_collection.image != blank -%}
+                <div class="image-list__image-wrapper">
+                  <div class="image-list__image image_bg lazyload"
+                       aria-label="{{ sub_collection.image.alt | default: sub_collection.title }}"
+                       data-aos="img-in"
+                       data-aos-duration="800"
+                       data-aos-easing="ease-out-quart"
+                       data-bgset="{% render 'bgset', image: sub_collection.image %}">&nbsp;</div>
+                </div>
+              {%- endif -%}
+              <p class="image-list__item-text {% if sub_collection.title == collection.title %}active{% endif %}">{{ sub_collection.title }}</p>
+            </a>
+          </li>
+        {%- endif -%}
+      {%- endfor -%}
+    {%- endif -%}
+  {%- endcapture -%}
+  
+  {%- if collections_html != blank -%}
+    <section class="image-list" data-section-id="{{ section_id }}" data-section-type="slideshow">
+      <div class="image-list__inner">
+        {%- if section_heading != blank -%}
+          <h2 class="h2 image-list__heading">{{ section_heading }}</h2>
+        {%- endif -%}
+        
+        {%- if section_text != blank -%}
+          <p class="image-list__text">{{ section_text }}</p>
+        {%- endif -%}
+  
+          <ul class="image-list__list unstyled hide-scrollbar slider--mobile-only flickity-button-circle"
+            {% if blocks.size > 2 %} data-slider="{{ section_id }}" {% endif %}
+              data-arrows="true"
+              data-adaptive-height="false"
+              data-dots="hidden"
+              data-watch-css="true"
+              data-cell-align="left">
+            
+            {{ collections_html }}
+          </ul>
+      </div>
+    </section>
+  {%- endif -%}
+{%- endunless -%}
+
+
+</section>

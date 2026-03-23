@@ -1,0 +1,109 @@
+{% comment %}
+ATB-SCHEMA{
+  "name": "Store Locator",
+  "id": "store-locator",
+  "banner": "",
+  "icon": "",
+  "tags": "",
+  "description": "",
+  "class": "",
+  "settings": [
+    {
+      "type": "text",
+      "id": "section_id",
+      "label": "Section ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": ""
+    },
+    {
+      "type": "liquid",
+      "id": "atb_custom_liquid",
+      "label": "App snippet",
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "atb_heading",
+      "label": "Heading",
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "atb_locations_number",
+      "label": "Number of locations",
+      "info": "For display dynamic value use this format: [dynamic_value] locations. (Dynamic value works only in Chrome browser)"
+    }
+  ],
+  "warnings": []
+}ATB-SCHEMA
+{% endcomment %}
+
+
+{%- include 'atb-render' field:'section_id' -%}
+{%- assign section_id = val -%}
+{%- include 'atb-render' field:'atb_custom_liquid' -%}
+{%- assign atb_custom_liquid = val -%}
+{%- include 'atb-render' field:'atb_heading' -%}
+{%- assign atb_heading = val -%}
+{%- include 'atb-render' field:'atb_locations_number' -%}
+{%- assign atb_locations_number = val -%}
+{%- assign no_image = images['no_image_comparison'] -%}
+
+<section id="shopify-section-{{section_id}}" class="shopify-section ">
+{%- assign custom_liquid = atb_custom_liquid -%}
+{%- assign heading = atb_heading -%}
+{%- assign locations_number = atb_locations_number -%}
+{%- assign dynamic_value = false -%}
+
+{%- if locations_number contains '[dynamic_value]' -%}
+  {%- assign dynamic_value  = true -%}
+{%- endif -%}
+
+{%- if custom_liquid != blank -%}
+  <section class="custom-liquid custom-liquid--spacing store-locator-{{ section_id }}">
+
+    {%- if heading != blank -%}
+      <h2 class="h2 custom-liquid__heading">{{ heading }}</h2>
+    {%- endif -%}
+    
+    {%- if locations_number != blank -%}
+      <p class="custom-liquid__text store-locator-quantity">
+        {%- if dynamic_value -%}
+          <span class="store-locator__dynamic-value"></span>
+        {%- endif -%}
+        {{ locations_number | remove: '[dynamic_value]' }}
+      </p>
+    {%- endif -%}
+    <div class="custom-liquid__liquid">
+      {{ atb_custom_liquid }}
+    </div>
+  </section>
+  
+  {%- if dynamic_value -%}
+    <script>
+      (function numberOfLocations() {
+        const isChrome = /Chrome/.test(navigator.userAgent) && /Google Inc/.test(navigator.vendor);
+        const elementToObserve = document.querySelector('.store-locator-{{ section_id }}');
+        const storesQuantity = elementToObserve.querySelector('.store-locator__dynamic-value');
+        const locatorMessage = elementToObserve.querySelector('.store-locator-quantity');
+     
+        if (isChrome) {
+          const observer = new MutationObserver(function() {
+            const locations = elementToObserve.querySelectorAll('.stockist-list-result');
+            if (locations && storesQuantity) {
+              storesQuantity.textContent = locations.length.toString();
+            }
+          });
+
+          observer.observe(elementToObserve, {subtree: true, childList: true});
+        } else {
+          locatorMessage.classList.add('hide');
+        }
+      })()
+    </script>
+  {%- endif -%}
+ 
+{%- endif -%}
+
+
+</section>

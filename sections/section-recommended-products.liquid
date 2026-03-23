@@ -1,0 +1,57 @@
+{%- assign related_products = collections[section.settings.default_collection].products -%}
+{%- assign product_list = section.settings.product_list -%}
+{%- assign heading = section.settings.heading -%}
+{%- assign current_product_id = product.id -%}
+
+{% if related_products.size > 0 %}
+  {%- assign arr_list_products = related_products -%}
+{% else %}
+  {%- assign arr_list_products = product_list -%}
+{% endif %}
+
+{%- if arr_list_products.count > 0 -%}
+  <section class="products-related" data-section-id="{{ section.id }}" data-section-type="slideshow">
+    {%- if heading != blank -%}
+      <h2 class="products-related__heading">{{ heading }}</h2>
+    {%- endif -%}
+  
+    <ul class="products-related__grid unstyled slider--mobile-only flickity-button-circle" data-slider="{{ section.id }}" data-arrows="true" data-dots="hidden" data-watch-css="true" data-cell-align="left">
+      {%- for product in arr_list_products limit: 6 -%}
+        <li class="products-related__item" data-slide="{{ product.id }}">
+          {%- render 'product-card', product: product, index: forloop.index -%}
+        </li>
+      {%- endfor -%}
+    </ul>
+  </section>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Recommended products",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "shop the kit"
+    },
+    {
+      "type": "collection",
+      "id": "default_collection",
+      "label": "Default collection"
+    },
+    {
+      "type": "product_list",
+      "id": "product_list",
+      "label": "Products",
+      "limit": 6
+    }
+  ],
+  "presets": [
+    {
+      "category": "Recommended Products",
+      "name":"Recommended products"
+    }
+  ]
+}
+{% endschema %}

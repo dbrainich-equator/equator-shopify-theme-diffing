@@ -1,0 +1,465 @@
+<!doctype html>
+<html class="no-js no-touch supports-no-cookies" lang="{{ request.locale.iso_code }}">
+<!--Lane Pilot-->
+<script>
+  window.LANE_MERCHANT_ID = 'add20ea3-75b6-42b8-8281-90c7a1e89c8a';
+  window.LANE_API_HOST = 'https://app.getonlane.com';
+</script>
+<script src="https://app.getonlane.com/lane-attribution.js" defer></script>
+<!--End Lane Pilot-->
+  <head>
+<!-- Start of Shoplift scripts -->
+{% render 'shoplift' %}
+<!-- End of Shoplift scripts -->
+
+<!--START Digioh Low Impact Javascript-->
+<script async type='text/javascript' src='https://www.lightboxcdn.com/vendor/a509aeed-6a70-4cb4-9125-554da1e571cc/lightbox_speed.js'></script>
+<!--END Digioh Low Impact Javascript-->
+    <!-- Google Tag Manager -->
+    <script>
+      (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-5ND9NB9');
+    </script>
+    <!-- End Google Tag Manager -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0">
+    <meta name="theme-color" content="{{ settings.accent_secondary }}">
+    <link rel="canonical" href="{{ canonical_url }}">
+
+    <!-- ============================= Aidaptive ====================================== -->
+    <script>
+      window.JarvisMLOptions = { currencies: { USD: { showZeroCents: true } } };
+    </script>
+    <script async src="https://cdn.jarvisml.com/jarvisml-sdk.min.js?vertical=shopify"></script>
+    {{ 'aidaptive-styles.css' | asset_url | stylesheet_tag }}
+
+    <!-- ======================= Broadcast Theme V3.1.0 ========================= -->
+
+    <link rel="preconnect" href="https://cdn.shopify.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.shopify.com" crossorigin>
+    <link rel="preconnect" href="https://monorail-edge.shopifysvc.com" crossorigin>
+
+    <link rel="preload" href="{{ 'lazysizes.js' | asset_url }}" as="script">
+    <link rel="preload" href="{{ 'vendor.js' | asset_url }}" as="script">
+    <link rel="preload" href="{{ 'theme.dev.js' | asset_url }}" as="script">
+    <link rel="preload" href="{{ 'theme.dev.css' | asset_url }}" as="style">
+
+    {% if settings.favicon %}
+      <link rel="shortcut icon" href="{{ settings.favicon | img_url: '32x32' }}" type="image/png">
+    {% endif %}
+
+    <!-- Title and description ================================================ -->
+    {% capture seo_title %}
+    {% assign title_content = page_title %}
+    {% if template == 'password' %}
+      {% assign title_content = shop.name %}
+    {%- endif -%}
+    {{ title_content }}
+    {% if current_tags %}
+      {%- assign meta_tags = current_tags | join: ', ' %} &ndash; {{ 'general.meta.tags' | t: tags: meta_tags -}}
+    {% endif %}
+    {% if current_page != 1 %}
+      &ndash; {{ 'general.meta.page' | t: page: current_page }}
+    {% endif %}
+    {% unless page_title contains shop.name %}
+      &ndash; {{ shop.name }}
+    {% endunless %}
+  {% endcapture %}
+    <title>{{ seo_title }}</title>
+
+    {% if page_description %}
+      <meta name="description" content="{{ page_description | escape }}">
+    {% else %}
+      <meta name="description" content="{{ shop.description | escape }}">
+    {% endif %}
+
+    {% render 'social-meta' %}
+
+    <!-- CSS ================================================================== -->
+
+    {{ 'font-settings.css' | asset_url | stylesheet_tag }}
+
+    {% render 'css-variables' %}
+
+    {{ 'theme.dev.css' | asset_url | stylesheet_tag }}
+
+    <script>
+    if (window.navigator.userAgent.indexOf('MSIE ') > 0 || window.navigator.userAgent.indexOf('Trident/') > 0) {
+      document.documentElement.className = document.documentElement.className + ' ie';
+
+      var scripts = document.getElementsByTagName('script')[0];
+      var polyfill = document.createElement("script");
+      polyfill.defer = true;
+      polyfill.src = "{{ 'ie11.js' | asset_url }}";
+
+      scripts.parentNode.insertBefore(polyfill, scripts);
+    } else {
+      document.documentElement.className = document.documentElement.className.replace('no-js', 'js');
+    }
+
+    window.lazySizesConfig = window.lazySizesConfig || {};
+    window.lazySizesConfig.preloadAfterLoad = true;
+
+    {% assign swatch_translation = 'general.swatches.color' | t %}
+    {% assign swatch_labels = swatch_translation | append: ',' | split: ',' %}
+
+    {% assign show_first_swatch = false %}
+
+    {% if settings.show_first_swatch and settings.quickview_enable == false %}
+      {% assign show_first_swatch = true %}
+    {% endif %}
+
+    let root = '{{ routes.root_url }}';
+    if (root[root.length - 1] !== '/') {
+      root = `${root}/`;
+    }
+
+    window.theme = {
+      routes: {
+        root: root,
+        cart: '{{ routes.cart_url }}',
+        cart_add_url: '{{ routes.cart_add_url }}',
+        product_recommendations_url: '{{ routes.product_recommendations_url }}',
+        search_url: '{{ routes.search_url }}'
+      },
+      assets: {
+        photoswipe: '{{ "photoswipe.js" | asset_url }}',
+        smoothscroll: '{{ "smoothscroll.js" | asset_url }}',
+        swatches: '{{ "swatches.json" | asset_url }}',
+        base: "{{ 'nothing.jpg' | asset_url | split: 'nothing.jpg' | first }}",
+        no_image: "{{ image | img_url: '1024x' }}",
+      },
+      strings: {
+        addToCart: {{ 'products.product.add_to_cart' | t | json }},
+        soldOut: {{ 'products.product.sold_out' | t | json }},
+        from: {{ 'products.general.from' | t | json }},
+        preOrder: {{ 'products.product.pre_order' | t | json }},
+        unavailable: {{ 'products.product.unavailable' | t | json }},
+        unitPrice: {{ 'products.product.unit_price_label' | t | json }},
+        unitPriceSeparator: {{ 'general.accessibility.unit_price_separator' | t | json }},
+        resultsFor: {{ 'general.search.results_for' | t | json }},
+        noResultsFor: {{ 'general.search.no_results_for' | t | json }},
+        shippingCalcSubmitButton: {{ 'cart.shipping_calculator.calculate_shipping' | t | json }},
+        shippingCalcSubmitButtonDisabled: {{ 'cart.shipping_calculator.calculating' | t | json }},
+        selectValue: {{ 'products.product.select_value' | t | json }},
+        oneColor: {{ 'collections.general.colors_with_count.one' | t | json }},
+        otherColor: {{ 'collections.general.colors_with_count.other' | t | json }},
+        upsellAddToCart: {{ 'products.general.upsell_add_to_cart' | t | json }},
+        free: {{ 'general.money.free' | t | json }}
+      },
+      customerLoggedIn: {% if customer %}true{% else %}false{% endif %},
+      moneyWithCurrencyFormat: {{ shop.money_with_currency_format | json }},
+      moneyFormat: {{ shop.money_format | json }},
+      cartDrawerEnabled: {{- settings.enable_cart_dropdown | json -}},
+      enableQuickAdd: {{ settings.quickview_enable | json }},
+      swatchLabels: {{ swatch_labels | json }},
+      showFirstSwatch: {{ show_first_swatch | json }},
+      transparentHeader: false,
+      info: {
+        name: 'broadcast'
+      },
+      version: '3.1.0'
+    };
+    </script>
+
+    <!-- AMP UPSELL EDITS - START -->
+    <style>
+      .amp-cart__cart-line-title {
+        --font-size: var(--amp-cart-header-font-size, 14px);
+        padding: 0 30px 0 0;
+        text-transform: capitalize;
+      }
+      .amp-cart__upsell-item-title {
+        --font-size: var(--amp-cart-upsell-item-title-font-size, 14px);
+        text-transform: capitalize;
+      }
+      .amp-cart__upsell-item-button {
+        line-height: 16px;
+        white-space: nowrap;
+        font-size: 12px;
+        padding: 5px;
+      }
+      .amp-cart__discount-box-button {
+        font-size: 16px;
+      }
+      .amp-cart__footer-checkout-button {
+        font-size: 16px;
+        padding: 10px 15px;
+      }
+      /************* ***********************/
+    
+      .amp-cart__header-title,
+      .amp-cart__cart-line-title,
+      .amp-cart__upsell-item-title {
+        font-size: 14px !important
+      }
+      .amp-cart__upsell-item.false,
+      .amp-cart__footer,
+      .amp-cart__rewards {
+        background: #fff !important;
+      }
+      .amp-button.amp-cart__upsell-item-button.false {
+        padding-inline: 30px;
+      }
+      .amp-cart__footer-checkout-button.false,
+      .amp-button.amp-cart__upsell-item-button.false,
+      .amp-button.amp-cart__discount-box-button.false {
+        border-radius: 0px !important;
+      }
+      .amp-cart__rewards-progress-bar-tier-marker {
+        height: 5px;
+      }
+      .amp-cart__rewards-progress-bar-indicator {
+        height: 6px !important;
+      }
+      .amp-button.amp-cart__cart-line-upgrade-to-subscription-button.false {
+        background: rgb(255, 255, 255) !important;
+        border: 1px solid rgb(237, 28, 36) !important;
+        color: rgb(237, 28, 36) !important;
+      }
+      .amp-cart-drawer .amp-cart__cart-lines .amp-cart__cart-line .amp-cart__cart-line-upgrade-to-subscription-select select {
+        appearance: auto;
+      }
+      .amp-cart-drawer .amp-cart__footer {
+        position: sticky;
+        bottom: 0;
+        border-top: 1px solid #d9d9d9;
+      }
+      .amp-cart-drawer .amp-cart__variant-selector .amp-button.amp-cart__variant-selector-button {
+        background-color: rgb(237, 28, 36);
+      }
+      @media only screen and (min-width: 600px) {
+        .amp-cart-drawer__inner {
+          width: 500px !important;
+        }
+      }
+      @media only screen and (max-width: 600px) {
+        .ecocart-container,
+        .amp-cart__footer-row:nth-child(2) {
+          display: none !important;
+        }
+      }
+      .amp-cart__upsell-item-image,
+      .amp-cart__cart-line-image {
+        object-fit: contain !important;
+      }
+      .amp-cart__discount-box-title::after {
+          content: "(Shipping discounts must be added at checkout)";
+          display: block;
+          font-weight: 400;
+          padding-top: 10px;
+          font-size: 10px;
+      }
+      .amp-cart__discount-box-error {
+        visibility: hidden;
+      }
+      .amp-cart__discount-box-error::before{
+         content: "Oops! This code can't be applied.";
+         color: red;
+         visibility: visible;
+      }
+    </style>
+    <script>
+      function ampAddEcoWidget () {
+        const widget = `<eco-widget id="dc0" widget="eyJwYWdlVHlwZSI6ImluX3N0b3JlIiwidmlzaWJsZSI6dHJ1ZSwic2VsZWN0TXVsdGlwbGUiOmZhbHNlLCJ3aWRnZXRLZXkiOiJkZWZhdWx0Iiwic2VsZWN0b3IiOiIucmVidXktY2FydF9fZmx5b3V0LXN1YnRvdGFsIiwicGxhY2VtZW50IjoiYmVmb3JlIiwicGF0aG5hbWUiOiIiLCJ0ZW1wbGF0ZSI6ImNoZWNrb3V0X3dpZGdldCIsIm5hbWUiOiJTaWRlIENhcnQiLCJlbGVtZW50cyI6eyJjb250YWluZXIiOnsic3R5bGVzIjp7Im1hcmdpbiI6IjBweCAwcHggMTBweCAwcHgifX0sImN0YSI6eyJzdHlsZXMiOnsiY29sb3IiOiIjZmZmIn19LCJoZWFkZXIiOnsidGV4dCI6eyJlbiI6IiJ9fSwic3ViSGVhZGVyIjp7ImRpc2FibGUiOnRydWV9fSwiaWQiOiIwIn0=" style="display: block; visibility: visible; z-index: 5; position: relative; outline: none;"></eco-widget>`;
+        let htmlObject = document.createElement('div');
+        htmlObject.classList.add('ecocart-container');
+        htmlObject.innerHTML = widget;
+        const ampCartCheckout = document.querySelector('.amp-cart-drawer .amp-cart__footer');
+        if (ampCartCheckout) {
+          ampCartCheckout.prepend(htmlObject);
+        }
+      }
+      
+      function ampResetAtcBtns () {
+        document.querySelectorAll('button[name="add"]').forEach(el => el.disabled = false);
+      }
+      
+      function ampFixSubscriptionComparePrice (cart) {
+        cart.items.forEach((item, i) => {
+          if (!item.selling_plan_allocation) return;
+          const compare_at = item.selling_plan_allocation.compare_at_price * item.quantity;
+          const el = document.querySelector(`.amp-cart__cart-line:nth-child(${i + 1}) .amp-cart__cart-line-price--original`);
+          if (el) {
+            const newCompare = new Intl.NumberFormat("en", { style: "currency", currency: Shopify.currency.active, currencyDisplay: "symbol" }).format(compare_at / 100);
+            el.textContent = newCompare;
+          }
+        })
+      }
+      
+      function ampAddComparePrice (itemEl, compareTotal, linePrice) {
+        const pricesEl = itemEl.querySelector('.amp-cart__cart-line-price');
+        if (!pricesEl) return
+        
+        const newCompare = new Intl.NumberFormat("en", { style: "currency", currency: Shopify.currency.active, currencyDisplay: "symbol" }).format(compareTotal / 100);
+        const newLinePrice = new Intl.NumberFormat("en", { style: "currency", currency: Shopify.currency.active, currencyDisplay: "symbol" }).format(linePrice / 100);
+        const newPrices = `
+          <div class="amp-cart__cart-line-price--original">${newCompare}</div>
+          <div class="amp-cart__cart-line-price--discounted">${newLinePrice}</div>
+        `;
+        pricesEl.innerHTML = newPrices;
+      }
+    
+      function removeComparePrice (itemEl, linePrice) {
+        const existingCompare = itemEl.querySelector('.amp-cart__cart-line-price--discounted');
+        const itemPrices = itemEl.querySelector('.amp-cart__cart-line-price');
+    
+        if (existingCompare && itemPrices) {
+          const amount = new Intl.NumberFormat("en", { style: "currency", currency: Shopify.currency.active, currencyDisplay: "symbol" }).format(linePrice / 100);
+          itemPrices.innerHTML = amount;
+        }
+      }
+    
+      function ampShowComparePrice (cart) {
+        cart.items.forEach(async item => {
+          if (item.selling_plan_allocation) return;
+          const data = await fetch(`/products/${item.handle}.js`).then(res => res.json())
+    
+          const variant = data.variants.find(i => i.id == item.variant_id);
+          const compare = variant.compare_at_price;
+          const price = variant.price;
+          const img = variant.featured_image ? variant.featured_image.src : data.featured_image;
+          const imgEls = document.querySelectorAll(`.amp-cart__cart-line img[src*="${img}"]`)
+    
+          imgEls.forEach(imgElem => {
+            let itemEl = imgElem.parentNode;
+            if (!itemEl) return;
+            
+            const hasDiscountedPrice = itemEl.querySelector('.amp-cart__cart-line-price--discounted') && itemEl.querySelector('.amp-cart__cart-line-price--original')
+            if (hasDiscountedPrice) return
+    
+            if (compare && (compare !== price)) {
+              ampAddComparePrice(itemEl, compare * item.quantity, item.line_price);
+            } else {
+              removeComparePrice(itemEl, item.line_price);
+            }
+          })
+        })
+      }
+
+            function insertCustomMessage(items) {
+        
+        const CUSTOM_TEXT = document.createElement('div');
+        CUSTOM_TEXT.classList.add('amp-custom-text');
+        CUSTOM_TEXT.style.cssText = `font-weight: 400; padding: 5px 25px; background: rgb(239, 239, 239); margin: 10px 15px 0px; border-radius: 3px;`;
+        CUSTOM_TEXT.innerHTML = `<b>Please note:</b> As you are buying a limited-availability coffee, your full order will be roasted and shipped this coming Wednesday.`;
+        const customTextInserted = document.querySelector('.amp-custom-text');
+        const itemsContainer = document.querySelectorAll('.amp-cart__cart-line');
+        const lastItem = itemsContainer[itemsContainer.length - 1];
+        let textMustBeInserted = false;
+
+        if (customTextInserted) {
+          customTextInserted.remove();
+        }
+        
+        items.forEach((item) => {
+          if (item.product_description.includes('every Wednesday')) {
+            textMustBeInserted = true;
+          }
+        });
+        
+        if (textMustBeInserted) {
+          lastItem.parentNode.appendChild(CUSTOM_TEXT);
+          return;
+        }
+      
+        if (!textMustBeInserted) {
+          customTextInserted?.remove();
+          return;
+        }
+      }
+      
+      window.AMP_CART_LOADED = cart => {
+        ampAddEcoWidget();
+      }
+      
+      window.AMP_CART_UPDATED = cart => {
+        ampResetAtcBtns();
+        
+        // show compare-at prices for regular products
+        ampShowComparePrice(cart);
+        
+        // fix compare-at prices for subscription products
+        ampFixSubscriptionComparePrice(cart);
+
+        //insert custom message
+        insertCustomMessage(cart.items)      
+      }
+    </script>
+    <!-- AMP UPSELL EDITS - END -->
+
+    {% if template.directory == 'customers' or settings.enable_cart_dropdown or template contains 'cart' %}
+      <script src="{{ 'shopify_common.js' | shopify_asset_url }}" defer="defer"></script>
+    {% endif %}
+
+    <!-- Theme Javascript ============================================================== -->
+    <script src="{{ 'lazysizes.js' | asset_url }}" async="async"></script>
+    <script src="{{ 'vendor.js' | asset_url }}" defer="defer"></script>
+    <script src="{{ 'theme.dev.js' | asset_url }}" defer="defer"></script>
+
+    <!-- Shopify app scripts =========================================================== -->
+
+    <!-- UserWay Accessibility============================================================== -->
+    <script src="https://cdn.userway.org/widget.js" data-account="8RFwT4uD14"></script>
+
+    {{ content_for_header }}
+  </head>
+
+  <body
+    id="{{ page_title | handle }}"
+    class="template-{{ template.name | handle }}{% if customer %} customer-logged-in{% endif %}{% if settings.show_button_animation %} show-button-animation{% endif %}{% if settings.animations_enable %} aos-initialized{% endif %}"
+    data-animations="{{ settings.animations_enable }}"
+  >
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5ND9NB9"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <a class="in-page-link visually-hidden skip-link" data-skip-content href="#MainContent">
+      {{- 'general.accessibility.skip_to_content' | t -}}
+    </a>
+
+    <div class="container" data-site-container>
+      {% section 'announcement' %}
+      {% section 'header' %}
+
+      <!-- CONTENT -->
+      <main role="main" id="MainContent" class="main-content">
+        {{ content_for_layout }}
+      </main>
+    </div>
+
+    {% section 'footer' %}
+
+    {% section 'popups' %}
+
+    {% render 'template-swatch' %}
+
+    {% render 'zoom-pswp' %}
+
+    {%- render 'cart-templates' -%}
+    {%- if settings.enable_cart_dropdown and template != 'cart' -%}
+      {%- render 'cart-drawer', cart: cart -%}
+    {%- endif -%}
+
+    {%- if template != 'product' and settings.show_scroll_top_button -%}
+      <button type="button" class="btn btn--scroll-top btn--neutral" data-scroll-top-button></button>
+    {%- endif -%}
+
+    <script src="{{ 'custom.js' | asset_url }}" defer="defer"></script>
+
+    <!-- Paste marketing code or third party scripts below this comment line ============== -->
+
+    <!-- JUNIP -->
+    {% render 'junip-store-key' %}
+
+    <!-- And above this comment line ================================================== -->
+
+     <!-- Lane fallback -->
+<img src="https://app.getonlane.com/api/pixel?merchant=add20ea3-75b6-42b8-8281-90c7a1e89c8a&page={{ canonical_url }}" height="1" width="1" style="display:none;" alt="" referrerpolicy="no-referrer-when-downgrade" />
+
+  </body>
+</html>

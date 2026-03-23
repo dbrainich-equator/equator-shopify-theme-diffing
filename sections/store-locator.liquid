@@ -1,0 +1,85 @@
+{%- assign custom_liquid = section.settings.custom_liquid -%}
+{%- assign heading = section.settings.heading -%}
+{%- assign locations_number = section.settings.locations_number -%}
+{%- assign dynamic_value = false -%}
+
+{%- if locations_number contains '[dynamic_value]' -%}
+  {%- assign dynamic_value  = true -%}
+{%- endif -%}
+
+{%- if custom_liquid != blank -%}
+  <section class="custom-liquid custom-liquid--spacing store-locator-{{ section.id }}">
+
+    {%- if heading != blank -%}
+      <h2 class="h2 custom-liquid__heading">{{ heading }}</h2>
+    {%- endif -%}
+    
+    {%- if locations_number != blank -%}
+      <p class="custom-liquid__text store-locator-quantity">
+        {%- if dynamic_value -%}
+          <span class="store-locator__dynamic-value"></span>
+        {%- endif -%}
+        {{ locations_number | remove: '[dynamic_value]' }}
+      </p>
+    {%- endif -%}
+    <div class="custom-liquid__liquid">
+      {{ section.settings.custom_liquid }}
+    </div>
+  </section>
+  
+  {%- if dynamic_value -%}
+    <script>
+      (function numberOfLocations() {
+        const isChrome = /Chrome/.test(navigator.userAgent) && /Google Inc/.test(navigator.vendor);
+        const elementToObserve = document.querySelector('.store-locator-{{ section.id }}');
+        const storesQuantity = elementToObserve.querySelector('.store-locator__dynamic-value');
+        const locatorMessage = elementToObserve.querySelector('.store-locator-quantity');
+     
+        if (isChrome) {
+          const observer = new MutationObserver(function() {
+            const locations = elementToObserve.querySelectorAll('.stockist-list-result');
+            if (locations && storesQuantity) {
+              storesQuantity.textContent = locations.length.toString();
+            }
+          });
+
+          observer.observe(elementToObserve, {subtree: true, childList: true});
+        } else {
+          locatorMessage.classList.add('hide');
+        }
+      })()
+    </script>
+  {%- endif -%}
+ 
+{%- endif -%}
+
+
+{% schema %}
+{
+  "name": "Store Locator",
+  "settings": [
+    {
+      "type": "liquid",
+      "id": "custom_liquid",
+      "label": "App snippet"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading"
+    },
+    {
+      "type": "text",
+      "id": "locations_number",
+      "label": "Number of locations",
+      "info": "For display dynamic value use this format: [dynamic_value] locations. (Dynamic value works only in Chrome browser)"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Store Locator",
+      "category": "Text"
+    }
+  ]
+}
+{% endschema %}

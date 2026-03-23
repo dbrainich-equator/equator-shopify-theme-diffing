@@ -1,0 +1,209 @@
+{% comment %}
+ATB-SCHEMA{
+  "name": "Collection list",
+  "id": "section-collections-list",
+  "banner": "",
+  "icon": "",
+  "tags": "",
+  "description": "",
+  "class": "",
+  "settings": [
+    {
+      "type": "text",
+      "id": "section_id",
+      "label": "Section ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": ""
+    },
+    {
+      "type": "text",
+      "id": "atb_title",
+      "label": "Heading",
+      "default": "Collection list",
+      "info": ""
+    },
+    {
+      "type": "wysiwyg",
+      "id": "atb_description",
+      "label": "Description",
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_layout",
+      "label": "Layout",
+      "options": [
+        {
+          "value": "grid",
+          "label": "Grid"
+        },
+        {
+          "value": "slider",
+          "label": "Slider"
+        }
+      ],
+      "default": "grid",
+      "info": ""
+    },
+    {
+      "type": "range",
+      "id": "atb_aspect_ratio",
+      "min": 0.5,
+      "max": 1.5,
+      "step": 0.1,
+      "unit": ":1",
+      "label": "Photo aspect ratio",
+      "info": "Wide to tall",
+      "default": 1
+    },
+    {
+      "type": "header",
+      "content": "Mobile",
+      "info": ""
+    },
+    {
+      "type": "checkbox",
+      "id": "atb_enable_slider",
+      "label": "Enable slider",
+      "default": true,
+      "info": "Horizontal slider in mobile layout."
+    },
+    {
+      "type": "text",
+      "id": "blocks",
+      "label": "Block ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": "",
+      "repeatable": "Collection"
+    },
+    {
+      "label": "Collection",
+      "id": "block_collection",
+      "type": "collection",
+      "repeatable": "Collection",
+      "info": ""
+    },
+    {
+      "label": "Heading",
+      "id": "block_title",
+      "type": "text",
+      "repeatable": "Collection",
+      "info": ""
+    }
+  ],
+  "warnings": []
+}ATB-SCHEMA
+{% endcomment %}
+
+
+{%- include 'atb-render' field:'section_id' -%}
+{%- assign section_id = val -%}
+{%- include 'atb-render' field:'atb_title' -%}
+{%- assign atb_title = val -%}
+{%- include 'atb-render' field:'atb_description' -%}
+{%- assign atb_description = val -%}
+{%- include 'atb-render' field:'atb_layout' -%}
+{%- assign atb_layout = val -%}
+{%- include 'atb-render' field:'atb_aspect_ratio' -%}
+{%- assign atb_aspect_ratio = val -%}
+{%- include 'atb-render' field:'atb_enable_slider' -%}
+{%- assign atb_enable_slider = val -%}
+{%- include 'atb-render' field:'blocks' -%}
+{%- assign blocks = val -%}
+{%- include 'atb-render' field:'block_collection' -%}
+{%- assign block_collection = val -%}
+{%- include 'atb-render' field:'block_title' -%}
+{%- assign block_title = val -%}
+{%- if atb_enable_slider == blank -%}
+{%- assign atb_enable_slider = false -%}
+{%- else -%}
+{%- assign atb_enable_slider = true -%}
+{%- endif -%}
+{%- assign atb_aspect_ratio = atb_aspect_ratio | plus: 0 -%}
+{%- assign no_image = images['no_image_comparison'] -%}
+
+<section id="shopify-section-{{section_id}}" class="shopify-section ">
+<!-- /sections/section-collections-list.liquid -->
+
+{% case blocks.size %}
+  {% when 0 %}
+    {% assign grid_strings = 'one-quarter small--one-whole' %}
+  {% when 1 %}
+    {% assign grid_strings = 'one-third small--one-whole' %}
+  {% when 2 %}
+    {% assign grid_strings = 'one-third small--one-whole' %}
+  {% when 3 %}
+    {% assign grid_strings = 'one-third small--one-whole' %}
+  {% else %}
+    {% assign grid_strings = 'one-quarter small--one-whole' %}
+{% endcase %}
+
+{%- assign mobile_slider = "product-grid--vertical" -%}
+{%- assign block_scroll_attr = '' -%}
+{%- if atb_enable_slider -%}
+  {%- assign mobile_slider = "product-grid--mobile-slider" -%}
+  {%- assign block_scroll_attr = 'data-block-scroll' -%}
+{%- endif -%}
+
+{%- assign section_modifier = '' -%}
+{%- assign layout_grid = '' -%}
+{%- assign layout_grid_attributes = '' -%}
+{%- if atb_layout == 'slider' -%}
+    {%- assign section_modifier = 'layout--slider' -%}
+    {%- assign layout_grid = 'product-grid--slider flickity-button-circle' -%}
+    {%- assign layout_grid_attributes = 'data-slider="' | append: section_id | append: '" data-infinite="false" data-cell-align="left" data-watch-css="true" data-group-cells="true" data-dots="hidden" data-arrows="true" data-arrow-position-middle' -%}
+  {%- else -%}
+    {%- assign section_modifier = 'layout--grid' -%}
+{%- endif -%}
+
+{%- assign animation_anchor = '#collections-list--' | append: section_id -%}
+
+<section class="index-collections-list {{ section_modifier }}"
+  id="collections-list--{{ section_id }}"
+  data-section-id="{{ section_id }}" 
+  data-section-type="list-collections">
+  <div class="grid-container">
+    {% if atb_title != blank or atb_description != blank %}
+      {%- assign text_alignment_class = 'text-left' -%}
+      {%- if settings.product_grid_center -%}
+        {%- assign text_alignment_class = 'text-center' -%}
+      {%- endif -%}
+
+      <div class="grid__heading-holder {{ text_alignment_class }}">
+        {%- if atb_title != blank -%}
+          <h2 class="grid__heading {{ text_alignment_class }}">{{ atb_title }}</h2>
+        {%- endif -%}
+  
+        {%- if atb_description != blank -%}
+          <div class="grid__description {{ text_alignment_class }}">
+            {{ atb_description }}
+          </div>
+        {%- endif -%}
+      </div>
+    {% endif %}
+    
+    <div class="container">
+      <div class="product-grid-outer collection-list-outer">
+        <div class="collection-list product-grid {{ mobile_slider }} {{ layout_grid }}{% unless settings.product_grid_outline %} product-grid--borderless{% endunless %}" {{ layout_grid_attributes }} {{ block_scroll_attr }}>
+          {% if blocks.size > 0 %}
+            {% for block0 in blocks %}
+              {% assign animation_delay = forloop.index0 | times: 1 %}
+              {%- assign layout_slide_attributes = 'data-slide="' | append: blocks[forloop.index0] | append: '" data-slide-index="' | append: forloop.index0 | append: '"' -%}
+              {% render 'collection-grid-item', block: block, section: section, grid_strings: grid_strings, animation_delay: animation_delay, animation_anchor: animation_anchor, additional_attributes: layout_slide_attributes %}
+            {% endfor %}
+          {% else %}
+            {% for i in (1..4) %}
+              {% assign animation_delay = forloop.index0 | times: 1 %}
+              {%- assign layout_slide_attributes = 'data-slide="' | append: forloop.index0 | append: '" data-slide-index="' | append: forloop.index0 | append: '"' -%}
+              {% render 'collection-grid-item', block: block, section: section, grid_strings: grid_strings, animation_delay: animation_delay, animation_anchor: animation_anchor, additional_attributes: layout_slide_attributes %}
+            {% endfor %}
+          {% endif %}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+</section>

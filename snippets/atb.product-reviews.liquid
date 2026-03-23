@@ -1,0 +1,50 @@
+{% comment %}
+ATB-SCHEMA{
+  "name": "Product reviews",
+  "templates": [
+    "product"
+  ],
+  "id": "product-reviews",
+  "banner": "",
+  "icon": "",
+  "tags": "",
+  "description": "",
+  "class": "",
+  "settings": [
+    {
+      "type": "text",
+      "id": "section_id",
+      "label": "Section ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": ""
+    },
+    {
+      "type": "text",
+      "id": "atb_heading",
+      "label": "Heading",
+      "default": "The reviews are in",
+      "info": ""
+    }
+  ],
+  "warnings": []
+}ATB-SCHEMA
+{% endcomment %}
+
+
+{%- include 'atb-render' field:'section_id' -%}
+{%- assign section_id = val -%}
+{%- include 'atb-render' field:'atb_heading' -%}
+{%- assign atb_heading = val -%}
+{%- assign no_image = images['no_image_comparison'] -%}
+
+<section id="shopify-section-{{section_id}}" class="shopify-section ">
+{{ 'product-reviews.css' | asset_url | stylesheet_tag }}
+
+<section class="product-reviews">
+ <h2 class="h2 product-reviews__heading">{{ atb_heading | default: 'Reviews' }}</h2>
+  
+  {%- render 'junip-product-review', product: product -%}
+</section>
+
+
+</section>

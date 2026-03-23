@@ -1,0 +1,230 @@
+{% comment %}
+ATB-SCHEMA{
+  "name": "Shop the look",
+  "max_blocks": 5,
+  "id": "section-look",
+  "banner": "",
+  "icon": "",
+  "tags": "",
+  "description": "",
+  "class": "",
+  "settings": [
+    {
+      "type": "text",
+      "id": "section_id",
+      "label": "Section ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": ""
+    },
+    {
+      "type": "image_picker",
+      "id": "atb_image",
+      "label": "Image",
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_bg_position",
+      "label": "Position",
+      "default": "center-center",
+      "options": [
+        {
+          "label": "Top",
+          "value": "center-top"
+        },
+        {
+          "label": "Right",
+          "value": "right-center"
+        },
+        {
+          "label": "Center",
+          "value": "center-center"
+        },
+        {
+          "label": "Left",
+          "value": "left-center"
+        },
+        {
+          "label": "Bottom",
+          "value": "center-bottom"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "atb_title",
+      "label": "Heading",
+      "default": "Shop the look",
+      "info": ""
+    },
+    {
+      "type": "color",
+      "id": "atb_section_bg",
+      "label": "Background",
+      "default": "#fafafa",
+      "info": ""
+    },
+    {
+      "type": "color",
+      "id": "atb_dot_color",
+      "label": "Dot",
+      "default": "#FFFFFF",
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "blocks",
+      "label": "Block ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": "",
+      "repeatable": "Product"
+    },
+    {
+      "type": "product",
+      "id": "block_product",
+      "label": "Product",
+      "info": "Product displayed in the photo",
+      "repeatable": "Product"
+    },
+    {
+      "type": "range",
+      "id": "block_position_x",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "label": "Horizontal",
+      "unit": "%",
+      "default": 50,
+      "repeatable": "Product",
+      "info": ""
+    },
+    {
+      "type": "range",
+      "id": "block_position_y",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "label": "Vertical",
+      "unit": "%",
+      "default": 50,
+      "repeatable": "Product",
+      "info": ""
+    }
+  ],
+  "warnings": [
+    "repeating range fields may not be properly handled"
+  ]
+}ATB-SCHEMA
+{% endcomment %}
+
+
+{%- include 'atb-render' field:'section_id' -%}
+{%- assign section_id = val -%}
+{%- include 'atb-render' field:'atb_image' -%}
+{%- assign atb_image = val -%}
+{%- include 'atb-render' field:'atb_bg_position' -%}
+{%- assign atb_bg_position = val -%}
+{%- include 'atb-render' field:'atb_title' -%}
+{%- assign atb_title = val -%}
+{%- include 'atb-render' field:'atb_section_bg' -%}
+{%- assign atb_section_bg = val -%}
+{%- include 'atb-render' field:'atb_dot_color' -%}
+{%- assign atb_dot_color = val -%}
+{%- include 'atb-render' field:'blocks' -%}
+{%- assign blocks = val -%}
+{%- include 'atb-render' field:'block_product' -%}
+{%- assign block_product = val -%}
+{%- include 'atb-render' field:'block_position_x' -%}
+{%- assign block_position_x = val -%}
+{%- include 'atb-render' field:'block_position_y' -%}
+{%- assign block_position_y = val -%}
+{%- assign atb_image_key = atb_image| split: '/files/' | last -%}{%- assign atb_image = images[atb_image_key] -%}{%- assign no_image = images['no_image_comparison'] -%}
+
+<section id="shopify-section-{{section_id}}" class="shopify-section ">
+<!-- /sections/section-look.liquid -->
+
+<div class="index-look" data-section-id="{{ section_id }}" data-section-type="look">
+  {%- assign look_dots = '' -%}
+  {%- assign look_slider = '' -%}
+
+  {% if blocks.size > 0 %}
+    {% for block0 in blocks %}
+{%- assign my_range1 = block_position_y[forloop.index0] | plus: 0 -%}
+{%- assign my_range0 = block_position_x[forloop.index0] | plus: 0 -%}
+      {%- capture look_dots -%}
+        {{ look_dots }}
+
+        <div class="look__dot__wrapper" style="top: {{ my_range1}}%; left: {{ my_range0}}%;" data-slider-thumb data-slider-thumb-click>
+          <div class="look__dot" style="background-color: {{atb_dot_color}}"></div>
+        </div>
+      {%- endcapture -%}
+
+      {%- capture look_slider -%}
+        {{ look_slider }}
+
+        {%- assign product = all_products[block_product[forloop.index0]] -%}
+
+        <div class="look__slide look__slide--{{ blocks[forloop.index0] }}" data-slide="{{ blocks[forloop.index0] }}" data-slide-index="{{ forloop.index0 }}" {{ block.shopify_attributes }}>
+          {% if product != blank %}
+            {% render 'product-card', product: product, index: forloop.index %}
+          {% else %}
+            {% render 'onboarding-product-grid-item', title: 'Nomad X Sunglasses', placeholder: 'product-3', index: forloop.index %}
+          {% endif %}
+        </div>
+      {%- endcapture -%}
+    {% endfor %}
+  {%- else -%}
+    {%- capture look_slider -%}
+      <div class="look__slide look__slide--{{ section_id }}" data-slide="{{ section_id }}" data-slide-index="0">
+        {% render 'onboarding-product-grid-item', title: 'Nomad X Sunglasses', placeholder: 'product-3', index: forloop.index %}
+      </div>
+    {%- endcapture -%}
+  {% endif %}
+
+  <div class="look" style="background-color: {{ atb_section_bg }};">
+    {%- if atb_image != blank -%}
+      {%- assign img_object = atb_image -%}
+    {%- else -%}
+      {%- assign img_object = 'blank.svg' | asset_url -%}
+    {%- endif -%}
+
+    {%- if atb_title != blank -%}
+      <p class="look__title mobile caps">{{ atb_title }}</p>
+    {%- endif -%}
+    
+    {% unless img_object == blank %}
+      <div class="look__image">
+        {%- if look_dots != '' -%}
+          <div class="look__dots">
+            {{ look_dots }}
+          </div>
+        {%- endif -%}
+
+        <div class="look__image-bg lazyload" 
+          style="background-position: {{ atb_bg_position | replace: '-', ' ' }}""
+          data-bgset="{% render 'bgset', image: img_object %}" 
+          aria-label="{{ atb_image.alt | default: atb_title | strip_html | escape }}"></div>
+        <noscript>
+          <div class="look__image-bg no-js-image" aria-label="{{ atb_image.alt | default: atb_title | strip_html | escape }}" style="background-image: url( {% if atb_image != blank %}{{ img_object | img_url: '1024x' }}{% else %}{{ img_object }}{% endif %} )"></div>
+        </noscript>
+
+      </div>
+    {% endunless %}
+
+    <div class="look__aside">
+      <div class="look__content">
+        {%- if atb_title != blank -%}
+          <p class="look__title desktop caps">{{ atb_title }}</p>
+        {%- endif -%}
+  
+        <div class="look__slider" data-slider="{{ section_id }}" data-arrows="true" data-watch-css="true" data-adaptive-height="false">
+          {{ look_slider }}        
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+</section>

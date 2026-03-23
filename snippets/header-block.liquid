@@ -1,0 +1,71 @@
+{% comment %}
+Header block content, used in both mobile header and desktop header.
+
+Accepts a block, returns the content to render for that block.
+
+Required params:
+* block: the block that should be rednered.
+
+{% render 'header-block', block: block %}
+
+{% endcomment %}
+
+{% case block.type %}
+  {% when 'image' %}
+  
+  {%- assign class_image_count = '' -%}
+  
+  {%- if block.settings.image_1 != blank and block.settings.image_2 != blank -%}
+    {%- assign class_image_count  = 'images-2'-%}
+  {%- elsif block.settings.image_1 != blank and block.settings.image_2 == blank -%}
+    {%- assign class_image_count  = 'images-1'-%}
+  {% else %}
+    {%- assign class_image_count = 'images-0'-%}
+  {%- endif -%}
+  
+    <div class="menu__block-images {{ class_image_count }}" {{ block.shopify_attributes }}>
+      {%- for i in (1..2) -%}
+        {%- capture image_setting -%}image_{{i}}{%- endcapture -%}
+        {%- assign image = block.settings[image_setting] -%}
+        {%- capture link_url_setting -%}link_url_{{i}}{%- endcapture -%}
+        {%- assign link_url = block.settings[link_url_setting] -%}
+        {%- capture overlay_title_setting -%}overlay_title_{{i}}{%- endcapture -%}
+        {%- assign overlay_title = block.settings[overlay_title_setting] -%}
+        {%- capture overlay_text_setting -%}overlay_text_{{i}}{%- endcapture -%}
+        {%- assign overlay_text = block.settings[overlay_text_setting] -%}
+        {%- capture link_text_setting -%}link_text_{{i}}{%- endcapture -%}
+        {%- assign link_text = block.settings[link_text_setting] -%}
+        {%- capture overlay_text_color_setting -%}overlay_text_color_{{i}}{%- endcapture -%}
+        {%- assign overlay_text_color = block.settings[overlay_text_color_setting] -%}
+        {%- capture link_text_above_image_setting -%}link_text_above_image_{{i}}{%- endcapture -%}
+        {%- assign link_text_above_image = block.settings[link_text_above_image_setting] -%}
+  
+        {%- if image != blank -%}
+          <div class="header__dropdown__image {{ link_text_above_image }} {% if link_text_above_image %}header__dropdown__image--reverse{% endif %}">
+            {%- if link_url != blank -%}
+              <a href="{{ link_url }}" {% if link_text_above_image %} class="header__dropdown__image--reverse"{% endif %}>
+            {%- endif -%}
+              <div class="header__dropdown__image-wrapper">
+                {%- render 'image-fill', img_object: image, bg_position: 'center-center' -%}
+                {%- if overlay_title != blank or overlay_text != blank -%}
+                  <div class="menu__block-content" style="color: {{ overlay_text_color }}">
+                    {%- if overlay_title != blank -%}
+                      <div class="h3">{{ overlay_title }}</div>
+                    {%- endif -%}
+                    {%- if overlay_text != blank -%}
+                      <p>{{ overlay_text }}</p>
+                    {%- endif -%}
+                  </div>
+                {%- endif -%}
+              </div>
+              {%- if link_text != blank -%}
+                <div class="header__dropdown__link-text {% if link_text_above_image %}h3{% endif %}">{{ link_text }}</div>
+              {%- endif -%}
+            {%- if link_url != blank -%}
+              </a>
+            {%- endif -%}
+          </div>
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+{% endcase %}

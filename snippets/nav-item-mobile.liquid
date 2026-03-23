@@ -1,0 +1,76 @@
+{%- liquid
+
+  assign expands = false
+
+  if link.levels > 0
+    assign expands = true
+    assign key = link.url | append: link.title | append: link.levels | append: index | md5
+  endif
+
+-%}
+
+{%- capture link_markup -%}
+  {%- if link.url == "#" -%}
+    <span class="sliderow__title" >{{ link.title | strip_html | escape }}</span>
+  {%- else -%}
+    <a class="sliderow__title" href="{{ link.url }}">{{ link.title | strip_html | escape }}</a>
+  {%- endif -%}
+{%- endcapture -%}
+
+<div class="sliderule__wrapper">
+  {%- if expands -%}
+    <button class="sliderow"
+      data-sliderule-open="sliderule-{{ key }}">
+      <span class="sliderow__title">
+        {{ link.title | strip_html | escape }}
+        <span class="sliderule__chevron--right">
+          <span class="visually-hidden">{{ 'general.accessibility.show_menu' | t }}</span>
+        </span>
+      </span>
+    </button>
+
+    <div class="mobile__menu__dropdown sliderule__panel"
+      data-sliderule
+      id="sliderule-{{ key }}">
+
+      <div class="sliderow sliderow__back">
+        <button class="sliderow__back__button"
+          data-sliderule-close="sliderule-{{ key }}">
+          <span class="sliderule__chevron--left">
+            <span class="visually-hidden">{{ 'general.accessibility.exit_menu' | t }}</span>
+          </span>
+        </button>
+        {{link_markup}}
+      </div>
+      <div class="sliderow__links" data-links>
+        {% for link in link.links %}
+          {% comment %}
+            Handle case where multiple child menus
+            have an item called 'sale' in position 1
+          {% endcomment %}
+          {% assign indexRecursive = index | append: 'x' | append: forloop.index %}
+          {% render 'nav-item-mobile', link: link, index: indexRecursive %}
+        {% endfor %}
+
+        {%- comment -%}
+          {%- if section -%}
+            <div class="sliderule-grid">
+              {% for block in section.blocks %}
+                {% comment %} Render block content {% endcomment %}
+                {%- if block.settings.position == index -%}
+                  {% render 'header-block', block: block %}
+                {%- endif -%}
+              {% endfor %}
+            </div>
+          {%- endif -%}
+        {%- endcomment -%}
+       
+      </div>
+    </div>
+  {%- else -%}
+    {% comment %} Single menu item, no nesting {% endcomment %}
+    <div class="sliderow">
+      {{ link_markup }}
+    </div>
+  {%- endif -%}
+</div>

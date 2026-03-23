@@ -1,0 +1,102 @@
+{% comment %}
+ATB-SCHEMA{
+  "name": "Navigation",
+  "class": "is_sticky",
+  "id": "section-navigation",
+  "banner": "",
+  "icon": "",
+  "tags": "",
+  "description": "",
+  "settings": [
+    {
+      "type": "text",
+      "id": "section_id",
+      "label": "Section ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": ""
+    },
+    {
+      "type": "color",
+      "id": "atb_bg_color",
+      "label": "Background color",
+      "default": "#F4F5F5",
+      "info": ""
+    },
+    {
+      "type": "color",
+      "id": "atb_text_color",
+      "label": "Text color",
+      "default": "#000",
+      "info": ""
+    },
+    {
+      "type": "link_list",
+      "id": "atb_linklist",
+      "label": "Menu",
+      "info": ""
+    },
+    {
+      "type": "checkbox",
+      "id": "atb_enable_sticky",
+      "label": "Enable sticky menu",
+      "info": ""
+    }
+  ],
+  "warnings": []
+}ATB-SCHEMA
+{% endcomment %}
+
+
+{%- include 'atb-render' field:'section_id' -%}
+{%- assign section_id = val -%}
+{%- include 'atb-render' field:'atb_bg_color' -%}
+{%- assign atb_bg_color = val -%}
+{%- include 'atb-render' field:'atb_text_color' -%}
+{%- assign atb_text_color = val -%}
+{%- include 'atb-render' field:'atb_linklist' -%}
+{%- assign atb_linklist = val -%}
+{%- include 'atb-render' field:'atb_enable_sticky' -%}
+{%- assign atb_enable_sticky = val -%}
+{%- if atb_enable_sticky == blank -%}
+{%- assign atb_enable_sticky = false -%}
+{%- else -%}
+{%- assign atb_enable_sticky = true -%}
+{%- endif -%}
+{%- assign no_image = images['no_image_comparison'] -%}
+
+<section id="shopify-section-{{section_id}}" class="shopify-section is_sticky">
+{%- assign bg_color = atb_bg_color -%}
+{%- assign text_color = atb_text_color -%}
+{%- assign linklist = atb_linklist -%}
+{%- assign enable_sticky = atb_enable_sticky -%}
+
+{%- if linklist != blank -%}
+  <style>
+  #page-nav-{{ section_id }} {
+    background-color: {{ bg_color }};
+    color: {{ text_color }};
+  }
+
+  {%- if enable_sticky -%}
+    #shopify-section-{{ section_id }}.is_sticky {
+      position: sticky;
+      top: 0;
+      z-index: 2;
+    }
+  {%- endif -%}
+  </style>
+  
+  <section class="page-nav" id="page-nav-{{ section_id }}">
+    <ul class="unstyled page-nav__list" data-aos="hero">
+      {% for link in linklists[linklist].links %}
+        <li class="page-nav__item">
+          <a href="{{ link.url }}">{{ link.title }}</a>
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+{%- endif -%}
+
+
+
+</section>

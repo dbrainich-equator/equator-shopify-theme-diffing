@@ -1,0 +1,584 @@
+{%- liquid
+  assign transparent_header = false
+  if template contains 'collection' and collection.image and section.settings.transparent_collection
+    assign transparent_header = true
+  elsif template contains 'article' and article.image and section.settings.transparent_article
+    assign transparent_header = true
+  elsif template == 'index' and section.settings.transparent_home
+    assign transparent_header = true
+  endif
+
+  if section.settings.main_menu_linklist != blank
+    assign main_menu_linklist = section.settings.main_menu_linklist
+  else
+    assign main_menu_linklist = 'main-menu'
+  endif
+  
+  if section.settings.mobile_menu_linklist != blank
+    assign main_menu_mobile_linklist = section.settings.mobile_menu_linklist
+  else
+    assign main_menu_mobile_linklist = main_menu_linklist
+  endif
+  
+  if section.settings.logo != blank
+    assign logo_denom = section.settings.logo.aspect_ratio | default: 1
+    assign logo_height = section.settings.logo_max_limit | divided_by: logo_denom
+    assign menu_height = logo_height | floor | plus: 30
+    assign logo_width = section.settings.logo_max_limit | append: 'px'
+    assign logo_padding = 1 | divided_by: logo_denom | times: 100 | append: '%'
+  else
+    assign menu_height = 80
+    assign logo_width = 'auto'
+  endif
+
+  if section.settings.header_style contains 'logo_above'
+    assign menu_height = menu_height | plus: 51
+  endif
+
+  assign icon_string = 'icon-' | append: section.settings.icon_family
+  assign icon_string_account = icon_string | append: '-account'
+  assign icon_string_cart = icon_string | append: '-cart'
+  assign icon_string_search = icon_string | append: '-search'
+-%}
+
+{%- style -%}
+
+.my-button-class {
+  margin-right: 12px;
+  max-height: 50px;
+}
+
+.my-button-mobile-class {
+  display:block;
+  margin:12px auto 24px;
+  max-width: 255px;
+}
+
+  :root {
+    --menu-height: calc({{ menu_height }}px);
+  }
+  {%- if section.settings.logo != blank -%}
+    .header__logo__link::before { padding-bottom: {{ logo_padding }}; }
+  {%- endif -%}
+
+  {%- if transparent_header -%}
+    .main-content > .section-fullscreen:first-of-type { --header-padding: {{ menu_height }}px; }
+  {%- endif -%}
+{%- endstyle --%}
+
+{% capture logos %}
+  {%- if transparent_header and section.settings.transparent_logo != blank and section.settings.logo != blank -%}
+    {%- assign has_transparent_logo = true -%}
+  {%- endif -%}
+  <div class="header__logo{% if section.settings.logo %} header__logo--image{% endif %}{% if has_transparent_logo %} header__logo--has-transparent{% endif %}">
+    <a class id="Equator Coffees"="header__logo__link"
+        href="{{ routes.root_url }}"
+        style="width: {{ logo_width }};">
+      {% if section.settings.logo != blank %}
+        {%- assign img_url = section.settings.logo | img_url: '1x1' | replace: '_1x1.', '_{width}x.' -%}
+        <img data-src="{{ img_url }}"
+              class="lazyload logo__img logo__img--color"
+              data-widths="[110, 160, 220, 320, 480, 540, 720, 900]"
+              data-sizes="auto"
+              data-aspectratio="{{ section.settings.logo.aspect_ratio }}"
+              alt="{{ section.settings.logo.alt | default: shop.name | strip_html | escape }}">
+      {% else %}
+        <img src="{{ 'logo.svg' | asset_url }}" alt="" />
+      {% endif %}
+      {% if has_transparent_logo %}
+        {%- assign img_url = section.settings.transparent_logo | img_url: '1x1' | replace: '_1x1.', '_{width}x.' -%}
+        <img data-src="{{ img_url }}"
+              class="lazyload logo__img logo__img--transparent"
+              data-widths="[110, 160, 220, 320, 480, 540, 720, 900]"
+              data-sizes="auto"
+              data-aspectratio="{{ section.settings.transparent_logo.aspect_ratio }}"
+              alt="{{ section.settings.transparent_logo.alt | default: shop.name | strip_html | escape }}">
+      {% endif %}
+      {% if section.settings.logo != blank %}
+        <noscript>
+          <img class="logo__img" style="opacity: 1;" src="{{ section.settings.logo | img_url: '360x' }}" alt="{{ section.settings.logo.alt }}"/>
+        </noscript>
+      {% endif %}
+    </a>
+  </div>
+{% endcapture %}
+
+{% capture cart_status %}
+  <span class="header__cart__status" data-cart-count="{{ cart.item_count }}">
+    {{ cart.item_count }}
+  </span>
+{% endcapture %}
+
+{% capture minimal %}
+    <div class="header__mobile__left">
+      <div class="header__mobile__button">
+        <button class="header__mobile__hamburger"
+          data-drawer-toggle="hamburger"
+          aria-label="{{ 'general.accessibility.show_menu' | t }}"
+          aria-haspopup="true"
+          aria-expanded="false"
+          aria-controls="header-menu">
+
+          <div class="hamburger__lines">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </button>
+      </div>
+    </div>
+    {{ logos }}
+    <div class="header__mobile__right">
+      <div class="header__mobile__button">
+        <a class="navlink navlink--cart" href="{{ routes.cart_url }}" {% if settings.enable_cart_dropdown and template != 'cart' %} data-cart-toggle data-focus-element {% endif %}>
+          <div class="cart__icon__content">
+            {{ cart_status }}
+            {% render 'header-icon', filename: icon_string_cart %}
+            <span class="visually-hidden">{{ 'cart.general.title' | t }}</span>
+          </div>
+        </a>
+      </div>
+    </div>
+{% endcapture %}
+
+
+{% capture cart_content %}
+  <div class="header__desktop__buttons header__desktop__buttons--icons">
+    <a href="https://www.equatorcoffees.com/pages/coffee-quiz?utm_source=header&utm_medium=CTA&utm_campaign=desktop"
+  class="standard__cta hero__btn btn btn--large btn--outline btn--primary aos-init aos-animate my-button-class">
+  COFFEE QUIZ
+  </a>
+    {% if section.settings.enable_search %}
+      <div class="header__desktop__button">
+        <a href="{{ routes.search_url }}" class="navlink" data-popdown-toggle="search-popdown" data-focus-element title="{{ 'general.search.submit' | t }}">
+          {% render 'header-icon', filename: icon_string_search %}
+          <span class="visually-hidden">{{ 'general.search.submit' | t }}</span>
+        </a>
+      </div>
+  
+      <button type="button" class="search__popdown__close__inner hide" data-close-popdown title="{{- 'general.accessibility.close' | t -}}">
+        {% render 'icon-close' %}
+      </button>
+    {% endif %}
+    
+    {% if section.settings.enable_account and shop.customer_accounts_enabled %}
+      <div class="header__desktop__button">
+        <a href="{{ routes.account_url }}" class="navlink" title="{{ 'customer.account.title' | t }}">
+          {% render 'header-icon', filename: icon_string_account %}
+          <span class="visually-hidden">{{ 'customer.account.title' | t }}</span>
+        </a>
+      </div>
+    {% endif %}
+
+    <div class="header__desktop__button">
+      <a href="{{ routes.cart_url }}" class="navlink navlink--cart" title="{{ 'cart.general.title' | t }}" {% if settings.enable_cart_dropdown and template != 'cart' %} data-cart-toggle data-focus-element {% endif %}>
+        <div class="cart__icon__content">
+          {{ cart_status }}
+          {% render 'header-icon', filename: icon_string_cart %}
+          <span class="visually-hidden">{{ 'cart.general.title' | t }}</span>
+        </div>
+      </a>
+    </div>
+  </div>
+{% endcapture %}
+
+{% capture menu %}
+  <nav class="header__menu">
+    <div class="header__menu__inner" data-text-items-wrapper>
+      {% for link in linklists[main_menu_linklist].links %}
+        {% render 'nav-item', link: link, section: section, index: forloop.index %}
+      {% endfor %}
+      <div class="hover__bar"></div>
+      <div class="hover__bg"></div>
+      </div>
+  </nav>
+{% endcapture %}
+
+{% capture drawer %}
+  <nav class="header__drawer"
+    data-drawer="hamburger"
+    aria-label="{{ 'layout.header.menu' | t }}"
+    id="header-menu">
+    <div class="drawer__content">
+      <div class="drawer__inner" data-drawer-inner>
+        <div class="drawer__menu" data-stagger-animation data-sliderule-pane="0">
+          <form class="search__popdown__form"
+                action="{{ routes.search_url }}"
+                method="get"
+                role="search">
+            <button class="search__popdown__form__button" type="submit">
+              <span class="visually-hidden">{{ 'general.search.submit' | t }}</span>
+              {% render 'header-icon', filename: icon_string_search %}
+            </button>
+            <input type="search"
+                   data-predictive-search-input="search-popdown-results"
+                   name="q"
+                   value=""
+                   placeholder="{{ 'general.search.submit' | t }}"
+                   aria-label="{{ 'general.search.placeholder' | t }}">
+          </form>
+          
+          {% for link in linklists[main_menu_mobile_linklist].links %}
+            {% render 'nav-item-mobile', link: link, section: section, index: forloop.index %}
+            {% endfor %}
+            
+            <a href="https://www.equatorcoffees.com/pages/coffee-quiz?utm_source=header&utm_medium=CTA&utm_campaign=mobile"
+  class="standard__cta hero__btn btn btn--large btn--outline btn--primary aos-init aos-animate my-button-mobile-class">
+  COFFEE QUIZ 
+  </a>
+            {% if section.settings.enable_account and shop.customer_accounts_enabled %}
+              <div class="drawer__menu-account">
+                <a href="{{ routes.account_url }}" class="btn btn--primary" title="{{ 'customer.account.title' | t }}">
+                  {% render 'header-icon', filename: icon_string_account %}
+                  <span>{{ 'customer.login.title' | t }}</span>
+                  </a>          
+                  
+            </div>
+          {% endif %}
+        </div>
+      </div>
+    </div>
+    <span class="drawer__underlay" data-drawer-underlay></span>
+  </nav>
+{% endcapture %}
+
+<div class="header__wrapper"
+  data-header-wrapper
+  data-header-transparent="{{ transparent_header }}"
+  data-header-sticky="{{ section.settings.header_sticky }}"
+  data-header-style="{{ section.settings.header_style }}"
+  data-section-id="{{ section.id }}"
+  data-section-type="header">
+
+  <header class="theme__header header__icons--{{ section.settings.icon_family }}" role="banner" data-header-height>
+    <div>
+      <div class="header__mobile">
+        {{ minimal }}
+      </div>
+      <div data-header-desktop class="header__desktop">
+        {%- case section.settings.header_style -%}
+          {%- when 'logo_beside' -%}
+            <div class="header__desktop__upper" data-takes-space-wrapper>
+              <div data-child-takes-space class="header__desktop__bar__l">{{ logos }}</div>
+              <div data-child-takes-space class="header__desktop__bar__c">{{ menu }}</div>
+              <div data-child-takes-space class="header__desktop__bar__r">{{ cart_content }}</div>
+            </div>
+          {%- when 'drawer' -%}
+            {%- comment -%} Do nothing for drawer {%- endcomment -%}
+        {%- endcase -%}
+      </div>
+    </div>
+  </header>
+  {{ drawer }}
+</div>
+
+<div class="header__backfill"
+  data-header-backfill
+  style="height: var(--menu-height);{% if transparent_header %}display: none;{% endif %}"></div>
+
+<div data-cart-popover-container class="cart-popover"></div>
+
+{% render 'header-search-popdown', icon_string_search: icon_string_search %}
+
+<script type="application/ld+json">
+{
+  "@context": "http://schema.org",
+  "@type": "Organization",
+  "name": {{ shop.name | json }},
+  {% if section.settings.logo %}
+    {% assign image_size = section.settings.logo.width | append:'x' %}
+    "logo": {{ section.settings.logo | img_url: image_size | prepend: "https:" | json }},
+  {% endif %}
+  "sameAs": [
+    {{ settings.twitter_link | json }},
+    {{ settings.facebook_link | json }},
+    {{ settings.instagram_link | json }},
+    {{ settings.pinterest_link | json }},
+    {{ settings.youtube_link | json }},
+    {{ settings.tiktok_link | json }},
+    {{ settings.linkedin_link | json }},
+    {{ settings.vimeo_link | json }},
+    {{ settings.snapchat_link | json }},
+    {{ settings.medium_link | json }},
+    {{ settings.tumblr_link | json }}
+  ],
+  "url": {{ shop.url | append: page.url | json }}
+}
+</script>
+
+{% if template.name == 'index' %}
+  {% assign potential_action_target = shop.url | append: "/search?q={search_term_string}" %}
+  <script type="application/ld+json">
+    {
+      "@context": "http://schema.org",
+      "@type": "WebSite",
+      "name": {{ shop.name | json }},
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {{ potential_action_target | json }},
+        "query-input": "required name=search_term_string"
+      },
+      "url": {{ shop.url | append: page.url | json }}
+    }
+  </script>
+{% endif %}
+
+{% schema %}
+{
+  "name": "Header",
+  "settings": [
+    {
+      "type": "select",
+      "id": "header_style",
+      "label": "Header style",
+      "default": "logo_beside",
+      "options": [
+        { "value": "logo_beside", "label": "Logo beside menu"},
+        { "value": "drawer", "label": "Mobile drawer menu"}
+      ]
+    },
+    {
+      "type": "select",
+      "id": "icon_family",
+      "label": "Header style",
+      "default": "clean",
+      "options": [
+        { "value": "clean", "label": "Clean"},
+        { "value": "modern", "label": "Modern"},
+        { "value": "bold", "label": "Bold"}
+      ]
+    },
+    {
+      "type": "header",
+      "content": "Logo"
+    },
+    {
+      "type": "image_picker",
+      "id": "logo",
+      "label": "Image"
+    },
+    {
+      "type":    "range",
+      "id":      "logo_max_limit",
+      "min":     5,
+      "max":     495,
+      "step":    5,
+      "unit":    "px",
+      "label":   "Width",
+      "default": 120
+    },
+    {
+      "type": "header",
+      "content": "Links"
+    },
+    {
+      "type": "link_list",
+      "label": "Main menu",
+      "id": "main_menu_linklist"
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_search",
+      "default": true,
+      "label": "Show search"
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_account",
+      "default": true,
+      "label": "Show account link in header",
+      "info": "Accounts must be optional or required in your [checkout settings](/admin/settings/checkout)"
+    },
+    {
+      "type": "header",
+      "content": "Sticky header"
+    },
+    {
+      "type": "select",
+      "id": "header_sticky",
+      "label": "Header scroll behavior",
+      "default": "static",
+      "options": [
+        { "value": "static", "label": "Default"},
+        { "value": "sticky", "label": "Sticky header"}
+      ]
+    },
+    {
+      "type": "header",
+      "content": "Transparent header"
+    },
+    {
+      "type": "checkbox",
+      "id": "transparent_home",
+      "label": "Enable on Home page",
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "transparent_collection",
+      "label": "Enable on Collection pages",
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "transparent_article",
+      "label": "Enable on Article pages",
+      "default": false
+    },
+    {
+      "type": "image_picker",
+      "id": "transparent_logo",
+      "label": "Alternate logo"
+    },
+    {
+      "type": "header",
+      "content": "Mobile menu"
+    },
+    {
+      "type": "link_list",
+      "id": "mobile_menu_linklist",
+      "label": "Mobile menu (by default desktop menu)"
+    }
+  ],
+  "blocks": [
+    {
+      "name": "Megamenu item",
+      "type": "image",
+      "settings": [
+        {
+          "type": "select",
+          "id": "position",
+          "label": "Link position in main menu",
+          "default": "0",
+          "options": [
+            { "value": "0", "label": "None"},
+            { "value": "1", "label": "Item 1"},
+            { "value": "2", "label": "Item 2"},
+            { "value": "3", "label": "Item 3"},
+            { "value": "4", "label": "Item 4"},
+            { "value": "5", "label": "Item 5"},
+            { "value": "6", "label": "Item 6"},
+            { "value": "7", "label": "Item 7"},
+            { "value": "8", "label": "Item 8"},
+            { "value": "9", "label": "Item 9"},
+            { "value": "10", "label": "Item 10"}
+          ]
+        },
+        {
+          "type": "select",
+          "id": "image_position",
+          "label": "Image position",
+          "default": "image--right-side",
+          "options": [
+            { "value": "image--right-side", "label": "Right side"},
+            { "value": "image--left-side", "label": "Left side"}
+          ]
+        },
+        {
+          "type": "checkbox",
+          "id": "wide_image",
+          "label": "Wide image"
+        },
+        {
+          "type": "header",
+          "content": "Image 1"
+        },
+        {
+          "type": "image_picker",
+          "id": "image_1",
+          "label": "Image"
+        },
+        {
+          "type": "url",
+          "id": "link_url_1",
+          "label": "Link URL"
+        },
+        {
+          "type": "text",
+          "id": "link_text_1",
+          "label": "Link text"
+        },
+        {
+          "type": "checkbox",
+          "id": "link_text_above_image_1",
+          "label": "Link text above image"
+        },
+        {
+          "type": "header",
+          "content": "Image 1 overlay text"
+        },
+        {
+          "type": "text",
+          "id": "overlay_title_1",
+          "label": "Heading"
+        },
+        {
+          "type": "textarea",
+          "id": "overlay_text_1",
+          "label": "Text"
+        },
+        {
+          "type": "color",
+          "id": "overlay_text_color_1",
+          "label": "Text color",
+          "default": "#ffffff"
+        },
+        {
+          "type": "header",
+          "content": "Image 2"
+        },
+        {
+          "type": "image_picker",
+          "id": "image_2",
+          "label": "Image"
+        },
+        {
+          "type": "url",
+          "id": "link_url_2",
+          "label": "Link URL"
+        },
+        {
+          "type": "text",
+          "id": "link_text_2",
+          "label": "Link Text"
+        },
+        {
+          "type": "checkbox",
+          "id": "link_text_above_image_2",
+          "label": "Link text above image"
+        },
+        {
+          "type": "color",
+          "id": "overlay_text_color_2",
+          "label": "Text color",
+          "default": "#ffffff"
+        },
+        {
+          "type": "text",
+          "id": "link_text",
+          "label": "Link text"
+        },
+        {
+          "type": "url",
+          "id": "link_url",
+          "label": "Link url"
+        },
+        {
+          "type": "header",
+          "content": "Image 2 overlay text"
+        },
+        {
+          "type": "text",
+          "id": "overlay_title_2",
+          "label": "Heading"
+        },
+        {
+          "type": "textarea",
+          "id": "overlay_text_2",
+          "label": "Text"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

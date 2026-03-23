@@ -1,0 +1,411 @@
+{% comment %}
+ATB-SCHEMA{
+  "name": "Image with text overlay",
+  "class": "section-fullscreen",
+  "id": "section-hero",
+  "banner": "",
+  "icon": "",
+  "tags": "",
+  "description": "",
+  "settings": [
+    {
+      "type": "text",
+      "id": "section_id",
+      "label": "Section ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": ""
+    },
+    {
+      "type": "image_picker",
+      "id": "atb_image",
+      "label": "Image",
+      "info": ""
+    },
+    {
+      "type": "image_picker",
+      "id": "atb_mobile_image",
+      "label": "Mobile image",
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_bg_position",
+      "label": "Position",
+      "default": "center-center",
+      "options": [
+        {
+          "label": "Top",
+          "value": "center-top"
+        },
+        {
+          "label": "Right",
+          "value": "right-center"
+        },
+        {
+          "label": "Center",
+          "value": "center-center"
+        },
+        {
+          "label": "Left",
+          "value": "left-center"
+        },
+        {
+          "label": "Bottom",
+          "value": "center-bottom"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_height",
+      "label": "Height",
+      "default": "screen-height-three-quarters",
+      "options": [
+        {
+          "value": "screen-height-full",
+          "label": "Full screen height"
+        },
+        {
+          "value": "screen-height-three-quarters",
+          "label": "3/4 of screen"
+        },
+        {
+          "value": "screen-height-two-thirds",
+          "label": "2/3 of screen"
+        },
+        {
+          "value": "screen-height-one-half",
+          "label": "1/2 of screen"
+        },
+        {
+          "value": "screen-height-one-third",
+          "label": "1/3 of screen"
+        },
+        {
+          "value": "seven-fifty-height-hero",
+          "label": "750px"
+        },
+        {
+          "value": "sixty-fifty-height-hero",
+          "label": "650px"
+        },
+        {
+          "value": "five-fifty-height-hero ",
+          "label": "550px"
+        },
+        {
+          "value": "four-fifty-height-hero",
+          "label": "450px"
+        },
+        {
+          "value": "image-height",
+          "label": "Image height"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "header",
+      "content": "Overlay",
+      "info": ""
+    },
+    {
+      "type": "range",
+      "id": "atb_overlay_opacity",
+      "label": "Opacity",
+      "info": "Increase contrast for legible text.",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "%",
+      "default": 0
+    },
+    {
+      "type": "color",
+      "id": "atb_overlay_color",
+      "label": "Overlay color",
+      "default": "#000",
+      "info": ""
+    },
+    {
+      "type": "header",
+      "content": "Text",
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "atb_title",
+      "label": "Heading",
+      "default": "Image with text overlay",
+      "info": ""
+    },
+    {
+      "type": "wysiwyg",
+      "id": "atb_description",
+      "label": "Subheading",
+      "default": "Tell your brand's story through images.",
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_flex_align",
+      "label": "Block alignment",
+      "default": "align--middle-center",
+      "options": [
+        {
+          "value": "align--top-left",
+          "label": "Top left"
+        },
+        {
+          "value": "align--top-center",
+          "label": "Top center"
+        },
+        {
+          "value": "align--top-right",
+          "label": "Top right"
+        },
+        {
+          "value": "align--middle-left",
+          "label": "Middle left"
+        },
+        {
+          "value": "align--middle-center",
+          "label": "Absolute center"
+        },
+        {
+          "value": "align--middle-right",
+          "label": "Middle right"
+        },
+        {
+          "value": "align--bottom-left",
+          "label": "Bottom left"
+        },
+        {
+          "value": "align--bottom-center",
+          "label": "Bottom center"
+        },
+        {
+          "value": "align--bottom-right",
+          "label": "Bottom right"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_text_color",
+      "label": "Text color",
+      "default": "text-light",
+      "options": [
+        {
+          "value": "text-light",
+          "label": "White"
+        },
+        {
+          "value": "text-dark",
+          "label": "Dark"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "checkbox",
+      "id": "atb_transparent",
+      "label": "Transparent background",
+      "default": true,
+      "info": ""
+    },
+    {
+      "type": "header",
+      "content": "Button",
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "atb_link_text",
+      "label": "Text",
+      "default": "View products",
+      "info": "Leave blank to link entire image"
+    },
+    {
+      "type": "text",
+      "id": "atb_link",
+      "label": "Link",
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_button_color",
+      "label": "Color",
+      "default": "btn--white",
+      "options": [
+        {
+          "value": "btn--primary",
+          "label": "Bright accent"
+        },
+        {
+          "value": "btn--secondary",
+          "label": "Secondary accent"
+        },
+        {
+          "value": "btn--link",
+          "label": "Link color"
+        },
+        {
+          "value": "btn--neutral",
+          "label": "Text color"
+        },
+        {
+          "value": "btn--black",
+          "label": "Black"
+        },
+        {
+          "value": "btn--white",
+          "label": "White"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_button_style",
+      "label": "Style",
+      "default": "hero__btn btn btn--large btn--outline caps",
+      "options": [
+        {
+          "value": "caps--large",
+          "label": "Capitalized text"
+        },
+        {
+          "value": "hero__btn btn btn--input caps",
+          "label": "Small button"
+        },
+        {
+          "value": "hero__btn btn btn--large caps",
+          "label": "Large button"
+        },
+        {
+          "value": "hero__btn btn btn--input btn--outline caps",
+          "label": "Small outline button"
+        },
+        {
+          "value": "hero__btn btn btn--large btn--outline caps",
+          "label": "Large outline button"
+        }
+      ],
+      "info": ""
+    }
+  ],
+  "warnings": []
+}ATB-SCHEMA
+{% endcomment %}
+
+
+{%- include 'atb-render' field:'section_id' -%}
+{%- assign section_id = val -%}
+{%- include 'atb-render' field:'atb_image' -%}
+{%- assign atb_image = val -%}
+{%- include 'atb-render' field:'atb_mobile_image' -%}
+{%- assign atb_mobile_image = val -%}
+{%- include 'atb-render' field:'atb_bg_position' -%}
+{%- assign atb_bg_position = val -%}
+{%- include 'atb-render' field:'atb_height' -%}
+{%- assign atb_height = val -%}
+{%- include 'atb-render' field:'atb_overlay_opacity' -%}
+{%- assign atb_overlay_opacity = val -%}
+{%- include 'atb-render' field:'atb_overlay_color' -%}
+{%- assign atb_overlay_color = val -%}
+{%- include 'atb-render' field:'atb_title' -%}
+{%- assign atb_title = val -%}
+{%- include 'atb-render' field:'atb_description' -%}
+{%- assign atb_description = val -%}
+{%- include 'atb-render' field:'atb_flex_align' -%}
+{%- assign atb_flex_align = val -%}
+{%- include 'atb-render' field:'atb_text_color' -%}
+{%- assign atb_text_color = val -%}
+{%- include 'atb-render' field:'atb_transparent' -%}
+{%- assign atb_transparent = val -%}
+{%- include 'atb-render' field:'atb_link_text' -%}
+{%- assign atb_link_text = val -%}
+{%- include 'atb-render' field:'atb_link' -%}
+{%- assign atb_link = val -%}
+{%- include 'atb-render' field:'atb_button_color' -%}
+{%- assign atb_button_color = val -%}
+{%- include 'atb-render' field:'atb_button_style' -%}
+{%- assign atb_button_style = val -%}
+{%- if atb_transparent == blank -%}
+{%- assign atb_transparent = false -%}
+{%- else -%}
+{%- assign atb_transparent = true -%}
+{%- endif -%}
+{%- assign atb_overlay_opacity = atb_overlay_opacity | plus: 0 -%}
+{%- assign atb_image_key = atb_image| split: '/files/' | last -%}{%- assign atb_image = images[atb_image_key] -%}{%- assign atb_mobile_image_key = atb_mobile_image| split: '/files/' | last -%}{%- assign atb_mobile_image = images[atb_mobile_image_key] -%}{%- assign no_image = images['no_image_comparison'] -%}
+
+<section id="shopify-section-{{section_id}}" class="shopify-section section-fullscreen">
+<!-- /sections/section-hero.liquid -->
+{%- assign transparency_class = '' -%}
+{%- if atb_transparent -%}
+  {%- assign transparency_class = 'hero__content--transparent' -%}
+{%- endif -%}
+
+{%- assign animation_anchor = '#hero--' | append: section_id -%}
+
+<div class="index-hero wide-image js-overflow-container {{ atb_text_color }}"
+  id="hero--{{ section_id }}"
+  data-section-id="{{ section_id }}"
+  data-section-type="hero"
+  data-overlay-header>
+  <div class="hero__content__wrapper {{ atb_flex_align }} {{ transparency_class }}">
+    <div class="hero__content js-overflow-content">
+      {% unless atb_title == '' %}
+        <h1 class="hero__title"
+          data-aos="hero"
+          data-aos-anchor="{{ animation_anchor }}"
+          data-aos-order="1">
+      {{ atb_title | escape }}</h1>{% endunless %}
+      {% unless atb_description == '' %}
+        <p class="hero__description h5--body"
+          data-aos="hero"
+          data-aos-anchor="{{ animation_anchor }}"
+          data-aos-order="2">
+          {{ atb_description }}
+        </p>
+      {% endunless %}
+      {% unless atb_link_text == '' %}
+        <a class="{{ atb_button_style }} {{ atb_button_color }}"
+          href="{{ atb_link }}"
+          data-aos="hero"
+          data-aos-anchor="{{ animation_anchor }}"
+          data-aos-order="3">
+        {{ atb_link_text | escape }}
+        </a>
+      {% endunless %}
+    </div>
+
+    {% if atb_link != blank %}
+      {% unless atb_link_text != blank %}
+        <a href="{{ atb_link }}" class="hero__content__link">&nbsp;</a>
+      {% endunless %}
+    {% endif %}
+  </div>
+  {% assign overlay_opacity = atb_overlay_opacity | times: 0.01 %}
+  <div class="image-overlay" style="background-color:{{ atb_overlay_color }} !important; opacity:{{ overlay_opacity }};"></div>
+
+  {%- assign desktop_image_modifier = '' -%}
+  {%- assign mobile_image = '' -%}
+  {%- if atb_mobile_image != blank -%}
+    {%- assign desktop_image_modifier = 'desktop' -%}
+    
+    {%- capture mobile_image -%}
+      {% render 'image-background', img_object: atb_mobile_image, frame_height_class: atb_height, bg_position: atb_bg_position, modifier: 'mobile' %}
+    {%- endcapture -%}
+  {%- endif -%}
+
+  {% render 'image-background', img_object: atb_image, frame_height_class: atb_height, bg_position: atb_bg_position, modifier: desktop_image_modifier %}
+
+  {{ mobile_image }}
+</div>
+
+
+</section>

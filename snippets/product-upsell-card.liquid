@@ -1,0 +1,143 @@
+{% comment %}
+  Renders list of products in grid layout
+
+  Accepts:
+  - product: {Object} product (required)
+
+  Usage:
+  {% render 'product-upsell-card', product: product %}
+{% endcomment %}
+
+{%- assign double_img = false -%}
+{%- assign hover_image = product.metafields.custom.product_card_alt_image.value
+  | default: product.media[1].preview_image
+-%}
+{%- if hover_image != blank and settings.image_hover_enable -%}
+  {%- assign double_img = true -%}
+{%- endif -%}
+{%- assign current_variant = product.selected_or_first_available_variant -%}
+
+{%- assign product_url = product.url | within: collection -%}
+
+<upsell-product-card class="product-upsell-card" data-handle="{{ product.handle }}">
+  <div class="product-upsell-card__image cart-item__image {% if double_img %}double__image{% endif %}">
+    <a href="{{- product.url -}}" aria-label="{{- product.title | strip_html | escape -}}">
+      <img
+        class="lazyload featured_image"
+        src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+        data-src="{{- product.featured_image | img_url: '180x' -}}"
+        alt="{{- product.title | strip_html | escape -}}"
+        data-aspectratio="{{- product.featured_image.aspect_ratio -}}"
+        data-sizes="auto"
+      >
+
+      {% if double_img %}
+        <img
+          class="lazyload hover_image"
+          src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+          data-src="{{- hover_image | img_url: '180x' -}}"
+          alt="{{- product.title | strip_html | escape -}}"
+          data-aspectratio="{{- hover_image.aspect_ratio -}}"
+          data-sizes="auto"
+        >
+      {% endif %}
+
+      <noscript>
+        <img src="{{- line_item | img_url: '180x' -}}" alt="{{- line_item.title | escape -}}">
+      </noscript>
+    </a>
+  </div>
+
+  <div class="product-upsell-card__content">
+    <h4 class="cart-item__title">
+      <a href="{{- product.url -}}">
+        {{ product.title | strip_html | escape }}
+      </a>
+    </h4>
+    <div class="product-upsell-card__content-wrapper">
+      <div class="product-upsell-card__content-info">
+        {%- if product.metafields.accentuate.tasting_notes_text != blank -%}
+          <p class="cart-item__selected-options">
+            {{ 'products.general.tastes_like' | t }}: {{ product.metafields.accentuate.tasting_notes_text }}
+          </p>
+        {%- else -%}
+          {%- if product.has_only_default_variant -%}
+            <p class="cart-item__selected-options">
+              {{ product.vendor }}
+            </p>
+          {%- else -%}
+            {%- for option in product.options_with_values -%}
+              <p class="cart-item__selected-options">
+                <span>
+                  {{- option.name -}}
+                  :</span
+                >
+                <span>{{- current_variant.options[forloop.index0] -}}</span>
+              </p>
+            {%- endfor -%}
+          {%- endif -%}
+        {%- endif -%}
+      </div>
+      <button
+        type="button"
+        class="btn btn--primary"
+        {% unless current_variant.available %}
+          disabled
+        {% endunless %}
+        data-upsell-add
+        data-selling-plan-group="{{ product.selling_plan_groups[0].id }}"
+        data-selling-plan-id="
+          {%- if product.selling_plan_groups != blank and current_variant.requires_selling_plan -%}
+            {{ product.selling_plan_groups[0].selling_plans[0].id }}
+          {%- endif -%}
+        "
+        data-variant-id="{{ current_variant.id }}"
+      >
+        <span>
+          <small class="available {% unless current_variant.available %}hide{% endunless %}">
+            {{- 'products.general.upsell_add_to_cart' | t -}}
+          </small>
+          <small class="sold-out {% if current_variant.available %}hide{% endif %}">
+            {{- 'products.product.sold_out' | t -}}
+          </small>
+        </span>
+      </button>
+    </div>
+    {% if product.selling_plan_groups != blank and current_variant.requires_selling_plan %}
+      <div class="product-upsell-card__content__subscription-select">
+        <label class="product-upsell-card__content__subscription-select__label" for="sellingPlanSelect-{{product.id}}"
+          >Ships every:</label
+        >
+        <select
+          class="product-upsell-card__content__subscription-select__select"
+          data-upsell-selling-plan-select
+          name=""
+          id="sellingPlanSelect-{{product.id}}"
+        >
+          {% for selling_plan in product.selling_plan_groups[0].selling_plans %}
+            {% liquid
+              if forloop.first
+                assign first_plan_extra_text = ' (Most Popular)'
+              else
+                assign first_plan_extra_text = ''
+              endif
+            %}
+            <option value="{{selling_plan.id}}">
+              {{ selling_plan.name | replace: 'Delivered every', '' | append: first_plan_extra_text }}
+            </option>
+          {% endfor %}
+        </select>
+      </div>
+    {% endif %}
+    <div class="product-upsell-card__content-price cart__price">
+      <span class="price{% if current_variant.compare_at_price > current_variant.price %} sale{% endif %}">
+        <span class="old-price {% unless current_variant.compare_at_price > current_variant.price %}hide{% endunless %}">
+          {{ current_variant.compare_at_price | money }}
+        </span>
+        <span class="new-price">
+          {{ current_variant.price | money }}
+        </span>
+      </span>
+    </div>
+  </div>
+</upsell-product-card>

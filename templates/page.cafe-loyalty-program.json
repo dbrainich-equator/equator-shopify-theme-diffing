@@ -1,0 +1,453 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "subheading": "",
+        "show_title": true,
+        "show_content": true,
+        "text_size": 2,
+        "align_text": "text-left",
+        "height": "margin--medium",
+        "width": "wrapper",
+        "text_color": "text-dark",
+        "bg_color": "#ffffff"
+      }
+    },
+    "6fea0fb2-d337-4bf1-8bea-4a557b52ee3d": {
+      "type": "section-hero",
+      "settings": {
+        "image": "shopify://shop_images/HomepageHeader03_web.jpg",
+        "mobile_image": "shopify://shop_images/HomepageHeader03_web.jpg",
+        "bg_position": "center-center",
+        "height": "screen-height-one-third",
+        "overlay_opacity": 50,
+        "overlay_color": "#000000",
+        "title": "Equator Cafe Rewards",
+        "description": "Earn points and unlock rewards at all our cafes locations.",
+        "flex_align": "align--middle-right",
+        "text_color": "text-light",
+        "transparent": true,
+        "link_text": "",
+        "link": "",
+        "button_color": "btn--white",
+        "button_style": "hero__btn btn btn--large btn--outline caps"
+      }
+    },
+    "1659389095be3824d4": {
+      "type": "section-slideshow",
+      "blocks": {
+        "16593890954bdb1bad-0": {
+          "type": "image",
+          "settings": {
+            "layout_slide": "full-width",
+            "bg_position": "left-center",
+            "overlay_opacity": 50,
+            "overlay_color": "#000000",
+            "title": "Subscribe & Save: Coffee Subscription",
+            "description": "Start a new coffee subscription today and get 20% off your first shipment!",
+            "flex_align": "align--middle-left",
+            "text_align": "left",
+            "content_paddings": "",
+            "text_color": "text-light",
+            "transparent": true,
+            "link_text": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "16593890954bdb1bad-0"
+      ],
+      "disabled": true,
+      "settings": {
+        "height": "image-height",
+        "transition": "slide",
+        "arrows_style": true,
+        "dots_style": "hidden",
+        "autoplay": false,
+        "autoplay_speed": 8
+      }
+    },
+    "1657830168660d18b2": {
+      "type": "section-rich-text",
+      "settings": {
+        "preheading": "Earn Cafe Rewards",
+        "title": "How It Works",
+        "text": "<p>Make every visit count. Earn Tiger Points every time you visit an Equator Cafe and redeem them for free coffee, snacks, and more.</p>",
+        "preheading_size": "h3",
+        "heading_size": "h2",
+        "text_size": 2,
+        "blocks_heading_size": 2,
+        "text_columns": 1,
+        "align_text": "text-center",
+        "button_text": "",
+        "button_url": "",
+        "button_color": "btn--neutral",
+        "button_style": "caps--large",
+        "height": "margin--medium",
+        "width": "wrapper--narrow",
+        "paddings": "60px",
+        "headings_transform": "uppercase",
+        "headings_weight": "bold",
+        "preheading_color": "#ed1c24",
+        "heading_color": "#000000",
+        "text_color": "text-dark",
+        "bg_color": "#ffffff"
+      }
+    },
+    "1659389445fef9d77b": {
+      "type": "section-text-row",
+      "blocks": {
+        "1659389445b4333aa7-0": {
+          "type": "text-item",
+          "settings": {
+            "icon_name": "icon-payment",
+            "icon_color": "#ed1c24",
+            "title": "GET THE APP",
+            "text": "Download the Equator Coffees app to automatically join our cafe rewards program."
+          }
+        },
+        "1659389445b4333aa7-1": {
+          "type": "text-item",
+          "settings": {
+            "icon_name": "icon-rating",
+            "icon_color": "#ed1c24",
+            "title": "Earn Points",
+            "text": "Earn Tiger Points for every dollar spent at Equator Cafes: whether ordering ahead online, on the app, or at the counter."
+          }
+        },
+        "1b7a1963-3308-4674-9544-01b7f4f347e7": {
+          "type": "text-item",
+          "settings": {
+            "icon_name": "icon-award",
+            "icon_color": "#ed1c24",
+            "title": "Redeem Your Rewards",
+            "text": "When you're ready, redeem those points for a cafe reward of your choice. Tiers range from a free cup of coffee to a free Chemex."
+          }
+        }
+      },
+      "block_order": [
+        "1659389445b4333aa7-0",
+        "1659389445b4333aa7-1",
+        "1b7a1963-3308-4674-9544-01b7f4f347e7"
+      ],
+      "settings": {
+        "heading": "",
+        "text_alignment": "center",
+        "icon_size": "icon--large",
+        "icon_alignment": "icon--top",
+        "text_color": "text-dark",
+        "heading_size": "h4",
+        "height": "margin--small",
+        "bg_color": "#ffffff"
+      }
+    },
+    "19e0eb7b-4a79-4f1e-86a0-54fcf785bee6": {
+      "type": "section-image-with-text",
+      "blocks": {
+        "template--14486473572434__19e0eb7b-4a79-4f1e-86a0-54fcf785bee6-1675101702d0d09ac6-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/CampaignPageAppImage_1513ccf6-9080-473c-bac3-b972f2a2808d.jpg",
+            "image_with": "section-one-half",
+            "bg_position": "center-center",
+            "margin_left": 0,
+            "margin_right": 0,
+            "overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "text_under_image": false,
+            "title": "",
+            "heading_size": "h1",
+            "description": "",
+            "flex_align": "align--middle-center",
+            "text_color": "text-light",
+            "transparent": true,
+            "link_text": "",
+            "product_for_link": "",
+            "btn_text_transform": "uppercase",
+            "link": "",
+            "button_color": "btn--white",
+            "button_style": "hero__btn btn btn--large btn--outline caps"
+          }
+        },
+        "template--14486473572434__19e0eb7b-4a79-4f1e-86a0-54fcf785bee6-1675101702d0d09ac6-1": {
+          "type": "text",
+          "settings": {
+            "content_settings": "",
+            "preheading": "Order Ahead. Skip the Line.",
+            "title": "Get the Equator App",
+            "text": "<p>Order ahead and skip the cafe line with the Equator Coffees mobile app.</p></br><p>Simply select your cafe, customize your drink and meet us at the designated pick-up area. You’ll be enjoying your coffee in no time!</p></br><p>The Equator Coffees app is available for download on both the <a href=\"https://apps.apple.com/us/app/equator-coffees/id1471436728\"><span style=\"text-decoration:underline\">App Store</span></a> and <a href=\"https://play.google.com/store/apps/details?id=com.speedetab.equatorcoffees.user&hl=en_US&gl=US\"><span style=\"text-decoration:underline\">Google Play Store</span></a>.</p>",
+            "preheading_size": "body",
+            "heading_size": "h2",
+            "text_size": 2,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "padding": "",
+            "padding_top": "",
+            "content_vertical_position": "",
+            "text_color": "text-dark",
+            "preheading_color": "#ed1c24",
+            "heading_color": "#000000",
+            "bg_color": "#ffffff",
+            "button_text": "Download Now",
+            "button_url": "https://apps.apple.com/us/app/equator-coffees/id1471436728",
+            "button_color": "btn--primary",
+            "button_style": "hero__btn btn btn--large btn--outline"
+          }
+        }
+      },
+      "block_order": [
+        "template--14486473572434__19e0eb7b-4a79-4f1e-86a0-54fcf785bee6-1675101702d0d09ac6-0",
+        "template--14486473572434__19e0eb7b-4a79-4f1e-86a0-54fcf785bee6-1675101702d0d09ac6-1"
+      ],
+      "settings": {
+        "height": "screen-height-one-half",
+        "padding": "brick--margin",
+        "borders": false,
+        "wrapper": false
+      }
+    },
+    "1657830669f2e3fd40": {
+      "type": "section-columns",
+      "blocks": {
+        "1657830669d0e7da4c-0": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/20210303EquatorCoffees_TigerCollectiveMorningRitual-PaddyOLeary-0098.jpg",
+            "bg_position": "center-center",
+            "title": "Download the Equator App",
+            "title_uppercase": false,
+            "text": "<p>Pick your go-to from our best-selling blends and single-origins, delivered to your door on your schedule. </p>",
+            "button_text": "Find my coffee now",
+            "button_url": "shopify://collections/coffee-subscriptions",
+            "button_color": "btn--primary",
+            "button_style": "caps--large",
+            "enable_video": false,
+            "video_link": ""
+          }
+        },
+        "1657830669d0e7da4c-1": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify://shop_images/202207_Equator_Coffees_Roastery-Michelle_Fleming-6069.jpg",
+            "bg_position": "center-center",
+            "title": "Let the experts choose",
+            "title_uppercase": false,
+            "text": "<p>Our curated subscriptions feature rotating coffees handpicked by our passionate roastery team. </p>",
+            "button_text": "Explore now",
+            "button_url": "shopify://collections/curated-subscriptions",
+            "button_color": "btn--primary",
+            "button_style": "caps--large",
+            "enable_video": false,
+            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
+          }
+        }
+      },
+      "block_order": [
+        "1657830669d0e7da4c-0",
+        "1657830669d0e7da4c-1"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "bg_color": "#ffffff",
+        "align_text": "text-left",
+        "width": "wrapper",
+        "equalize_height": true,
+        "photo_aspect_ratio": 1,
+        "enable_image": true
+      }
+    },
+    "4421aa34-10c5-4eb4-9eeb-3cbbcc07e6fb": {
+      "type": "page-faq",
+      "blocks": {
+        "template--14317395345490__4421aa34-10c5-4eb4-9eeb-3cbbcc07e6fb-1669919860ae197d28-0": {
+          "type": "heading",
+          "settings": {
+            "title": "Equator Cafe Rewards FAQ"
+          }
+        },
+        "template--14317395345490__4421aa34-10c5-4eb4-9eeb-3cbbcc07e6fb-1669919860ae197d28-2": {
+          "type": "question",
+          "settings": {
+            "title": "Where do I download the Equator App?",
+            "content": "<p>The Equator App is available for download on both the <a href=\"https://apps.apple.com/us/app/equator-coffees/id1471436728\"><span style=\"text-decoration:underline\">App Store</span></a> and <a href=\"https://play.google.com/store/apps/details?id=com.speedetab.equatorcoffees.user&hl=en_US&gl=US\"><span style=\"text-decoration:underline\">Google Play Store</span></a>.</p>"
+          }
+        },
+        "template--14317395345490__4421aa34-10c5-4eb4-9eeb-3cbbcc07e6fb-1669919860ae197d28-3": {
+          "type": "question",
+          "settings": {
+            "title": "How do I order online for Equator Cafes?",
+            "content": "<p>You can <a href=\"https://order.thanx.com/equator\"><span style=\"text-decoration:underline\">place your cafe orders online here</span></a>.</p><p>Create an account, or log in, and select the Equator Cafe location of your choice to place your order. In addition to placing your order and browsing our cafe menu, you can see your available rewards, view your past order history, and add new registered cards.</p><p>After placing your order, you will see an estimated pick up time for pickup at your selected Equator cafe.</p><p>Every time you make a purchase with one of your registered cards — online, on the app, or in person — you will earn Tiger Points.</p>"
+          }
+        },
+        "09474ef6-03e1-437a-816e-f0a8825f61d6": {
+          "type": "question",
+          "settings": {
+            "title": "How do I place an order using the Equator App?",
+            "content": "<p>After downloading the Equator App and creating an account, select the Equator Cafe location of your choice and begin browsing the menu to place your first order.</p><p>Once you proceed to checkout, register a credit card, confirm your Equator Cafe pickup location, and finalize your order. Your order will soon be available for pickup at your selected Equator Cafe.</p><p>You automatically earn Tiger Points with every purchase you make on the Equator App!</p>"
+          }
+        },
+        "d7eebea6-c5cd-4d6a-8a4f-11dc584d5038": {
+          "type": "question",
+          "settings": {
+            "title": "How do I start earning Tiger Points?",
+            "content": "<p>To start earning Tiger Points, register one or more credit cards on either your Equator App or our <a href=\"https://order.thanx.com/equator\"><span style=\"text-decoration:underline\">Order Ahead online dashboard</span></a>.</p><p>With every purchase you make using a registered card, you will earn Tiger Points. You have the option to register multiple credit cards on your account; purchases made on all of them will all contribute towards the same Tiger Points total.</p>"
+          }
+        },
+        "c5c007be-5690-4299-b4e1-dc9c6e0de3a4": {
+          "type": "question",
+          "settings": {
+            "title": "How can I register a credit card?",
+            "content": "<p>Registering a card makes it easier to place your orders and start earning Tiger Points. You can register your preferred credit cards on both the Equator App and our online Order Ahead online dashboard. </p><p>To register a card on the Equator App, open the menu and click on <em>Register Cards</em>. Click <em>Add a new card </em>to register a new credit card for your account. Existing cards can be removed by clicking <em>Edit</em>.</p><p>To register a card on our Order Ahead online dashboard, click on the profile icon and click on <em>Saved Cards </em>to register a new credit card for your account. Existing cards can be removed by clicking the trash can icon beside the card.</p><p>Registered cards will earn Tiger Points, wherever and whenever you use them for purchases at an Equator Cafe. If removed, a registered card will no longer continue earning Tiger Points.</p>"
+          }
+        },
+        "1a4685b3-757f-4cf6-9129-537690a2c10f": {
+          "type": "question",
+          "settings": {
+            "title": "Do you store my credit card information?",
+            "content": "<p>No— because both our app and online dashboard are integrated with financial services like VISA & Mastercard, your credit card information remains secure and fully encrypted.</p><p>We never see, alter, or save your credit card information — VISA, Mastercard, etc. just mark your card as enrolled with our Thanx, our app & order ahead provider.</p>"
+          }
+        },
+        "85740d62-b7ad-4580-b2d6-7af75d39e5e5": {
+          "type": "question",
+          "settings": {
+            "title": "Do I need to be logged in to earn Tiger Points?",
+            "content": "<p>You must be logged in to redeem rewards using your Tiger Points, but not to earn them!</p><p>Registered cards will earn you Tiger Points, wherever and whenever you use them for purchases at an Equator Cafe— online, on the app, and in person.</p><p>You can redeem rewards using your Tiger Points at any time from both the Equator App and our Order Ahead online dashboard.</p>"
+          }
+        },
+        "a366c6f3-9470-41d9-bdaf-1c2155238063": {
+          "type": "question",
+          "settings": {
+            "title": "Where can I find my Tiger Points total?",
+            "content": "<p>You can see your Tiger Points progress at any time from both the Equator App and our Order Ahead online dashboard.</p><p>To check your Tiger Points total on the Equator App, open the menu and click on <em>Rewards. </em>Your current Tiger Points total will be displayed below, along with a list of available rewards to spend your points on.</p><p>To check your Tiger Points total on our Order Ahead online dashboard, click on the All <em>Rewards </em>drop-down menu in the upper righthand corner of your screen. Your current Tiger Points total will be displayed below, along with a list of available rewards to spend your points on.</p>"
+          }
+        },
+        "acb0a8ff-6005-463f-9eb3-f2c22e487667": {
+          "type": "question",
+          "settings": {
+            "title": "How can I redeem a reward?",
+            "content": "<p>Tiger Points can be redeemed for Rewards: we have a variety of rewards tiers to choose from, ranging from a free cup of coffee to a free Chemex.</p><p>You can redeem your Tiger Points for rewards at any time from both the Equator App or our Order Ahead online portal. </p><p>To redeem rewards using the Equator App:</p><p>1. Add the items you’d like to order and open your <em>Cart</em> by clicking the cart icon.</p><p>2. Eligible rewards will appear above; scroll through the available tiers and select “Apply Reward” to redeem Tiger Points for the reward of your choice. Only one reward can be applied per order.</p><p>3. The applicable item discount will automatically be reflected in your order total below.</p><p>4. Click <em>Continue </em>to proceed to checkout and finish redeeming your reward.</p><p></p><p>To redeem rewards using the Order Ahead online portal:</p><p>1. Add the items you’d like to order and open your <em>Cart</em> by clicking the cart icon.</p><p>2. Eligible rewards will appear above; scroll through the available tiers and select “Apply Reward” to redeem Tiger Points for the reward of your choice. Only one reward can be applied per order.</p><p>3. The applicable item discount will automatically be reflected in your order total below.</p><p>4. Click <em>Continue </em>to proceed to checkout and finish redeeming your reward.</p>"
+          }
+        },
+        "cfcad35d-b94d-4745-aa5a-f09c987b101d": {
+          "type": "question",
+          "settings": {
+            "title": "Where are these rewards redeemable?",
+            "content": "<p>Tiger Points can be used to redeem Cafe Rewards at any Equator Cafe location. Just be sure to select the cafe of your choice during checkout. </p><p>Cafe Rewards must be redeemed using the Equator App or our Order Ahead online dashboard. In person orders earn you Tiger Points, but are not eligible for reward redemption.</p><p>Tiger Points are for use on cafe orders with the Equator App and our Order Ahead online dashboard only, and are not eligible for use with orders placed at equatorcoffees.com.</p>"
+          }
+        },
+        "0739cbcd-f5a2-4ea6-8dd1-6c23477c55b7": {
+          "type": "question",
+          "settings": {
+            "title": "Can I still use my existing $5 OFF cafe reward?",
+            "content": "<p>Yes you can! You will continue to see your existing $5 OFF cafe reward listed under your rewards, available to be used with any future order.</p>"
+          }
+        },
+        "722b23aa-ac4c-4125-8cbe-a81897aa269d": {
+          "type": "question",
+          "settings": {
+            "title": "Do I lose my existing progress towards a $5 OFF cafe reward?",
+            "content": "<p>Any existing progress you previously had towards a $5 OFF cafe reward will be replaced by the exact equivalent value in Tiger Points. Your progress has just been transferred to our points program.</p><p>$1 spent at an Equator Cafe earns you 1 Tiger Point. </p>"
+          }
+        },
+        "61d76e84-05d0-4463-a532-1e2f9588e3e7": {
+          "type": "question",
+          "settings": {
+            "title": "Do Tiger Points ever expire?",
+            "content": "<p>If left unredeemed in your account, Tiger Points will expire 12 months after your last registered purchase.</p>"
+          }
+        },
+        "42801cab-0401-43a0-a2b9-d9e4a94a4da2": {
+          "type": "question",
+          "settings": {
+            "title": "How do I contact support?",
+            "content": "<p>To contact support with any questions about our cafe rewards program, open the menu in your Equator App and click on <em>Support</em>. From here, you can view a more extensive app FAQ list or submit a support ticket to our team.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "template--14317395345490__4421aa34-10c5-4eb4-9eeb-3cbbcc07e6fb-1669919860ae197d28-0",
+        "template--14317395345490__4421aa34-10c5-4eb4-9eeb-3cbbcc07e6fb-1669919860ae197d28-2",
+        "template--14317395345490__4421aa34-10c5-4eb4-9eeb-3cbbcc07e6fb-1669919860ae197d28-3",
+        "09474ef6-03e1-437a-816e-f0a8825f61d6",
+        "d7eebea6-c5cd-4d6a-8a4f-11dc584d5038",
+        "c5c007be-5690-4299-b4e1-dc9c6e0de3a4",
+        "1a4685b3-757f-4cf6-9129-537690a2c10f",
+        "85740d62-b7ad-4580-b2d6-7af75d39e5e5",
+        "a366c6f3-9470-41d9-bdaf-1c2155238063",
+        "acb0a8ff-6005-463f-9eb3-f2c22e487667",
+        "cfcad35d-b94d-4745-aa5a-f09c987b101d",
+        "0739cbcd-f5a2-4ea6-8dd1-6c23477c55b7",
+        "722b23aa-ac4c-4125-8cbe-a81897aa269d",
+        "61d76e84-05d0-4463-a532-1e2f9588e3e7",
+        "42801cab-0401-43a0-a2b9-d9e4a94a4da2"
+      ],
+      "settings": {
+        "width": "wrapper",
+        "height": "margin--small",
+        "text_color": "text-dark",
+        "bg_color": "#ffffff"
+      }
+    },
+    "cs_flex_image_text_bT3VxP": {
+      "type": "cs-flex-image-text",
+      "blocks": {
+        "text_fNwUBr": {
+          "type": "text",
+          "settings": {
+            "text": "Drinking good coffee"
+          }
+        },
+        "image_NxqBdU": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/EQ_Tiger_RED_916f6202-6346-4792-8532-ae1495615b30.png"
+          }
+        },
+        "text_HHcU6Q": {
+          "type": "text",
+          "settings": {
+            "text": "leads to good things"
+          }
+        }
+      },
+      "block_order": [
+        "text_fNwUBr",
+        "image_NxqBdU",
+        "text_HHcU6Q"
+      ],
+      "name": "CS Flex Image with Text",
+      "settings": {
+        "section_background": "",
+        "section_font_color": "#ed1c24",
+        "top_margin": 0,
+        "bottom_margin": 0,
+        "top_padding": 5,
+        "bottom_padding": 2
+      }
+    }
+  },
+  "order": [
+    "main",
+    "6fea0fb2-d337-4bf1-8bea-4a557b52ee3d",
+    "1659389095be3824d4",
+    "1657830168660d18b2",
+    "1659389445fef9d77b",
+    "19e0eb7b-4a79-4f1e-86a0-54fcf785bee6",
+    "1657830669f2e3fd40",
+    "4421aa34-10c5-4eb4-9eeb-3cbbcc07e6fb",
+    "cs_flex_image_text_bT3VxP"
+  ]
+}

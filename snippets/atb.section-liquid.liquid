@@ -1,0 +1,88 @@
+{% comment %}
+ATB-SCHEMA{
+  "name": "Custom Liquid",
+  "id": "section-liquid",
+  "banner": "",
+  "icon": "",
+  "tags": "",
+  "description": "",
+  "class": "",
+  "settings": [
+    {
+      "type": "text",
+      "id": "section_id",
+      "label": "Section ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": ""
+    },
+    {
+      "type": "liquid",
+      "id": "atb_custom_liquid",
+      "label": "Custom Liquid",
+      "info": "Add app snippets or other Liquid code to create advanced customizations."
+    },
+    {
+      "type": "text",
+      "id": "atb_heading",
+      "label": "Heading",
+      "info": ""
+    },
+    {
+      "type": "wysiwyg",
+      "id": "atb_text",
+      "label": "Text",
+      "info": ""
+    },
+    {
+      "type": "checkbox",
+      "id": "atb_add_spacing",
+      "label": "Add spacing",
+      "info": ""
+    }
+  ],
+  "warnings": []
+}ATB-SCHEMA
+{% endcomment %}
+
+
+{%- include 'atb-render' field:'section_id' -%}
+{%- assign section_id = val -%}
+{%- include 'atb-render' field:'atb_custom_liquid' -%}
+{%- assign atb_custom_liquid = val -%}
+{%- include 'atb-render' field:'atb_heading' -%}
+{%- assign atb_heading = val -%}
+{%- include 'atb-render' field:'atb_text' -%}
+{%- assign atb_text = val -%}
+{%- include 'atb-render' field:'atb_add_spacing' -%}
+{%- assign atb_add_spacing = val -%}
+{%- if atb_add_spacing == blank -%}
+{%- assign atb_add_spacing = false -%}
+{%- else -%}
+{%- assign atb_add_spacing = true -%}
+{%- endif -%}
+{%- assign no_image = images['no_image_comparison'] -%}
+
+<section id="shopify-section-{{section_id}}" class="shopify-section ">
+{%- assign custom_liquid = atb_custom_liquid -%}
+{%- assign heading = atb_heading -%}
+{%- assign text = atb_text | newline_to_br -%}
+{%- assign add_spacing = atb_add_spacing -%}
+
+{%- if custom_liquid != blank -%}
+  <section class="custom-liquid {% if add_spacing %}custom-liquid--spacing{% endif %}">
+  
+    {%- if heading != blank -%}
+      <h2 class="h2 custom-liquid__heading">{{ heading }}</h2>
+    {%- endif -%}
+    
+    {%- if text != blank -%}
+      <p class="custom-liquid__text">{{ text }}</p>
+    {%- endif -%}
+    <div class="custom-liquid__liquid">
+      {{ atb_custom_liquid }}
+    </div>
+  </section>
+{%- endif -%}
+
+
+</section>

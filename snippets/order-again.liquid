@@ -1,0 +1,104 @@
+{%- comment -%}
+  - Renders last 1–4 unique products from the customer's order history
+{%- endcomment -%}
+{%- if customer and customer.orders_count > 0 -%}
+  {%- comment -%}
+    Collect up to last 12 unique product handles
+  {%- endcomment -%}
+  {%- assign seen = ',' -%}
+  {%- assign selected = '' -%}
+  {%- assign count = 0 -%}
+  {%- for order in customer.orders -%}
+    {%- for line in order.line_items -%}
+      {%- assign p = line.product -%}
+      {%- if p and count < 12 -%}
+        {%- assign key = ',' | append: p.handle | append: ',' -%}
+        {%- unless seen contains key -%}
+          {%- assign selected = selected | append: p.handle | append: ',' -%}
+          {%- assign seen = seen | append: p.handle | append: ',' -%}
+          {%- assign count = count | plus: 1 -%}
+        {%- endunless -%}
+      {%- endif -%}
+    {%- endfor -%}
+    {%- if count >= 12 -%}{% break %}{%- endif -%}
+  {%- endfor -%}
+
+  {%- assign handles = selected | split: ',' | uniq | compact -%}
+
+  {%- comment -%}
+    Count how many are renderable ie product exists, has a URL, and has at least one image.
+  {%- endcomment -%}
+  {%- assign renderable_count = 0 -%}
+  {%- for h in handles -%}
+    {%- if renderable_count >= 4 -%}{% break %}{%- endif -%}
+    {%- assign product = all_products[h] -%}
+    {%- if product and product.url != blank -%}
+      {%- assign has_img = false -%}
+      {%- if product.featured_image -%}
+        {%- assign has_img = true -%}
+      {%- elsif product.images and product.images.size > 0 -%}
+        {%- assign has_img = true -%}
+      {%- endif -%}
+      {%- if has_img -%}
+        {%- assign renderable_count = renderable_count | plus: 1 -%}
+      {%- endif -%}
+    {%- endif -%}
+  {%- endfor -%}
+
+  {%- if renderable_count > 0 -%}
+    <link rel="preload" as="script" href="{{ 'ls.bgset.min.js' | asset_url }}">
+    <script src="{{ 'ls.bgset.min.js' | asset_url }}" async></script>
+
+    <section class="index-products layout--grid" id="order-again">
+      <div class="grid-container">
+        <div class="grid__heading-holder text-left">
+          <h2 class="grid__heading">Order again</h2>
+        </div>
+
+        <div class="product-grid-outer">
+          <div
+            class="product-grid{% unless settings.product_grid_outline %} product-grid--borderless{% endunless %}"
+            id="order-again-grid"
+            data-equalize-height="true"
+          >
+            {%- assign grid_strings = 'large-up--one-quarter medium--one-quarter small--one-half' -%}
+
+            {%- comment -%}
+              Render up to 4 valid products,
+              skipping anything without URL or image.
+            {%- endcomment -%}
+            {%- assign rendered = 0 -%}
+            {%- for h in handles -%}
+              {%- if rendered >= 4 -%}{% break %}{%- endif -%}
+              {%- assign product = all_products[h] -%}
+              {%- if product and product.url != blank -%}
+                {%- assign has_img = false -%}
+                {%- if product.featured_image -%}
+                  {%- assign has_img = true -%}
+                {%- elsif product.images and product.images.size > 0 -%}
+                  {%- assign has_img = true -%}
+                {%- endif -%}
+
+                {%- if has_img -%}
+                  {%- assign animation_delay = rendered -%}
+                  {%- render 'product-card',
+                    product: product,
+                    grid_strings: grid_strings,
+                    animation_delay: animation_delay,
+                    animation_anchor: '#order-again-grid'
+                  -%}
+                  {%- assign rendered = rendered | plus: 1 -%}
+                {%- endif -%}
+              {%- endif -%}
+            {%- endfor -%}
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <style>
+      #order-again-grid .slideup { display: none !important; } /* hide quick-add/customize feature */
+      #order-again .grid-container { padding-left: 0.75rem; padding-right: 0.75rem; }
+    </style>
+  {%- endif -%}
+{%- endif -%}

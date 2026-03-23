@@ -1,0 +1,331 @@
+{% comment %}
+ATB-SCHEMA{
+  "name": "Text promo",
+  "max_blocks": 3,
+  "id": "text-promo",
+  "banner": "",
+  "icon": "",
+  "tags": "",
+  "description": "",
+  "class": "",
+  "settings": [
+    {
+      "type": "text",
+      "id": "section_id",
+      "label": "Section ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": ""
+    },
+    {
+      "type": "checkbox",
+      "id": "atb_border",
+      "label": "Show border",
+      "default": true,
+      "info": ""
+    },
+    {
+      "type": "color",
+      "id": "atb_bg_color",
+      "label": "Background color",
+      "default": "#f7f7f7",
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_text_color",
+      "label": "Text color",
+      "default": "text-dark",
+      "options": [
+        {
+          "value": "text-light",
+          "label": "White"
+        },
+        {
+          "value": "text-dark",
+          "label": "Dark"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_width",
+      "label": "Width",
+      "default": "wrapper--full",
+      "options": [
+        {
+          "value": "wrapper",
+          "label": "Normal"
+        },
+        {
+          "value": "wrapper--narrow",
+          "label": "Narrow"
+        },
+        {
+          "value": "wrapper--full",
+          "label": "Wide"
+        },
+        {
+          "value": "",
+          "label": "Full"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "header",
+      "content": "Background image (optional)",
+      "info": ""
+    },
+    {
+      "type": "image_picker",
+      "id": "atb_image",
+      "label": "Image",
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_bg_position",
+      "label": "Position",
+      "default": "center-center",
+      "options": [
+        {
+          "label": "Top",
+          "value": "center-top"
+        },
+        {
+          "label": "Right",
+          "value": "right-center"
+        },
+        {
+          "label": "Center",
+          "value": "center-center"
+        },
+        {
+          "label": "Left",
+          "value": "left-center"
+        },
+        {
+          "label": "Bottom",
+          "value": "center-bottom"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "range",
+      "id": "atb_overlay_opacity",
+      "label": "Overlay opacity",
+      "info": "Increase contrast for legible text.",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "%",
+      "default": 0
+    },
+    {
+      "type": "color",
+      "id": "atb_overlay_color",
+      "label": "Overlay color",
+      "default": "#000",
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "block_button_text",
+      "label": "Text",
+      "default": "Shop now",
+      "repeatable": "block",
+      "info": "",
+      "conditional": "block_type:button"
+    },
+    {
+      "type": "text",
+      "id": "block_button_url",
+      "label": "Link",
+      "repeatable": "block",
+      "info": "",
+      "conditional": "block_type:button"
+    },
+    {
+      "type": "select",
+      "id": "block_button_color",
+      "label": "Color",
+      "default": "btn--neutral",
+      "options": [
+        {
+          "value": "btn--primary",
+          "label": "Bright accent"
+        },
+        {
+          "value": "btn--secondary",
+          "label": "Secondary accent"
+        },
+        {
+          "value": "btn--link",
+          "label": "Link color"
+        },
+        {
+          "value": "btn--neutral",
+          "label": "Text color"
+        },
+        {
+          "value": "btn--black",
+          "label": "Black"
+        },
+        {
+          "value": "btn--white",
+          "label": "White"
+        }
+      ],
+      "repeatable": "block",
+      "info": "",
+      "conditional": "block_type:button"
+    },
+    {
+      "type": "select",
+      "id": "block_button_style",
+      "label": "Style",
+      "default": "caps--large",
+      "options": [
+        {
+          "value": "caps--large",
+          "label": "Capitalized text"
+        },
+        {
+          "value": "hero__btn btn btn--input caps",
+          "label": "Small button"
+        },
+        {
+          "value": "hero__btn btn btn--large caps",
+          "label": "Large button"
+        },
+        {
+          "value": "hero__btn btn btn--input btn--outline caps",
+          "label": "Small outline button"
+        },
+        {
+          "value": "hero__btn btn btn--large btn--outline caps",
+          "label": "Large outline button"
+        }
+      ],
+      "repeatable": "block",
+      "info": "",
+      "conditional": "block_type:button"
+    },
+    {
+      "type": "wysiwyg",
+      "id": "block_title",
+      "label": "Heading",
+      "default": "Text promo",
+      "repeatable": "block",
+      "info": "",
+      "conditional": "block_type:heading"
+    },
+    {
+      "type": "wysiwyg",
+      "id": "block_content",
+      "label": "Text",
+      "default": "Advertise a promotion or a sale",
+      "repeatable": "block",
+      "info": "",
+      "conditional": "block_type:text"
+    }
+  ],
+  "warnings": []
+}ATB-SCHEMA
+{% endcomment %}
+
+
+{%- include 'atb-render' field:'section_id' -%}
+{%- assign section_id = val -%}
+{%- include 'atb-render' field:'atb_border' -%}
+{%- assign atb_border = val -%}
+{%- include 'atb-render' field:'atb_bg_color' -%}
+{%- assign atb_bg_color = val -%}
+{%- include 'atb-render' field:'atb_text_color' -%}
+{%- assign atb_text_color = val -%}
+{%- include 'atb-render' field:'atb_width' -%}
+{%- assign atb_width = val -%}
+{%- include 'atb-render' field:'atb_image' -%}
+{%- assign atb_image = val -%}
+{%- include 'atb-render' field:'atb_bg_position' -%}
+{%- assign atb_bg_position = val -%}
+{%- include 'atb-render' field:'atb_overlay_opacity' -%}
+{%- assign atb_overlay_opacity = val -%}
+{%- include 'atb-render' field:'atb_overlay_color' -%}
+{%- assign atb_overlay_color = val -%}
+{%- include 'atb-render' field:'block_button_text' -%}
+{%- assign block_button_text = val -%}
+{%- include 'atb-render' field:'block_button_url' -%}
+{%- assign block_button_url = val -%}
+{%- include 'atb-render' field:'block_button_color' -%}
+{%- assign block_button_color = val -%}
+{%- include 'atb-render' field:'block_button_style' -%}
+{%- assign block_button_style = val -%}
+{%- include 'atb-render' field:'block_title' -%}
+{%- assign block_title = val -%}
+{%- include 'atb-render' field:'block_content' -%}
+{%- assign block_content = val -%}
+{%- if atb_border == blank -%}
+{%- assign atb_border = false -%}
+{%- else -%}
+{%- assign atb_border = true -%}
+{%- endif -%}
+{%- assign atb_overlay_opacity = atb_overlay_opacity | plus: 0 -%}
+{%- assign atb_image_key = atb_image| split: '/files/' | last -%}{%- assign atb_image = images[atb_image_key] -%}{%- assign no_image = images['no_image_comparison'] -%}
+
+<section id="shopify-section-{{section_id}}" class="shopify-section ">
+<!-- /sections/text-promo.liquid -->
+
+{%- liquid
+  assign classes = ""
+  if atb_border
+    assign classes = classes | append: " text-promo-inner--border"
+  endif
+
+  if atb_image != blank
+    assign classes = classes | append: " lazyload" 
+  endif
+-%}
+
+<section class="text-promo {{ atb_width }}" data-section-type="promo" data-section-id="{{ section_id }}">
+  <div class="text-promo-inner {{ atb_text_color }} {{ classes }}"
+    {% if atb_image != blank %} 
+      style="background-position: {{ atb_bg_position | replace: '-', ' ' }};"
+      data-bgset="{% render 'bgset', image: atb_image %}"
+      role="img"
+      aria-label="{{ image.alt | strip_html | escape }}"
+    {% else %}
+      style="background-color: {{ atb_bg_color }};"
+    {% endif %}>
+    {% for block0 in blocks %}
+      {%- case block_type[forloop.index0] -%}
+        {%- when '@app' -%}
+          <div class="standard__app" {{ block.shopify_attributes }}>
+            {% render block %}
+          </div>
+        {%- when 'button' -%}
+          <a href="{{ block_button_url[forloop.index0] }}"
+            class="standard__cta {{ block_button_style[forloop.index0] }} {{ block_button_color[forloop.index0] }}" {{ block.shopify_attributes }}>
+            {{ block_button_text[forloop.index0] }}
+          </a>
+        {%- when 'heading' -%}
+          <h2 class="h4 standard__heading" {{ block.shopify_attributes }}>
+            {{ block_title[forloop.index0] }}
+          </h2>
+        {%- when 'text' -%}
+          <div class="standard__rte" {{ block.shopify_attributes }}>
+            {{ block_content[forloop.index0] }}
+          </div>
+      {% endcase %}
+    {% endfor %}
+
+    {% if atb_image != blank %} 
+      {% assign overlay_opacity = atb_overlay_opacity | times: 0.01 %}
+      <div class="image-overlay" style="background-color:{{ atb_overlay_color }} !important; opacity:{{ overlay_opacity }};"></div>
+    {% endif %}
+  </div>
+</section>
+
+</section>

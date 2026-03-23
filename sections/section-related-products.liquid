@@ -1,0 +1,48 @@
+{%- assign related_products = product.metafields.my_fields.related_products.value | default: collections[section.settings.default_collection].products -%}
+{%- assign heading = section.settings.heading -%}
+{%- assign current_product_id = product.id -%}
+
+{%- if related_products != blank-%}
+  <section class="products-related" data-section-id="{{ section.id }}" data-section-type="slideshow">
+    {%- if heading != blank -%}
+      <h2 class="products-related__heading">{{ heading }}</h2>
+    {%- endif -%}
+  
+    <ul class="products-related__grid unstyled slider--mobile-only flickity-button-circle" data-slider="{{ section.id }}" data-arrows="true" data-dots="hidden" data-watch-css="true" data-cell-align="left">
+      {%- for product in related_products limit: 6 -%}
+        {%- if current_product_id != product.id  -%}
+          <li class="products-related__item" data-slide="{{ product.id }}">
+            {%- render 'product-card', product: product, index: forloop.index -%}
+          </li>
+        {%- endif -%}
+      {%- endfor -%}
+    </ul>
+  </section>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Related products",
+  "templates": ["product"],
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Save with set"
+    },
+    {
+      "type": "collection",
+      "id": "default_collection",
+      "label": "Default collection",
+      "info": "Default collection, if metafield field is empty"
+    }
+  ],
+  "presets": [
+    {
+      "category": "Related Products",
+      "name":"Related products"
+    }
+  ]
+}
+{% endschema %}

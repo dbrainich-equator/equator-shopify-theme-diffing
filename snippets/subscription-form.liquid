@@ -1,0 +1,226 @@
+<div class="product__subs__wrap">
+  <fieldset class="product__subs" data-subscription-selectors>
+    {% comment %}
+      The input with name="selling_plan" submits to cart
+      <input type="hidden" name="selling_plan" value="{{ product.selected_selling_plan.id }}" />
+    {% endcomment %}
+    <legend class="visually-hidden">{{ 'products.product.subscription' | t }}</legend>
+
+    {% for selling_plan_group in product.selling_plan_groups %}
+      <div class="product__subs__group product__subs__group-plans">
+        <label class="product__subs__option">
+          <input
+            type="radio"
+            data-toggles-group
+            name="selling-plan-group"
+            data-purchase-type="subscription"
+            value="{{ selling_plan_group.id }}"
+            {% if selling_plan_group.selling_plan_selected or product.requires_selling_plan %}
+              checked
+            {% endif %}
+          >
+          {% if product.tags contains 'type_curated' %}
+            <span>Subscribe</span>
+          {% else %}
+            <span>Subscribe & Save</span>
+          {% endif %}
+          <div class="product__price__wrap">
+            <div class="product__price" data-price-wrapper>
+              {% if product.tags contains 'prepaid_sub' %}
+                <s class="product__price--strike" data-compare-price>{{ current_variant.compare_at_price | money }}</s>
+                <span class="product__price" data-product-price>{{ current_variant.price | money }} </span>
+              {% else %}
+                {% if product.tags contains 'type_curated' %}
+                  <s class="product__price--strike" data-compare-price>
+                    {{- current_variant.compare_at_price | money -}}
+                  </s>
+                  <span class="product__price" data-product-price>{{ current_variant.price | money }}</span>
+                {% else %}
+                  {% if product.tags contains 'seasonal_blend_subscription' %}
+                    <s class="product__price--strike" data-compare-price>
+                      {{- current_variant.compare_at_price | money -}}
+                    </s>
+                    <span class="product__price" data-product-price>{{ current_variant.price | money }}</span>
+                  {% else %}
+                    <s class="product__price--strike product__price--sale" data-subscr-compare-price>
+                      {{- current_variant.price | money -}}
+                    </s>
+                    <span class="product__price" data-subscr-plan-price>{{ current_variant.price | money }}</span>
+                  {% endif %}
+                {% endif %}
+              {% endif %}
+            </div>
+          </div>
+        </label>
+
+        <div
+          class="product__subs__plans {% unless selling_plan_group.selling_plan_selected or product.requires_selling_plan %} hide{% endunless %}"
+          data-group-toggle="{{ selling_plan_group.id }}"
+        >
+          <select
+            name="selling_plan"
+            data-selling-plan-select
+            class="product__subs__plans-select select-popout__toggle"
+            {% unless selling_plan_group.selling_plan_selected or product.requires_selling_plan %}
+              disabled
+            {% endunless %}
+          >
+            {% for plan in selling_plan_group.selling_plans %}
+              {% if product.tags contains 'prepaid_sub' %}
+                <option
+                  value="{{ plan.id }}"
+                  {% if plan.selected %}
+                    selected
+                  {% endif %}
+                >
+                  Delivered monthly for 3 months
+                </option>
+              {% else %}
+                {% if product.tags contains 'type_curated' %}
+                  <option
+                    value="{{ plan.id }}"
+                    {% if plan.selected %}
+                      selected
+                    {% endif %}
+                  >
+                    {{ plan.name }} and get 20% off the first bag
+                  </option>
+                {% else %}
+                  {% if product.tags contains 'type_tea sachets' %}
+                    <option
+                      value="{{ plan.id }}"
+                      {% if plan.selected %}
+                        selected
+                      {% endif %}
+                    >
+                      {{ plan.name }} and save 10% every box
+                    </option>
+                  {% else %}
+                    {% if product.tags contains 'type_instant' %}
+                      <option
+                        value="{{ plan.id }}"
+                        {% if plan.selected %}
+                          selected
+                        {% endif %}
+                      >
+                        {{ plan.name }} and save 10% every box
+                      </option>
+                    {% else %}
+                      {% if product.tags contains 'type_espresso pods' %}
+                        <option
+                          value="{{ plan.id }}"
+                          {% if plan.selected %}
+                            selected
+                          {% endif %}
+                        >
+                          {{ plan.name }} and save 10% every box
+                        </option>
+                      {% else %}
+                        {% if product.tags contains 'Matcha' %}
+                          <option
+                            value="{{ plan.id }}"
+                            {% if plan.selected %}
+                              selected
+                            {% endif %}
+                          >
+                            {{ plan.name }} and save 10% on every tin
+                          </option>
+                        {% else %}
+                          <option
+                            value="{{ plan.id }}"
+                            {% if plan.selected %}
+                              selected
+                            {% endif %}
+                          >
+                            {{ plan.name }} and save 10% every bag
+                          </option>
+                        {% endif %}
+                      {% endif %}
+                    {% endif %}
+                  {% endif %}
+                {% endif %}
+              {% endif %}
+            {% endfor %}
+          </select>
+
+          {%- if subscriptions_text != blank -%}
+            <div class="product__subs__text">{{ subscriptions_text }}</div>
+          {%- endif -%}
+        </div>
+      </div>
+    {% endfor %}
+
+    <div style="margin-bottom: 20px;"></div>
+
+    {% unless product.requires_selling_plan %}
+      <div class="product__subs__group">
+        <label class="product__subs__option">
+          <input
+            type="radio"
+            name="selling-plan-group"
+            value=""
+            data-toggles-group
+            data-purchase-type="one-time"
+            class="input-one-time-purchase"
+            {% unless product.selected_selling_plan %}
+              checked
+            {% endunless %}
+          >
+          <span>{{ 'products.product.one_time_purchase' | t }}</span>
+
+          <div class="product__price__wrap">
+            <div class="product__price" data-price-wrapper>
+              <s class="product__price--strike" data-one-time-compare-price>
+                {% if current_variant.compare_at_price > current_variant.price %}
+                  {{ current_variant.compare_at_price | money }}
+                {% endif %}
+              </s>
+              <span class="product__price" data-one-time-price>
+                {{ current_variant.price | money }}
+              </span>
+            </div>
+          </div>
+        </label>
+      </div>
+    {% endunless %}
+  </fieldset>
+  <p
+    data-plan-description
+    class="product__subs__description {% unless product.selected_selling_plan %} hide{% endunless %}"
+  >
+    {{ product.selected_selling_plan.description }}
+  </p>
+</div>
+
+<script>
+  // Wait for the page's HTML to load 
+  document.addEventListener('DOMContentLoaded', () => {
+
+    // Make sure we're on a PDP
+    const pdp_wrapper = document.querySelector('.product__subs__wrap');
+    if (!pdp_wrapper) return;
+
+    // Defines helper function to normalize the price strings so they can be compared
+    const normalize_num = (s) => +String(s || '').replace(/[^0-9.]/g, '') || 0;
+
+    // Defined main function to show strike-through only if comp_price > curr_price
+    const compare = () => {
+      const comp_price = pdp_wrapper.querySelector('[data-one-time-compare-price]');
+      const curr_price = pdp_wrapper.querySelector('[data-one-time-price]');
+      if (comp_price && curr_price) {
+        comp_price.style.display =
+          normalize_num(comp_price.textContent) > normalize_num(curr_price.textContent) ? '' : 'none';
+      }
+    };
+
+    // Runs the main function
+    compare();
+
+    // Re-runs the main function if the PDP updates (variant change, etc.)
+    new MutationObserver(compare).observe(pdp_wrapper, {
+      subtree: true,
+      childList: true,
+      characterData: true,
+    });
+  });
+</script>

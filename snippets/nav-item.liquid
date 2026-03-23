@@ -1,0 +1,122 @@
+{%- liquid
+  assign parent = false
+  assign grandparent = false
+  if link.levels == 1
+    assign parent = true
+  endif
+  if link.levels == 2
+    assign grandparent = true
+  endif
+
+  assign child_count = 0
+  assign image_count = 0
+  if grandparent
+    assign child_count = link.links.size
+    if child_count > 10
+      assign child_count = 10
+    endif
+  endif
+
+  assign index = index | append: ""
+  for block in section.blocks
+    if block.settings.position == index 
+      assign grandparent = true
+      assign image_count = image_count | plus: 1
+      assign image_position = block.settings.image_position
+      assign wide_image = block.settings.wide_image
+    endif
+  endfor
+
+  if parent or grandparent
+    assign expands = true
+    assign key = link.url | append: link.title | append: link.levels | md5 
+  endif
+
+  if parent and link.levels == 1
+    assign child_count = child_count | plus: 1
+  endif
+
+  if image_count and child_count == 0
+    assign only_images = "grandparent--all-images"
+  endif
+-%}
+
+{% capture classes %}
+  {% if grandparent %} grandparent kids-{{ child_count }}{% if image_count > 0 %} images-{{ image_count }}{% endif %}{{ only_images }} {% elsif parent %} parent{% else %} child{% endif %}{% if link.active %} main-menu--active{% endif %} {{ image_position }}
+{% endcapture %}
+
+<div class="menu__item {{ classes }}"
+  {% if expands %} 
+    aria-haspopup="true" 
+    aria-expanded="false"
+    data-hover-disclosure-toggle="dropdown-{{ key }}"
+    aria-controls="dropdown-{{ key }}"
+  {% endif %}>
+  <a href="{{ link.url }}" data-top-link class="navlink navlink--toplevel">
+    <span class="navtext">{{ link.title | strip_html | escape }}</span>
+  </a>
+  {% if expands %}
+    <div class="header__dropdown"
+      data-hover-disclosure
+      id="dropdown-{{ key }}">
+      <div class="header__dropdown__wrapper">
+        <div class="header__dropdown__inner {% if wide_image %}wide-image{% endif %}">
+          {%- if grandparent -%}
+          {% unless only_images %}
+            <div class="header__grandparent__links">
+              {% if link.levels == 2 %}
+                {% for link in link.links %}
+                  <div class="dropdown__family">
+                    <a href="{{ link.url }}" data-stagger-first class="navlink navlink--child {% if link.active %} main-menu--active{% endif %} h3">
+                      <span class="navtext">{{ link.title | strip_html | escape }}</span>
+                    </a>
+                    {%- if link.links.size > 0 -%}
+                      <div class="dropdown__family-child">
+                        {% for link in link.links %}
+                          <a href="{{ link.url }}" data-stagger-second class="navlink navlink--grandchild {% if link.active %} main-menu--active{% endif %}">
+                            <span class="navtext">{{ link.title | strip_html | escape }}</span>
+                          </a>
+                        {% endfor %}
+                      </div>
+                    {%- endif -%}
+                    
+                  </div>
+                {% endfor %}
+              {% elsif link.levels == 1 %}
+                <div class="dropdown__family">
+                  <h3 class="dropdown__family-title">
+                    <a href="{{ link.url }}">{{ link.title | strip_html | escape }}</a>
+                  </h3>
+                  <ul class="dropdown__family-list">
+                    {% for link in link.links %}
+                      <li class="dropdown__family-item">
+                        <a href="{{ link.url }}" data-stagger class="navlink navlink--grandchild{% if link.active %} main-menu--active{% endif %}">
+                          <span class="navtext">{{ link.title | strip_html | escape }}</span>
+                        </a>
+                      </li>
+                    {% endfor %}
+                  </ul>
+                </div>
+              {% endif %}
+            </div>
+            {% endunless %}
+            {% for block in section.blocks %}
+              {% comment %} Render block content {% endcomment %}
+              {%- if block.settings.position == index -%}
+                {% render 'header-block', block: block %}
+              {%- endif -%}
+            {% endfor %} 
+
+          {%- else -%}
+            {% comment %} Simple dropdown {% endcomment %}
+            {% for link in link.links %}
+              <a href="{{ link.url }}" data-stagger class="navlink navlink--child{% if link.active %} main-menu--active{% endif %}">
+                <span class="navtext">{{ link.title | strip_html | escape }}</span>
+              </a>
+            {% endfor %} 
+          {%- endif -%}
+        </div>
+      </div>
+    </div>
+  {% endif %}
+</div>

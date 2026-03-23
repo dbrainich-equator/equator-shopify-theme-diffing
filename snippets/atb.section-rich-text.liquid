@@ -1,0 +1,589 @@
+{% comment %}
+ATB-SCHEMA{
+  "name": "Rich text",
+  "id": "section-rich-text",
+  "banner": "",
+  "icon": "",
+  "tags": "",
+  "description": "",
+  "class": "",
+  "settings": [
+    {
+      "type": "text",
+      "id": "section_id",
+      "label": "Section ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": ""
+    },
+    {
+      "type": "text",
+      "id": "atb_preheading",
+      "label": "Preheading",
+      "default": "Introducing",
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "atb_title",
+      "label": "Heading",
+      "default": "Rich text",
+      "info": ""
+    },
+    {
+      "type": "wysiwyg",
+      "id": "atb_text",
+      "label": "Text",
+      "info": "If you use paragraphs, this text will not be displayed",
+      "default": "<p>Use this text to share information about your brand with your customers. Describe a product, share announcements, or welcome customers to your store.</p>"
+    },
+    {
+      "type": "select",
+      "id": "atb_preheading_size",
+      "label": "Preheading size",
+      "default": "h6",
+      "options": [
+        {
+          "value": "body",
+          "label": "0"
+        },
+        {
+          "value": "h6",
+          "label": "1"
+        },
+        {
+          "value": "h5",
+          "label": "2"
+        },
+        {
+          "value": "h4",
+          "label": "3"
+        },
+        {
+          "value": "h3",
+          "label": "4"
+        },
+        {
+          "value": "h2",
+          "label": "5"
+        },
+        {
+          "value": "h1",
+          "label": "6"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_heading_size",
+      "label": "Heading size",
+      "default": "h4",
+      "options": [
+        {
+          "value": "body",
+          "label": "0"
+        },
+        {
+          "value": "h6",
+          "label": "1"
+        },
+        {
+          "value": "h5",
+          "label": "2"
+        },
+        {
+          "value": "h4",
+          "label": "3"
+        },
+        {
+          "value": "h3",
+          "label": "4"
+        },
+        {
+          "value": "h2",
+          "label": "5"
+        },
+        {
+          "value": "h1",
+          "label": "6"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "range",
+      "id": "atb_text_size",
+      "label": "Text size",
+      "min": 1,
+      "max": 7,
+      "step": 1,
+      "default": 2,
+      "info": ""
+    },
+    {
+      "type": "range",
+      "id": "atb_blocks_heading_size",
+      "label": "Blocks heading size",
+      "min": 1,
+      "max": 5,
+      "step": 1,
+      "default": 2,
+      "info": ""
+    },
+    {
+      "type": "range",
+      "id": "atb_text_columns",
+      "label": "Columns",
+      "min": 1,
+      "max": 3,
+      "step": 1,
+      "default": 1,
+      "info": "Desktop only"
+    },
+    {
+      "type": "select",
+      "id": "atb_align_text",
+      "label": "Text alignment",
+      "default": "text-left",
+      "options": [
+        {
+          "value": "text-left",
+          "label": "Left"
+        },
+        {
+          "value": "text-center",
+          "label": "Centered"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "header",
+      "content": "Button",
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "atb_button_text",
+      "label": "Text",
+      "default": "Learn more",
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "atb_button_url",
+      "label": "Link",
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_button_color",
+      "label": "Color",
+      "default": "btn--neutral",
+      "options": [
+        {
+          "value": "btn--primary",
+          "label": "Bright accent"
+        },
+        {
+          "value": "btn--secondary",
+          "label": "Secondary accent"
+        },
+        {
+          "value": "btn--link",
+          "label": "Link color"
+        },
+        {
+          "value": "btn--neutral",
+          "label": "Text color"
+        },
+        {
+          "value": "btn--black",
+          "label": "Black"
+        },
+        {
+          "value": "btn--white",
+          "label": "White"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_button_style",
+      "label": "Style",
+      "default": "caps--large",
+      "options": [
+        {
+          "value": "caps--large",
+          "label": "Capitalized text"
+        },
+        {
+          "value": "hero__btn btn btn--input caps",
+          "label": "Small button"
+        },
+        {
+          "value": "hero__btn btn btn--large caps",
+          "label": "Large button"
+        },
+        {
+          "value": "hero__btn btn btn--input btn--outline caps",
+          "label": "Small outline button"
+        },
+        {
+          "value": "hero__btn btn btn--large btn--outline caps",
+          "label": "Large outline button"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "header",
+      "content": "Style",
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_height",
+      "label": "Height",
+      "default": "margin--medium",
+      "options": [
+        {
+          "value": "margin--small",
+          "label": "Small"
+        },
+        {
+          "value": "margin--medium",
+          "label": "Medium"
+        },
+        {
+          "value": "margin--large",
+          "label": "Large"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_width",
+      "label": "Width",
+      "default": "wrapper",
+      "options": [
+        {
+          "value": "wrapper",
+          "label": "Normal"
+        },
+        {
+          "value": "wrapper--narrow",
+          "label": "Narrow"
+        },
+        {
+          "value": "wrapper--full",
+          "label": "Wide"
+        },
+        {
+          "value": "wrapper--790px",
+          "label": "790px"
+        },
+        {
+          "value": "wrapper--565px",
+          "label": "565px"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_paddings",
+      "label": "Add spacing",
+      "default": "120px",
+      "options": [
+        {
+          "value": "120px",
+          "label": "Big"
+        },
+        {
+          "value": "60px",
+          "label": "Medium"
+        },
+        {
+          "value": "30px",
+          "label": "Small"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_headings_transform",
+      "label": "Headings and Preheadings transform",
+      "default": "uppercase",
+      "options": [
+        {
+          "value": "capitalize",
+          "label": "Capitalize"
+        },
+        {
+          "value": "uppercase",
+          "label": "Uppercase"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_headings_weight",
+      "label": "Headings and Preheadings weight",
+      "info": "Together with the change of font weight, the line height changes",
+      "default": "bold",
+      "options": [
+        {
+          "value": "bold",
+          "label": "Bold"
+        },
+        {
+          "value": "normal",
+          "label": "Normal"
+        }
+      ]
+    },
+    {
+      "type": "color",
+      "id": "atb_preheading_color",
+      "label": "Preheading color",
+      "default": "#000000",
+      "info": ""
+    },
+    {
+      "type": "color",
+      "id": "atb_heading_color",
+      "label": "Heading color",
+      "default": "#000000",
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_text_color",
+      "label": "Text color",
+      "default": "text-dark",
+      "options": [
+        {
+          "value": "text-light",
+          "label": "White"
+        },
+        {
+          "value": "text-dark",
+          "label": "Dark"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "color",
+      "id": "atb_bg_color",
+      "label": "Background",
+      "default": "#ffffff",
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "blocks",
+      "label": "Block ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": "",
+      "repeatable": "Paragraph"
+    },
+    {
+      "type": "text",
+      "id": "block_title",
+      "label": "Heading",
+      "repeatable": "Paragraph",
+      "info": ""
+    },
+    {
+      "type": "wysiwyg",
+      "id": "block_text",
+      "label": "Preheading",
+      "repeatable": "Paragraph",
+      "info": ""
+    }
+  ],
+  "warnings": []
+}ATB-SCHEMA
+{% endcomment %}
+
+
+{%- include 'atb-render' field:'section_id' -%}
+{%- assign section_id = val -%}
+{%- include 'atb-render' field:'atb_preheading' -%}
+{%- assign atb_preheading = val -%}
+{%- include 'atb-render' field:'atb_title' -%}
+{%- assign atb_title = val -%}
+{%- include 'atb-render' field:'atb_text' -%}
+{%- assign atb_text = val -%}
+{%- include 'atb-render' field:'atb_preheading_size' -%}
+{%- assign atb_preheading_size = val -%}
+{%- include 'atb-render' field:'atb_heading_size' -%}
+{%- assign atb_heading_size = val -%}
+{%- include 'atb-render' field:'atb_text_size' -%}
+{%- assign atb_text_size = val -%}
+{%- include 'atb-render' field:'atb_blocks_heading_size' -%}
+{%- assign atb_blocks_heading_size = val -%}
+{%- include 'atb-render' field:'atb_text_columns' -%}
+{%- assign atb_text_columns = val -%}
+{%- include 'atb-render' field:'atb_align_text' -%}
+{%- assign atb_align_text = val -%}
+{%- include 'atb-render' field:'atb_button_text' -%}
+{%- assign atb_button_text = val -%}
+{%- include 'atb-render' field:'atb_button_url' -%}
+{%- assign atb_button_url = val -%}
+{%- include 'atb-render' field:'atb_button_color' -%}
+{%- assign atb_button_color = val -%}
+{%- include 'atb-render' field:'atb_button_style' -%}
+{%- assign atb_button_style = val -%}
+{%- include 'atb-render' field:'atb_height' -%}
+{%- assign atb_height = val -%}
+{%- include 'atb-render' field:'atb_width' -%}
+{%- assign atb_width = val -%}
+{%- include 'atb-render' field:'atb_paddings' -%}
+{%- assign atb_paddings = val -%}
+{%- include 'atb-render' field:'atb_headings_transform' -%}
+{%- assign atb_headings_transform = val -%}
+{%- include 'atb-render' field:'atb_headings_weight' -%}
+{%- assign atb_headings_weight = val -%}
+{%- include 'atb-render' field:'atb_preheading_color' -%}
+{%- assign atb_preheading_color = val -%}
+{%- include 'atb-render' field:'atb_heading_color' -%}
+{%- assign atb_heading_color = val -%}
+{%- include 'atb-render' field:'atb_text_color' -%}
+{%- assign atb_text_color = val -%}
+{%- include 'atb-render' field:'atb_bg_color' -%}
+{%- assign atb_bg_color = val -%}
+{%- include 'atb-render' field:'blocks' -%}
+{%- assign blocks = val -%}
+{%- include 'atb-render' field:'block_title' -%}
+{%- assign block_title = val -%}
+{%- include 'atb-render' field:'block_text' -%}
+{%- assign block_text = val -%}
+{%- assign atb_text_size = atb_text_size | plus: 0 -%}
+{%- assign atb_blocks_heading_size = atb_blocks_heading_size | plus: 0 -%}
+{%- assign atb_text_columns = atb_text_columns | plus: 0 -%}
+{%- assign no_image = images['no_image_comparison'] -%}
+
+<section id="shopify-section-{{section_id}}" class="shopify-section ">
+<!-- /sections/section-rich-text.liquid -->
+{%- assign animation_anchor = '#rte--' | append: section_id -%}
+{%- assign preheading_color = atb_preheading_color -%}
+{%- assign preheading = atb_preheading -%}
+{%- assign heading = atb_title -%}
+{%- assign text = atb_text -%}
+{%- assign heading_color = atb_heading_color -%}
+{% assign preheading_font_size_class = atb_preheading_size %}
+{% assign heading_font_size_class = atb_heading_size %}
+{% assign headings_transform = atb_headings_transform %}
+{% assign headings_weight = atb_headings_weight %}
+{% assign paddings = atb_paddings %}
+{% assign font_size_class = atb_text_size | plus: 1 | prepend: 'font--' %}
+{% assign text_columns_class = atb_text_columns | prepend: 'columns--' %}
+{% assign blocks_heading_size_class = atb_blocks_heading_size  | plus: 1 | prepend: 'font--'%}
+
+
+<style>
+  #rte--{{ section_id }} {
+	  background-color: {{ atb_bg_color }};
+	  padding-top: {{ paddings }};
+	  padding-bottom: {{ paddings }};
+  }
+
+  #rte--{{ section_id }} .standard__subheading,
+  #rte--{{ section_id }} .standard__heading {
+	  color: {{ preheading_color }};
+    {% if headings_transform == "capitalize" %} margin-bottom: 0; {% endif %}
+    {% if headings_weight == "normal" %} line-height: 1.4; {% endif %}
+	  font-weight: {{ headings_weight }};
+	  text-transform: {{ headings_transform }}
+  }
+
+  #rte--{{ section_id }} .standard__heading {
+	  color: {{ heading_color }};
+    {% if headings_transform == "capitalize" %} margin-top: 0;  margin-bottom: 30px; {% endif %}
+    {% if preheading == blank and blocks.size == 0 and text == blank %}
+      margin-bottom: 0;
+    {% endif %}
+  }
+
+  @media only screen and (max-width: 749px) {
+	  #rte--{{ section_id }} {
+		  background-color: {{ atb_bg_color }};
+		  padding-top: 30px;
+		  padding-bottom: 30px;
+	  }
+  }
+</style>
+
+
+<section class="index-rte {{ atb_text_color }} {{ atb_height }}" id="rte--{{ section_id }}"
+         data-section-id="{{ section_id }}"
+         data-section-type="rich-text">
+  <div class="{{ atb_width }}">
+    <div class="text__standard {{ atb_align_text }}">
+      {% if preheading != blank %}
+        <h3 class="standard__subheading {{ preheading_font_size_class }}"
+          data-aos="hero"
+          data-aos-anchor="{{ animation_anchor }}"
+          data-aos-order="1">
+          {{ preheading }}
+        </h3>
+      {% endif %}
+
+      {% if heading != blank %}
+        <h2 class="standard__heading {{ heading_font_size_class }}"
+            id="section-{{ heading | handleize }}"
+            data-aos="hero"
+            data-aos-anchor="{{ animation_anchor }}"
+            data-aos-order="2">
+          {{ heading }}
+        </h2>
+      {% endif %}
+
+      {% if text != blank and blocks.size < 1 %}
+        <div class="standard__rte {{ font_size_class }} {{ text_columns_class }}"
+          data-aos="hero"
+          data-aos-anchor="{{ animation_anchor }}"
+          data-aos-order="3">
+          {{ text }}
+        </div>
+      {% endif %}
+
+      {% if blocks.size > 0 %}
+        {% for block0 in blocks %}
+          {%- assign heading = block_title[forloop.index0] -%}
+          {%- assign text = block_text[forloop.index0] -%}
+
+          {% if heading != blank %}
+            <p class="standard__rte standard__block-heading {{ blocks_heading_size_class }}">{{ heading }}</p>
+          {% endif %}
+
+          {% if text != blank %}
+            <div class="standard__rte standard__block-text {{ font_size_class }} {{ text_columns_class }}">{{ text }}</div>
+          {% endif %}
+        {% endfor %}
+      {% else %}
+
+      {% endif %}
+
+      {% if atb_button_text != blank %}
+        <a href="{{ atb_button_url }}" 
+          class="standard__cta {{ atb_button_style }} {{ atb_button_color }}"
+          data-aos="hero"
+          data-aos-anchor="{{ animation_anchor }}"
+          data-aos-order="4">
+          {{ atb_button_text }}
+        </a>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+
+</section>

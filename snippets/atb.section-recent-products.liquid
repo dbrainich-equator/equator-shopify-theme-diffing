@@ -1,0 +1,96 @@
+{% comment %}
+ATB-SCHEMA{
+  "name": "Recently viewed products",
+  "id": "section-recent-products",
+  "banner": "",
+  "icon": "",
+  "tags": "",
+  "description": "",
+  "class": "",
+  "settings": [
+    {
+      "type": "text",
+      "id": "section_id",
+      "label": "Section ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": ""
+    },
+    {
+      "type": "text",
+      "id": "atb_product_recently_heading",
+      "label": "Heading",
+      "default": "Recently viewed",
+      "info": ""
+    },
+    {
+      "type": "range",
+      "id": "atb_product_recently_limit",
+      "min": 1,
+      "max": 6,
+      "step": 1,
+      "label": "Product limit",
+      "default": 6,
+      "info": ""
+    },
+    {
+      "type": "range",
+      "id": "atb_product_recently_minimum",
+      "min": 1,
+      "max": 6,
+      "step": 1,
+      "label": "Display threshold",
+      "info": "Hide section until a minimum of products can be shown.",
+      "default": 4
+    }
+  ],
+  "warnings": []
+}ATB-SCHEMA
+{% endcomment %}
+
+
+{%- include 'atb-render' field:'section_id' -%}
+{%- assign section_id = val -%}
+{%- include 'atb-render' field:'atb_product_recently_heading' -%}
+{%- assign atb_product_recently_heading = val -%}
+{%- include 'atb-render' field:'atb_product_recently_limit' -%}
+{%- assign atb_product_recently_limit = val -%}
+{%- include 'atb-render' field:'atb_product_recently_minimum' -%}
+{%- assign atb_product_recently_minimum = val -%}
+{%- assign atb_product_recently_limit = atb_product_recently_limit | plus: 0 -%}
+{%- assign atb_product_recently_minimum = atb_product_recently_minimum | plus: 0 -%}
+{%- assign no_image = images['no_image_comparison'] -%}
+
+<section id="shopify-section-{{section_id}}" class="shopify-section ">
+<!-- /sections/section-recent-products.liquid -->
+<div class="recent__container js" data-section-id="{{ section_id }}" data-section-type="related">
+  <div class="recent__container__inner is-hidden" data-recently-viewed-wrapper>
+    <div class="tabs-wrapper related__products" data-tabs-holder>
+      <div class="tabs__head">
+        <ul class="tabs tabs--center" data-scrollbar data-scrollbar-slider>
+          <li class="tab-link tab-link-0 tab-link__recent current" data-tab="0" tabindex="0">
+            {%- if atb_product_recently_heading != blank -%}
+              <h2 class="recent__title">
+                {{- atb_product_recently_heading -}}
+              </h2>
+            {%- endif -%}
+          </li>
+        </ul>
+  
+        <button type="button" class="tabs__arrow tabs__arrow--prev is-hidden" data-scrollbar-arrow-prev>
+          <span class="visually-hidden">{{ 'products.general.see_all' | t }}</span>
+        </button>
+  
+        <button type="button" class="tabs__arrow tabs__arrow--next is-hidden" data-scrollbar-arrow-next>
+          <span class="visually-hidden">{{ 'products.general.see_all' | t }}</span>
+        </button>
+      </div>
+  
+      <div class="tab-content tab-content-0 tabs__recently-viewed current" data-tab-index="1">
+        {%- render 'products-recently-viewed', product: product, limit: atb_product_recently_limit, product_recently_minimum: atb_product_recently_minimum -%}
+      </div>
+    </div>
+  </div>
+</div>
+
+
+</section>

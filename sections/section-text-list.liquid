@@ -1,0 +1,79 @@
+{%- assign heading = section.settings.heading -%}
+{%- assign text = section.settings.text -%}
+
+
+<section class="text-list">
+  {%- if heading != blank -%}
+    <h2 class="h2">{{ heading }}</h2>
+  {%- endif -%}
+  
+  {%- if text != blank -%}
+    <div class="text-list__text">{{ text }}</div>
+  {%- endif -%}
+  
+  {%- if section.blocks.size > 0 -%}
+    <ul class="unstyled text-list__list">
+      {%- for block in section.blocks -%}
+        {%- assign heading = block.settings.heading -%}
+        {%- assign item_text = block.settings.item_text -%}
+        
+        {%- if heading != blank or item_text != blank -%}
+          <li class="text-list__item">
+            {%- if heading != blank -%}
+              <h3 class="h4 text-list__item-heading">{{ heading }}</h3>
+            {%- endif -%}
+  
+            {%- if item_text != blank -%}
+               <div class="text-list__item-text">{{ item_text }}</div>
+            {%- endif -%}
+          </li>
+        {%- endif -%}
+      {%- endfor -%}
+    </ul>
+    
+  {%- endif -%}
+</section>
+
+
+{% schema %}
+{
+  "name": "Text list",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Text"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "list-item",
+      "name": "List item",
+      "settings": [
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading",
+          "default": "Heading"
+        },
+        {
+          "type": "richtext",
+          "id": "item_text",
+          "label": "Text"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Text list",
+      "category": "Text"
+    }
+  ]
+}
+{% endschema %}

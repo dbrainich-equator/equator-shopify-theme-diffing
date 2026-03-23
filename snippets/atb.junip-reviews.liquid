@@ -1,0 +1,108 @@
+{% comment %}
+ATB-SCHEMA{
+  "name": "Site & product reviews",
+  "id": "junip-reviews",
+  "banner": "",
+  "icon": "",
+  "tags": "",
+  "description": "",
+  "class": "",
+  "settings": [
+    {
+      "type": "text",
+      "id": "section_id",
+      "label": "Section ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_layout",
+      "label": "Layout",
+      "options": [
+        {
+          "value": "list",
+          "label": "List"
+        },
+        {
+          "value": "grid",
+          "label": "Grid"
+        }
+      ],
+      "default": "list",
+      "info": "The layout of the reviews"
+    },
+    {
+      "type": "select",
+      "id": "atb_reviewsType",
+      "label": "Type of reviews to show",
+      "options": [
+        {
+          "value": "all",
+          "label": "All"
+        },
+        {
+          "value": "product_reviews",
+          "label": "Product reviews"
+        },
+        {
+          "value": "store_reviews",
+          "label": "Store reviews"
+        }
+      ],
+      "default": "all",
+      "info": "The type of reviews to show"
+    },
+    {
+      "type": "checkbox",
+      "id": "atb_showSummary",
+      "label": "Show review summary",
+      "default": true,
+      "info": "Enabling this will show a review summary at the top of the section"
+    },
+    {
+      "type": "range",
+      "id": "atb_reviewsCount",
+      "min": 3,
+      "max": 20,
+      "step": 1,
+      "label": "Number of reviews to show",
+      "default": 10,
+      "info": "The number of reviews to show"
+    }
+  ],
+  "warnings": []
+}ATB-SCHEMA
+{% endcomment %}
+
+
+{%- include 'atb-render' field:'section_id' -%}
+{%- assign section_id = val -%}
+{%- include 'atb-render' field:'atb_layout' -%}
+{%- assign atb_layout = val -%}
+{%- include 'atb-render' field:'atb_reviewsType' -%}
+{%- assign atb_reviewsType = val -%}
+{%- include 'atb-render' field:'atb_showSummary' -%}
+{%- assign atb_showSummary = val -%}
+{%- include 'atb-render' field:'atb_reviewsCount' -%}
+{%- assign atb_reviewsCount = val -%}
+{%- if atb_showSummary == blank -%}
+{%- assign atb_showSummary = false -%}
+{%- else -%}
+{%- assign atb_showSummary = true -%}
+{%- endif -%}
+{%- assign atb_reviewsCount = atb_reviewsCount | plus: 0 -%}
+{%- assign no_image = images['no_image_comparison'] -%}
+
+<section id="shopify-section-{{section_id}}" class="shopify-section ">
+<span
+ class="junip-review-section"
+ style="display: none"
+ data-layout={{atb_layout}}
+ data-reviews-type={{atb_reviewsType}}
+ data-show-summary={{atb_showSummary}}
+ data-reviews-count={{atb_reviewsCount}}>
+  <span class="junip-review-section-wrapper"></span>
+</span>
+
+</section>

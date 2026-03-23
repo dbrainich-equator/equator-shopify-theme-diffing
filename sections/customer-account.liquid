@@ -1,0 +1,235 @@
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<script>
+  function toggleAddressForm() {
+    var addressForm = document.getElementById('AddressNewForm');
+    if (addressForm.style.display === 'none' || addressForm.style.display === '') {
+      addressForm.style.display = 'block'; // Show the form if it's hidden
+    } else {
+      addressForm.style.display = 'none'; // Hide the form if it's visible
+    }
+  }
+
+  // Add event listener to the "Add a New Address" button
+  document.querySelector('.address-new-toggle').addEventListener('click', toggleAddressForm);
+</script>
+
+  
+</head>
+
+  
+<style>
+.account {
+  display: grid;
+  place-items: center;
+  height: 100vh; /* Adjust the height as needed */
+}
+
+.customer-welcome, .account-header {
+  grid-column: 1;
+  text-align: center;
+}
+
+.customer-welcome {
+  grid-row: 1;
+}
+
+.welcome {
+  text-align: center;
+  margin-top: 100px;
+}
+
+.firstname {
+  font-size: 24px;
+}
+
+.email {
+  margin-top: 20px;
+}
+
+.account-header {
+  grid-row: 2;
+}
+
+.account-links {
+  list-style-type: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 60px;
+  margin-bottom: 90px;
+}
+
+.account-links li {
+  margin: 0 20px; 
+}
+
+.account-links li a {
+  text-decoration: none;
+  color: #333;
+}
+  
+.account-links li a:hover {
+  color: #ED1C24;
+}
+
+#history {
+  text-align: center;
+  margin-top: 30px;
+  margin-bottom: 30px;
+  }
+
+#address {
+  text-align: center;
+  margin-top: 30px;
+  margin-bottom: 30px;
+  }
+  
+#addresses {
+  border-collapse: collapse;
+  width: 60%;
+  margin-left: auto;
+  margin-right: auto;
+  }
+
+  #AddressNewForm {
+  border-collapse: collapse;
+  width: 60%;
+  margin-left: auto;
+  margin-right: auto;
+  }
+  
+</style>
+  
+
+
+<body>
+  <div class="welcome">
+    <h2 class="customer-welcome">Welcome, {{ customer.first_name }}!</h2>
+    <p class="customer-email"> {{ customer.email }}</p>
+  </div>
+
+
+  <ul class="account-links">
+    <li><a href="/tools/recurring/login/">Manage a Subscription</a></li>
+    <li><a href="#history">My Orders</a></li>
+    <li>{{ 'layout.customer.log_out' | t | customer_logout_link }}</li>
+    <li><a href="https://www.equatorcoffees.com/pages/contact-us">Contact Support</a></li>
+  </ul>
+</body>
+
+  
+
+<style>
+    table {
+      border-collapse: collapse;
+      width: 60%;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    
+    th, td {
+      border: 1px solid black;
+      padding: 8px;
+      text-align: left;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f2f2f2;
+    }
+
+    .load-more {
+      margin-top: 30px;
+      text-align: center;
+      margin-bottom: 100px;
+    }
+
+    .additional-order.hidden {
+      display: none;
+    }
+  
+</style>
+
+
+<body>
+  <h3 id="history">My Orders</h3>
+  {% if customer.orders.size != 0 %}
+  <table id="order-table">
+    <thead>
+      <tr>
+        <th class="order-number">{{ 'customer.orders.order_number' | t }}</th>
+        <th class="date">{{ 'customer.orders.date' | t }}</th>
+        <th class="payment-status">{{ 'customer.orders.payment_status' | t }}</th>
+        <th class="fulfillment-status">{{ 'customer.orders.fulfillment_status' | t }}</th>
+        <th class="total">{{ 'customer.orders.total' | t }}</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for order in customer.orders %}
+        <tr class="{% cycle 'odd', 'even' %} {% if order.cancelled %}cancelled_order{% endif %} {% if forloop.index > 4 %} additional-order hidden {% endif %}">
+          <td class="order-number">
+            <span>{{ order.name | link_to: order.customer_url }}</span>
+          </td>
+          <td class="date">
+            <span class="note">
+              <span>{{ order.created_at | date: format: 'full_date' }}</span>
+            </span>
+          </td>
+          <td class="payment-status">
+            <span>{{ order.financial_status_label }}</span>
+            {% if order.cancelled %}
+              {% assign order_cancelled_at = order.cancelled_at | date: format: 'full_date_and_time' %}
+              <p class="small highlight">
+                {{ 'customer.order.cancelled' | t: date: order_cancelled_at }}
+                <br>
+                {{ 'customer.order.cancelled_reason' | t: reason: order.cancel_reason }}
+              </p>
+            {% endif %}
+          </td>
+          <td class="fulfillment-status">
+            <span>{{ order.fulfillment_status_label }}</span>
+          </td>
+          <td class="total">
+            <span class="total money">
+              {%- if order.total_price == 0 -%}
+                {{ 'general.money.free' | t }}
+              {%- else -%}
+                {{ order.total_price | money }}
+              {%- endif -%}
+            </span>
+          </td>
+        </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  {% else %}
+    <p>{{ 'customer.orders.none' | t }}</p>
+  {% endif %}
+  <div class="load-more">
+    <button id="load-more-btn">Load More</button>
+  </div>
+
+ {% render 'order-again' %}
+
+<script>
+    document.getElementById('load-more-btn').addEventListener('click', function() {
+      var additionalOrders = document.querySelectorAll('.additional-order');
+      for (var i = 0; i < additionalOrders.length; i++) {
+        additionalOrders[i].classList.toggle('hidden');
+      }
+      var loadMoreBtn = document.getElementById('load-more-btn');
+      if (loadMoreBtn.innerHTML === 'Load More') {
+        loadMoreBtn.innerHTML = 'See Less';
+      } else {
+        loadMoreBtn.innerHTML = 'Load More';
+      }
+    });
+</script>
+
+
+</body>

@@ -1,0 +1,168 @@
+{% comment %}
+ATB-SCHEMA{
+  "name": "Product features",
+  "templates": [
+    "product"
+  ],
+  "max_blocks": 3,
+  "id": "product-additional-info",
+  "banner": "",
+  "icon": "",
+  "tags": "",
+  "description": "",
+  "class": "",
+  "settings": [
+    {
+      "type": "text",
+      "id": "section_id",
+      "label": "Section ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": ""
+    },
+    {
+      "type": "text",
+      "id": "atb_heading",
+      "label": "Heading",
+      "default": "Flavor Profile",
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "blocks",
+      "label": "Block ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": "",
+      "repeatable": "Item"
+    },
+    {
+      "type": "wysiwyg",
+      "id": "block_svg_1",
+      "label": "SVG 1",
+      "repeatable": "Item",
+      "info": ""
+    },
+    {
+      "type": "wysiwyg",
+      "id": "block_svg_2",
+      "label": "SVG 2",
+      "repeatable": "Item",
+      "info": ""
+    },
+    {
+      "type": "wysiwyg",
+      "id": "block_svg_3",
+      "label": "SVG 3",
+      "repeatable": "Item",
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "block_heading",
+      "label": "Heading",
+      "repeatable": "Item",
+      "info": ""
+    },
+    {
+      "type": "wysiwyg",
+      "id": "block_text",
+      "label": "Text",
+      "repeatable": "Item",
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "block_roast_level",
+      "label": "Roast level",
+      "repeatable": "Item",
+      "info": ""
+    }
+  ],
+  "warnings": []
+}ATB-SCHEMA
+{% endcomment %}
+
+
+{%- include 'atb-render' field:'section_id' -%}
+{%- assign section_id = val -%}
+{%- include 'atb-render' field:'atb_heading' -%}
+{%- assign atb_heading = val -%}
+{%- include 'atb-render' field:'blocks' -%}
+{%- assign blocks = val -%}
+{%- include 'atb-render' field:'block_svg_1' -%}
+{%- assign block_svg_1 = val -%}
+{%- include 'atb-render' field:'block_svg_2' -%}
+{%- assign block_svg_2 = val -%}
+{%- include 'atb-render' field:'block_svg_3' -%}
+{%- assign block_svg_3 = val -%}
+{%- include 'atb-render' field:'block_heading' -%}
+{%- assign block_heading = val -%}
+{%- include 'atb-render' field:'block_text' -%}
+{%- assign block_text = val -%}
+{%- include 'atb-render' field:'block_roast_level' -%}
+{%- assign block_roast_level = val -%}
+{%- assign no_image = images['no_image_comparison'] -%}
+
+<section id="shopify-section-{{section_id}}" class="shopify-section ">
+{%- assign heading = atb_heading -%}
+
+{%- if blocks.size > 0 and product.metafields.my_fields.enable_product_flavor_section == true -%}
+  <section class="product-features">
+    {%- if heading != blank -%}
+      <h2 class="product-features__heading" data-aos="hero">{{ heading }}</h2>
+    {%- endif -%}
+    
+    <ul class="product-features__list unstyled">
+      {%- for block0 in blocks -%}
+        {%- assign heading = block_heading[forloop.index0] -%}
+        {%- assign text = block_text[forloop.index0] -%}
+        {%- assign roast_level = block_roast_level[forloop.index0] -%}
+  
+        {%- if text != blank or roast_level != blank -%}
+          <li class="product-features__item" data-aos="hero">
+            <div class="product-features__item-icons">
+              {% for i in (1..3) %}
+                {%- assign svg_setting = "svg_" | append: i -%}
+                {%- assign svg = block_svg_setting[forloop.index0]] -%}
+                {%- if svg != blank -%}
+                  <div class="product-features__item-icon">{{ svg }}</div>
+                {%- endif -%}
+              {% endfor %}
+            </div>
+    
+    
+            {%- if heading != blank -%}
+              <h3 class="product-features__item-heading h4">{{ heading }}</h3>
+            {%- endif -%}
+    
+            {%- if text != blank -%}
+              <div class="product-features__item-text">{{ text }}</div>
+            {%- endif -%}
+    
+            {%- if roast_level != blank -%}
+              <div class="product-features__roast">
+                <div class="product-features__roast-line">
+                  <span class="product-features__roast-divider {% if roast_level == 'Light' %}active active--left{% elsif roast_level == 'Med Lt' %}active{% endif %}"></span>
+                  <span class="product-features__roast-divider {% if roast_level == 'Med' %}active{% endif %}"></span>
+                  <span class="product-features__roast-divider {% if roast_level == 'Med Drk' %}active{% endif %}"></span>
+                  <span class="product-features__roast-divider {% if roast_level == 'Dark' %}active{% endif %}"></span>
+                </div>
+        
+                <div class="product__roast-values">
+                  <span class="product__roast-value {% if roast_level == 'Light' %}active{% endif %}">Light</span>
+                  <span class="product__roast-value {% if roast_level == 'Med Lt' %}active{% endif %}">Med Lt</span>
+                  <span class="product__roast-value {% if roast_level == 'Med' %}active{% endif %}">Med</span>
+                  <span class="product__roast-value {% if roast_level == 'Med Drk' %}active{% endif %}">Med Dark</span>
+                  <span class="product__roast-value {% if roast_level == 'Dark' %}active{% endif %}">Dark</span>
+                </div>
+              </div>
+            {%- endif -%}
+          </li>
+        {%- endif -%}
+  
+      {%- endfor -%}
+    </ul>
+  </section>
+{%- endif -%}
+
+
+</section>

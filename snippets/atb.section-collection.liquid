@@ -1,0 +1,228 @@
+{% comment %}
+ATB-SCHEMA{
+  "name": "Featured collection",
+  "id": "section-collection",
+  "banner": "",
+  "icon": "",
+  "tags": "",
+  "description": "",
+  "class": "",
+  "settings": [
+    {
+      "type": "text",
+      "id": "section_id",
+      "label": "Section ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": ""
+    },
+    {
+      "type": "header",
+      "content": "Content",
+      "info": ""
+    },
+    {
+      "label": "Heading",
+      "id": "atb_heading",
+      "type": "text",
+      "info": ""
+    },
+    {
+      "type": "wysiwyg",
+      "id": "atb_description",
+      "label": "Text",
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_text_alignment",
+      "label": "Text alignment",
+      "options": [
+        {
+          "value": "inline",
+          "label": "In-line"
+        },
+        {
+          "value": "center",
+          "label": "Center"
+        }
+      ],
+      "default": "center",
+      "info": ""
+    },
+    {
+      "type": "header",
+      "content": "Button",
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "atb_link_text",
+      "label": "Text",
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "atb_link_url",
+      "label": "Link",
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_button_color",
+      "label": "Color",
+      "default": "btn--black",
+      "options": [
+        {
+          "value": "btn--primary",
+          "label": "Bright accent"
+        },
+        {
+          "value": "btn--secondary",
+          "label": "Secondary accent"
+        },
+        {
+          "value": "btn--link",
+          "label": "Link color"
+        },
+        {
+          "value": "btn--neutral",
+          "label": "Text color"
+        },
+        {
+          "value": "btn--black",
+          "label": "Black"
+        },
+        {
+          "value": "btn--white",
+          "label": "White"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_button_style",
+      "label": "Style",
+      "default": "hero__btn btn btn--input btn--outline caps",
+      "options": [
+        {
+          "value": "caps--large",
+          "label": "Capitalized text"
+        },
+        {
+          "value": "hero__btn btn btn--input caps",
+          "label": "Small button"
+        },
+        {
+          "value": "hero__btn btn btn--large caps",
+          "label": "Large button"
+        },
+        {
+          "value": "hero__btn btn btn--input btn--outline caps",
+          "label": "Small outline button"
+        },
+        {
+          "value": "hero__btn btn btn--large btn--outline caps",
+          "label": "Large outline button"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "header",
+      "content": "Products",
+      "info": ""
+    },
+    {
+      "type": "collection",
+      "id": "atb_featured_collection",
+      "label": "Collection",
+      "info": ""
+    },
+    {
+      "type": "range",
+      "id": "atb_grid",
+      "min": 2,
+      "max": 6,
+      "step": 1,
+      "label": "Products per row",
+      "default": 4,
+      "info": ""
+    },
+    {
+      "type": "range",
+      "id": "atb_rows",
+      "min": 1,
+      "max": 8,
+      "step": 1,
+      "label": "Number of rows",
+      "default": 3,
+      "info": ""
+    },
+    {
+      "type": "header",
+      "content": "Mobile",
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_layout_mobile",
+      "label": "Layout",
+      "options": [
+        {
+          "value": "1",
+          "label": "1 product per row"
+        },
+        {
+          "value": "2",
+          "label": "2 products per row"
+        },
+        {
+          "value": "carousel",
+          "label": "Carousel"
+        }
+      ],
+      "default": "carousel",
+      "info": ""
+    }
+  ],
+  "warnings": []
+}ATB-SCHEMA
+{% endcomment %}
+
+
+{%- include 'atb-render' field:'section_id' -%}
+{%- assign section_id = val -%}
+{%- include 'atb-render' field:'atb_heading' -%}
+{%- assign atb_heading = val -%}
+{%- include 'atb-render' field:'atb_description' -%}
+{%- assign atb_description = val -%}
+{%- include 'atb-render' field:'atb_text_alignment' -%}
+{%- assign atb_text_alignment = val -%}
+{%- include 'atb-render' field:'atb_link_text' -%}
+{%- assign atb_link_text = val -%}
+{%- include 'atb-render' field:'atb_link_url' -%}
+{%- assign atb_link_url = val -%}
+{%- include 'atb-render' field:'atb_button_color' -%}
+{%- assign atb_button_color = val -%}
+{%- include 'atb-render' field:'atb_button_style' -%}
+{%- assign atb_button_style = val -%}
+{%- include 'atb-render' field:'atb_featured_collection' -%}
+{%- assign atb_featured_collection = val -%}
+{%- include 'atb-render' field:'atb_grid' -%}
+{%- assign atb_grid = val -%}
+{%- include 'atb-render' field:'atb_rows' -%}
+{%- assign atb_rows = val -%}
+{%- include 'atb-render' field:'atb_layout_mobile' -%}
+{%- assign atb_layout_mobile = val -%}
+{%- assign atb_grid = atb_grid | plus: 0 -%}
+{%- assign atb_rows = atb_rows | plus: 0 -%}
+{%- assign no_image = images['no_image_comparison'] -%}
+
+<section id="shopify-section-{{section_id}}" class="shopify-section ">
+<!-- /sections/section-collection.liquid -->
+
+{%- render 'products-layout' section: section -%}
+
+
+</section>

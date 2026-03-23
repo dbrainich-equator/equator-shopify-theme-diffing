@@ -1,0 +1,750 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "subheading": "",
+        "show_title": true,
+        "show_content": true,
+        "text_size": 2,
+        "align_text": "text-center",
+        "height": "margin--small",
+        "width": "wrapper",
+        "text_color": "text-dark",
+        "bg_color": "#f7f7f7"
+      }
+    },
+    "1657816748ed21a8c4": {
+      "type": "section-slideshow",
+      "blocks": {
+        "1657816748c5d7d229-0": {
+          "type": "image",
+          "settings": {
+            "layout_slide": "full-width",
+            "bg_position": "center-center",
+            "overlay_opacity": 35,
+            "overlay_color": "#000000",
+            "title": "FAQ",
+            "description": "",
+            "flex_align": "align--middle-center",
+            "text_align": "inherit",
+            "content_paddings": "",
+            "text_color": "text-light",
+            "transparent": true,
+            "link_text": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "1657816748c5d7d229-0"
+      ],
+      "disabled": true,
+      "settings": {
+        "height": "image-height",
+        "transition": "slide",
+        "arrows_style": false,
+        "dots_style": "hidden",
+        "autoplay": false,
+        "autoplay_speed": 8
+      }
+    },
+    "9256c728-8f78-4da5-9679-a423a5204e59": {
+      "type": "section-h1-header",
+      "settings": {
+        "preheading": "",
+        "title": "Frequently Asked Questions",
+        "text": "",
+        "preheading_size": "h6",
+        "heading_size": "h2",
+        "text_size": 2,
+        "blocks_heading_size": 2,
+        "text_columns": 1,
+        "align_text": "text-center",
+        "button_text": "",
+        "button_url": "",
+        "button_color": "btn--neutral",
+        "button_style": "caps--large",
+        "height": "margin--small",
+        "width": "wrapper",
+        "toppadding": "60px",
+        "bottompadding": "60px",
+        "headings_transform": "uppercase",
+        "headings_weight": "bold",
+        "preheading_color": "#000000",
+        "heading_color": "#ed1c24",
+        "text_color": "text-dark",
+        "bg_color": "#f4f5f5"
+      }
+    },
+    "165815482818a5ea5a": {
+      "type": "section-navigation",
+      "settings": {
+        "bg_color": "#f4f5f5",
+        "text_color": "#000000",
+        "linklist": "faq-menu",
+        "enable_sticky": true
+      }
+    },
+    "73025b3a-c9f9-4fd6-9517-2521257cde6c": {
+      "type": "custom-html",
+      "settings": {
+        "html": "<span id=\"coffee\"></span>",
+        "show_padding": false
+      }
+    },
+    "faq-first": {
+      "type": "page-faq",
+      "blocks": {
+        "faq-heading": {
+          "type": "heading",
+          "settings": {
+            "title": "Coffee & Brewing"
+          }
+        },
+        "faq-2": {
+          "type": "question",
+          "settings": {
+            "title": "Where do you roast your coffee?",
+            "content": "<p>We roast to order in small batches at our roastery located at 115 Jordan Street, San Rafael, CA, 94901. </p>"
+          }
+        },
+        "17a31897-04cd-4eff-9bbe-102381c5fa1b": {
+          "type": "question",
+          "settings": {
+            "title": "Where do you source your coffee?",
+            "content": "<p>We source our <a href=\"/collections/coffees\" title=\"All Coffees\">coffees</a> from all over the world and pride ourselves on developing long-standing relationships with producers. Every coffee that we sell includes the location from where it was sourced. All you have to do is click on your coffee of choice and scroll down to view the Origin, Roast Level, Tasting Notes, and more.  </p>"
+          }
+        },
+        "5af6e681-5b9e-4a34-a7ce-b7fa41ae58ab": {
+          "type": "question",
+          "settings": {
+            "title": "What are the flavor profiles of your coffee?",
+            "content": "<p>Every <a href=\"/collections/coffees\" title=\"All Coffees\">coffee</a> that we offer has a unique and complex flavor profile meticulously developed by our best-in-class roasting team. To view the singular tasting profile of your coffee of choice, simply click on the coffee and scroll down the product page to the Tasting Notes section.</p>"
+          }
+        },
+        "486d42e6-9092-4607-93e8-78173f45fd76": {
+          "type": "question",
+          "settings": {
+            "title": "How should I store my coffee?",
+            "content": "<p>We believe that coffee tastes best when it is freshly roasted, freshly ground, and freshly brewed. That's why we roast coffee to order. We suggest buying whole bean coffee every week or two so you always have the freshest coffee possible. <br/><br/>Keep your coffee in a cool, dry place, away from sunlight—it will taste best when brewed within a week or two of opening the bag. Once a bag of coffee has been opened and the beans are exposed to air, the flavor will gradually diminish over time. This loss in intensity is imperceptible at first, but as the weeks progress, the coffee will gradually begin to taste stale. <br/><br/>If you end up with too much coffee on hand, you may freeze unopened bags of coffee and then plan to brew the coffee within 3-4 months. Always look for a ROASTED ON date on the bottom of our bags to find out exactly when your coffee beans were roasted. </p>"
+          }
+        },
+        "4db24df2-45b7-4ebf-9dd4-df51592c54e4": {
+          "type": "question",
+          "settings": {
+            "title": "Do you offer ground coffee?",
+            "content": "<p>Yes. If you would like to purchase pre-ground coffee, select your coffee of choice, once you arrive on its individual product page underneath the price you will see GRIND. Click the dropdown menu to the right of the GRIND option and select one of the following options: </p><ul><li>Course Grind (French Press)</li><li>Medium Grind (Drip/Pour Over)</li><li>Fine Grind</li><li>Espresso Grind</li></ul><p>Select the option that matches your home brewing method, and we will roast and grind your coffee to order.</p>"
+          }
+        },
+        "faq-1": {
+          "type": "question",
+          "settings": {
+            "title": "Do you have decaf?",
+            "content": "<p>Yes, you can find our full selection of available <a href=\"/collections/decaf\" title=\"Decaf\">decaf coffees</a> here on our website.</p><p>All decaf coffees here at Equator Coffees are decaffeinated using the water process method of caffeine extraction. This environmentally friendly, chemical-free process extracts caffeine without compromising the coffee’s original rich flavor characteristics.</p>"
+          }
+        },
+        "1d409474-d2e7-4c93-afa4-81eff95a1240": {
+          "type": "question",
+          "settings": {
+            "title": "Do you offer light, medium, and dark roasts?",
+            "content": "<p>Yes, you can shop for each coffee <a href=\"/collections/light-roast\" title=\"Light Roast\">roast level</a> here on our website. Select your preferred roast level to view all coffees that fit that roast profile:</p><ul><li><a href=\"/collections/light-roast\" title=\"Light Roast\">Light Roast</a></li><li><a href=\"/collections/med-light\" title=\"Med Light\">Med Light</a> Roast</li><li><a href=\"/collections/medium-roast\" title=\"Medium Roast\">Medium Roast</a></li><li><a href=\"/collections/med-dark\" title=\"Med Dark\">Med Dark</a></li><li><a href=\"/collections/dark-roast\" title=\"Dark Roast\">Dark Roast</a></li></ul><p>If you're still searching for the right roast profile for you, check our our <a href=\"/blogs/journal/roast-levels-explained\" title=\"Roast Levels Explained\">Roast Levels Explained</a> article.</p>"
+          }
+        },
+        "question_8H9A4B": {
+          "type": "question",
+          "settings": {
+            "title": "Is Equator coffee arabica?",
+            "content": "<p>Among the many species of coffee, the two most broadly cultivated are <em>arabica</em> and <em>robusta</em>. At Equator, we only source arabica coffee due to its higher cupping quality and superior taste profile.</p><p>The heritage of the Arabica coffee that populates farms throughout the world can actually be traced back to a small number of trees from Ethiopia, where Arabica coffee is native.</p><p>Today, the largest producers of arabica coffee include Brazil, Colombia, Ethiopia, and Honduras. At Equator, we source our coffee from top sustainable farms and cooperatives from throughout South America, Central America, Africa, and Indonesia.</p>"
+          }
+        },
+        "ec05d56b-b1c8-490f-9549-3b5f9fb6811f": {
+          "type": "question",
+          "settings": {
+            "title": "What brewing methods do you recommend?",
+            "content": "<p>Check out our <a href=\"/pages/brewguide\" target=\"_blank\" title=\"Brew Guides\">Brew Guides</a> to learn more about our recommended brewing methods. These different methods very in speed, price, volume, and especially the final profile of your coffee.</p><p>While there are many ways to brew your coffee, here are the brewing methods we focus on here at Equator Coffees, each with it's own brew guide:</p><ul><li><a href=\"/blogs/guides/aeropress\" title=\"Aeropress\">AeroPress</a></li><li><a href=\"/blogs/guides/chemex\" title=\"Chemex\">Chemex</a></li><li><a href=\"/blogs/guides/clever\" title=\"Clever\">Clever</a></li><li><a href=\"/blogs/guides/cold-brew\" title=\"Cold Brew\">Cold Brew</a> / <a href=\"/blogs/guides/hario-mizudashi\" title=\"Hario Mizudashi Cold Brewer\">Hario Mizudashi</a></li><li><a href=\"/blogs/guides/espresso\" title=\"Espresso\">Espresso</a> Machines</li><li><a href=\"/blogs/guides/fellow-aiden\" title=\"Fellow Aiden\">Fellow Aiden</a></li><li><a href=\"/blogs/guides/french-press\" title=\"French Press\">French Press</a></li><li><a href=\"/blogs/guides/hario-v60\" title=\"Hario V60\">Hario V60</a> (Pour Over)</li><li><a href=\"/blogs/guides/kalita-wave\" title=\"Kalita Wave\">Kalita Wave</a> (Pour Over)</li><li><a href=\"/blogs/guides/origami\" title=\"Origami\">Origami</a> (Pour Over)</li></ul>"
+          }
+        },
+        "593f959a-8aab-4f67-bf53-7b8b02b75e2b": {
+          "type": "question",
+          "settings": {
+            "title": "Do you sell brewing equipment?",
+            "content": "<p>Yes, we sell a variety of home brewing equipment here on our website, broken out into two collections: <a href=\"/collections/manual-brew-supplies\" title=\"Manual Brew Supplies\">Manual Brewing Supplies</a> and <a href=\"/collections/brewing-machines\" title=\"Brewing Machines\">Brewing Machines</a>! These include the gear our coffee team recommends for brewing Equator from home, including coffee brewers, espresso machines, grinders, kettles, filters, and other handy coffee accessories.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "faq-heading",
+        "faq-2",
+        "17a31897-04cd-4eff-9bbe-102381c5fa1b",
+        "5af6e681-5b9e-4a34-a7ce-b7fa41ae58ab",
+        "486d42e6-9092-4607-93e8-78173f45fd76",
+        "4db24df2-45b7-4ebf-9dd4-df51592c54e4",
+        "faq-1",
+        "1d409474-d2e7-4c93-afa4-81eff95a1240",
+        "question_8H9A4B",
+        "ec05d56b-b1c8-490f-9549-3b5f9fb6811f",
+        "593f959a-8aab-4f67-bf53-7b8b02b75e2b"
+      ],
+      "settings": {
+        "width": "wrapper--narrow",
+        "height": "margin--small",
+        "text_color": "text-dark",
+        "bg_color": "#ffffff"
+      }
+    },
+    "e7e5bf1a-2bb8-4ea0-a5ac-7cf681189f1d": {
+      "type": "custom-html",
+      "settings": {
+        "html": "<span id=\"subscription\"></span>",
+        "show_padding": false
+      }
+    },
+    "16620517656be2281a": {
+      "type": "page-faq",
+      "blocks": {
+        "16620517653aca4eeb-0": {
+          "type": "heading",
+          "settings": {
+            "title": "Subscription"
+          }
+        },
+        "16620517653aca4eeb-1": {
+          "type": "question",
+          "settings": {
+            "title": "How do curated coffee subscriptions work?",
+            "content": "<p>For <a href=\"/pages/equator-subscriptions\" title=\"Equator Subscriptions\">curated subscriptions</a>, our expert coffee roasters curate a rotating selection of coffees within each category for you to recieve. These subscriptions are a phenomenal way to add variety into your coffee routine and explore a range of flavors, producers, and roasts within the Equator Coffees family. <br/><br/>Just select the Curated Subscription of your choice (ie. <a href=\"/products/curated-blend-subscription\" title=\"Curated Blend Subscription\">Curated Blend Subscription</a>), select your quantity and frequency, and get 20% off on your first bag with the code <em>FIRST30 </em>at checkout.<br/><br/> As soon as you order, our roasters will make their selection and begin roasting your coffee to be delivered fresh to your door.<br/><br/>When you subscribe, you're also eligible to receive VIP perks like early coffee access and exclusive discounts.</p>"
+          }
+        },
+        "16620517653aca4eeb-2": {
+          "type": "question",
+          "settings": {
+            "title": "How much does a curated coffee subscription cost?",
+            "content": "<p><a href=\"/pages/equator-subscriptions\" title=\"Equator Subscriptions\">Equator subscriptions</a> are billed per shipment and can be cancelled at any time.<br/><br/>Our curated subscriptions start as low as $19 every two months. Changing your preferred quantity and frequency will change the overall cost, but changing your preferred grind level is always complimentary.<br/><br/>We offer an ongoing promotion of 20% off the first bag when you start your first curated subscription (with code <em>FIRST20</em>). We think you'll love the experience and will stick with us! <br/><br/>Subscribers also receive a discounted shipping rate on every subscription shipment, and free shipping on all orders over $45.</p>"
+          }
+        },
+        "16620517653aca4eeb-3": {
+          "type": "question",
+          "settings": {
+            "title": "Are your coffee subscriptions customizable?",
+            "content": "<p>Just about everything about your coffee subscription with us is customizable:<br/><br/>- <strong>Coffee: </strong>choose your preferred coffee category: <a href=\"/products/curated-blend-subscription\" title=\"Curated Blend Subscription\">Roaster Blends</a>, <a href=\"/products/curated-espresso-subscription\" title=\"Curated Espresso Subscription\">Espresso</a>, <a href=\"/products/curated-single-origin-subscription\" title=\"Curated Single Origin Subscription\">Single Origin</a>, or 100% <a href=\"/products/curated-fair-trade-organic-subscription\" title=\"Curated Fair Trade Organic Subscription\">Fair Trade Organic</a>.<br/><br/>- <strong>Frequency: </strong>choose your preferred frequency level: as often as once per week and as infrequently as every 8 weeks.<br/><br/>- <strong>Grind:</strong> select your preferred grind within five levels: Whole Bean, Coarse Grind (French Press), Medium Grind (Drip/Pour Over), Fine Grind, or Espresso Grind<br/><br/>- <strong>Size: </strong>choose between a 12oz bag, 2lb bag, or 5lb. 2lb bag customers save up to an extra 15% per oz and 5lb bags save 20% per oz!</p>"
+          }
+        },
+        "22b5c269-a8eb-4cbb-88d0-006ae1465a13": {
+          "type": "question",
+          "settings": {
+            "title": "How fresh will my coffee be?",
+            "content": "<p>If you prefer your coffee to be freshly-roasted, then an <a href=\"/pages/equator-subscriptions\" title=\"Equator Subscriptions\">Equator coffee subscription</a> is perfect for you.<br/><br/>Every single coffee shipment is roasted fresh to order here at our roastery in San Rafael, CA and delivered right to your door.</p>"
+          }
+        },
+        "9995cf1f-c02a-4e8d-9085-c98eb5fcfee0": {
+          "type": "question",
+          "settings": {
+            "title": "Can I subscribe to a specific coffee?",
+            "content": "<p>Already have some favorite coffees at Equator? You're in luck!<br/><br/>You also have the option to subscribe to many of our year-round coffees directly — when you do, you'll save 10% on every bag.<br/><br/>Our full collection of <a href=\"/collections/subscription-coffees\" title=\"Subscribe & Save\">subscription-eligible coffees</a> include all our best-selling blends, espressos, and select fan-favorite single origin coffees, like <a href=\"/products/ethiopia-ardi\" title=\"Ethiopia Ardi Natural\">Ethiopia Ardi Natural</a>.<br/><br/>To subscribe to your favorite coffee, just click on a specific coffee and select the <em>Subscribe & Save </em>option<em>. </em>You will receive 10% off every bag, discounted shipping, and can set the quantity and frequency to your preference.<br/><br/>When you subscribe, you're also eligible to receive VIP perks like early coffee access and exclusive discounts.</p>"
+          }
+        },
+        "7aa4646b-bb58-4704-b7a7-533ca903e4a9": {
+          "type": "question",
+          "settings": {
+            "title": "How do I manage my subscription?",
+            "content": "<p>You can manage your existing coffee subscription here on our website by clicking on the profile icon on the upper right-hand of your screen— and selecting <a href=\"https://www.equatorcoffees.com/account/login?return_url=%2Faccount\" title=\"Log In to Equator Coffees\"><em>Manage my Subscription</em></a>, following the quick verification for a passwordless login. Here you will have the option to update your shipping info, billing info, adjust product quantities, pause your subscription, add one-time products to your next shipment to try, or make a cancellation.<br/><br/>For any issues accessing your subscriber portal, or issues making updates to your information, please contact our support team at: <a href=\"mailto:info@equatorcoffees.com\" target=\"_blank\">info@equatorcoffees.com</a>.</p>"
+          }
+        },
+        "3f45410f-3824-4357-89ff-71d9aed17e7e": {
+          "type": "question",
+          "settings": {
+            "title": "How can I swap to a new coffee?",
+            "content": "<p>You can make changes to your coffee  selection at any time in your Equator subscriber portal. To access your portal on our website, click on the profile icon on the upper right-hand of your screen— and selecting <a href=\"https://www.equatorcoffees.com/account/login?return_url=%2Faccount\" title=\"Log In to Equator Coffees\"><em>Manage my Subscription</em></a>, following the quick verification for a passwordless login. <br/><br/>Once you're in the subscriber portal, select the <em>Subscriptions</em> tab from the left side of the top menu and click the <em>Manage Subscription</em> button on the active subscription you'd like to change. <br/><br/>From here, select <em>Product</em> from the left column. If you're just looking to customize your current coffee — bag quantity, bag size, or grind size — you can set your new preference and  click <em>Update</em>. </p><p>To swap to a new coffee entirely, scroll down and select <em>Swap Product. </em>Here<em>, </em>you can browse all our subscription-eligible coffees or find an exact coffee more quickly using the search bar. When you're ready to make your choice, click <em>Select</em>, customize your preferences, and click <em>Swap Product</em>.<br/><br/>You are now subscribed to a new coffee! Your new coffee selection will be reflected under <em>Product </em>on the left column.<br/><br/>For any issues accessing your subscriber portal, or issues making updates to your coffee selection, please contact our support team at: info@equatorcoffees.com.</p>"
+          }
+        },
+        "97586c4a-648d-45f8-bcb5-7db29debbf32": {
+          "type": "question",
+          "settings": {
+            "title": "How do I update my subscription shipping address?",
+            "content": "<p>You can update a subscription's shipping address from any time in your Equator subscriber portal. To access your portal on our website, click on the profile icon on the upper right-hand of your screen— and selecting <a href=\"https://www.equatorcoffees.com/account/login?return_url=%2Faccount\" title=\"Log In to Equator Coffees\"><em>Manage my Subscription</em></a>, following the quick verification for a passwordless login. <br/><br/>Once you're in the subscriber portal, select the <em>Subscriptions</em> tab from the left side of the top menu and click the <em>Manage Subscription</em> button on the active subscription you'd like to change. <br/><br/>From here, select your <em>Shipping Address</em> from the left column; you will now be presented with an option to change to another existing shipping address, or enter a brand new shipping address. Once your selection has been saved, your subscription's address is now updated! <br/><br/>You can also check your saved addresses at any time by clicking the <em>Shipping Address</em> option on the top menu, located between <em>Purchase History</em> and <em>Payment Methods</em>.<br/><br/>For any issues accessing your subscriber portal, or issues making updates to your information, please contact our support team at: info@equatorcoffees.com.</p>"
+          }
+        },
+        "78cb85e6-f22d-4b27-88ff-9f9e3da0177f": {
+          "type": "question",
+          "settings": {
+            "title": "How do I update my subscription payment method?",
+            "content": "<p>You can update a subscription's payment method from any time in your Equator subscriber portal. To access your portal on our website, click on the profile icon on the upper right-hand of your screen— and selecting <a href=\"https://www.equatorcoffees.com/account/login?return_url=%2Faccount\" title=\"Log In to Equator Coffees\"><em>Manage my Subscription</em></a>, following the quick verification for a passwordless login. <br/><br/>Once you're in the subscriber portal, select <em>Payment Methods </em>on the right side of the top menu, click the <em>Edit</em> button on the payment method you'd like to change, and then select <em>Send Update Email</em>.<br/><br/>Instructions to update your payment method to a new card will be emailed to you automatically by our system. </p><p>Once you've followed the steps to update your card, you will see the new payment method reflected in the Payment Methods section of your subscriber portal. Select <em>Move Subscriptions Here</em>, select the subscriptions you'd like to be charged to that new payment method, and save. <br/><br/>For any issues accessing your subscriber portal, or issues making updates to your information, please contact our support team at: info@equatorcoffees.com.</p>"
+          }
+        },
+        "189f0a78-a6ae-42e4-9ebe-bd128645676c": {
+          "type": "question",
+          "settings": {
+            "title": "How do I cancel a subscription?",
+            "content": "<p>You can cancel a subscription at any time in your Equator subscriber portal. To access your portal on our website, click on the profile icon on the upper right-hand of your screen— and selecting <a href=\"https://www.equatorcoffees.com/account/login?return_url=%2Faccount\" title=\"Log In to Equator Coffees\"><em>Manage my Subscription</em></a>, following the quick verification for a passwordless login. <br/><br/>Once you're in the subscriber portal, select the <em>Subscriptions</em> tab from the left side of the top menu and click the <em>Manage Subscription</em> button on the active subscription you'd like to change. <br/><br/>From here, scroll down on the left column and select <em>Cancel Subscription.</em><br/><br/>If you'd like to re-activate a cancelled subscription in the future, select the <em>Subscriptions</em> tab from the left side of the top menu and click the <em>Re-Activate</em> button on the inactive subscription you'd like to bring back.<br/><br/>For any issues accessing your subscriber portal, or issues making updates to your information, please contact our support team at: info@equatorcoffees.com.</p>"
+          }
+        },
+        "640eefa4-f22e-4429-9638-18a099fdb446": {
+          "type": "question",
+          "settings": {
+            "title": "Can I gift a coffee subscription?",
+            "content": "<p>Yes, you can! Our <a href=\"/products/gift-a-coffee-subscription\" title=\"Coffee Subscription Gift\">Coffee Subscription Gift</a> is a great way to introduce your friends and family to a variety of our coffees, with zero hassle.<br/><br/>Each gift subscription includes a rotating monthly selection of our most popular and widely beloved coffees of the season for 3 months, curated by our expert roasters.<br/><br/>Unlike our other subscriptions, Gift a Subscription is a one-time charge only with no recurring fee or shipping charges. At the end of the 3 months, the subscription comes to an end and will not auto-renew.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "16620517653aca4eeb-0",
+        "16620517653aca4eeb-1",
+        "16620517653aca4eeb-2",
+        "16620517653aca4eeb-3",
+        "22b5c269-a8eb-4cbb-88d0-006ae1465a13",
+        "9995cf1f-c02a-4e8d-9085-c98eb5fcfee0",
+        "7aa4646b-bb58-4704-b7a7-533ca903e4a9",
+        "3f45410f-3824-4357-89ff-71d9aed17e7e",
+        "97586c4a-648d-45f8-bcb5-7db29debbf32",
+        "78cb85e6-f22d-4b27-88ff-9f9e3da0177f",
+        "189f0a78-a6ae-42e4-9ebe-bd128645676c",
+        "640eefa4-f22e-4429-9638-18a099fdb446"
+      ],
+      "settings": {
+        "width": "wrapper--narrow",
+        "height": "margin--medium",
+        "text_color": "text-dark",
+        "bg_color": "#ffffff"
+      }
+    },
+    "396510a6-40ed-41ee-b728-dddc3e9149c4": {
+      "type": "custom-html",
+      "settings": {
+        "html": "<span id=\"shipping\"></span>",
+        "show_padding": false
+      }
+    },
+    "faq-third": {
+      "type": "page-faq",
+      "blocks": {
+        "heading-0": {
+          "type": "heading",
+          "settings": {
+            "title": "Shipping"
+          }
+        },
+        "3bbff7d6-770f-4482-8c05-cf9a9e8d4a3b": {
+          "type": "question",
+          "disabled": true,
+          "settings": {
+            "title": "What are your Holiday Shipping Deadlines?",
+            "content": "<p>In order to receive your order by or before December 24th, domestic orders must be placed by Dec. 16th.</p>"
+          }
+        },
+        "question-1": {
+          "type": "question",
+          "settings": {
+            "title": "Do you offer free shipping? What orders qualify for free shipping?",
+            "content": "<p><strong>We offer free shipping on all orders of $45 or more</strong>, for both subscription orders and one-time orders.</p><p>One-time orders under $45 have available shipping rates for USPS and UPS that will vary based on your region.</p><p>Subscription orders under $45 receive a discounted flat shipping rate of $5.</p>"
+          }
+        },
+        "question-2": {
+          "type": "question",
+          "settings": {
+            "title": "How do I update my shipping address?",
+            "content": "<p>If you need to modify a shipping address for an order that has already been placed, please contact our support team with your order number (ex. #EQ123456) at <a href=\"mailto:info@equatorcoffees.com\" target=\"_blank\" title=\"mailto:info@equatorcoffees.com\">info@equatorcoffees.com</a> or call us at <a href=\"tel:1-800-8090-7687\" target=\"_blank\" title=\"tel:1-800-8090-7687\">1-800-8090-7687</a> (M-F 8am-5pm).</p><p>If you are a coffee subscriber looking to update the shipping address for future subscription shipments, you can do so within your subscriber portal on the <a href=\"/pages/manage-my-subscription\" title=\"Manage My Subscription\"><em>Manage My Subscription</em></a> page.</p>"
+          }
+        },
+        "28097c63-fb68-45c6-90c6-35802b15ddc9": {
+          "type": "question",
+          "settings": {
+            "title": "When will my coffee order ship?",
+            "content": "<p>We roast our coffee fresh to order, Monday through Friday. Coffee orders ship from our roastery in 1-2 business days.</p>"
+          }
+        },
+        "question-3": {
+          "type": "question",
+          "settings": {
+            "title": "Do you ship internationally?",
+            "content": "<p>Equator does not currently ship internationally, but we look forward to letting you know when we expand to include our international community members.</p>"
+          }
+        },
+        "19549083-0e5b-4b1e-8bb1-89b413c12c7d": {
+          "type": "question",
+          "settings": {
+            "title": "How do I check the status of my shipment?",
+            "content": "<p>After you complete your purchase you will receive a confirmation email that will include your order number as well as your USPS tracking number. Visit the <a href=\"https://tools.usps.com/go/TrackConfirmAction_input\" target=\"_blank\" title=\"https://tools.usps.com/go/TrackConfirmAction_input\">USPS website</a> and input your tracking number to view the status of your shipment.</p>"
+          }
+        },
+        "25999bf7-8c43-48eb-934f-592f9cd78adc": {
+          "type": "question",
+          "settings": {
+            "title": "My order arrived damaged, what should I do?",
+            "content": "<p>If your order arrives damaged in any way, please let us know so that we can make it right!</p><p>Please reference our <a href=\"https://www.equatorcoffees.com/pages/return-policy\" title=\"Return Policy\">Return Policy</a> for more information on the timeline and steps for your return and our <a href=\"/pages/contact-us\" title=\"Contact Us\">Contact Us</a> page for how to get in touch with us.</p>"
+          }
+        },
+        "1b896465-13fb-4afe-bd37-662915e6ac0a": {
+          "type": "question",
+          "settings": {
+            "title": "My order was marked as delivered but did not arrive, why?",
+            "content": "<p>If your tracking number indicates that your order was delivered, but your coffee never arrived, please let us know so that we can help to investigate and make the situation right. </p><p>Please reference our <a href=\"/pages/contact-us\" title=\"Contact Us\">Contact Us</a> page to see how to get in touch with us.</p>"
+          }
+        },
+        "9860d5da-a4cd-4d47-a792-226d54424a1a": {
+          "type": "question",
+          "settings": {
+            "title": "Can I return or exchange my order?",
+            "content": "<p>We are unable to accept returns on coffee due to its perishable nature, but are able to accept returns for gear and merchandise within 30 days of sale.</p><p>Please reference our <a href=\"https://www.equatorcoffees.com/pages/return-policy\" title=\"Return Policy\">Return Policy</a> for more information and our <a href=\"/pages/contact-us\" title=\"Contact Us\">Contact Us</a> page for how to get in touch with us.</p>"
+          }
+        },
+        "b795cb55-5bb3-42e8-91ec-db95c204ea17": {
+          "type": "question",
+          "settings": {
+            "title": "Do you offer expedited shipping?",
+            "content": "<p>Yes, you can select USPS Priority Mail under shipping options for an additional cost. USPS Priority Mail currently estimates 1-3 days for delivery anywhere within the continental United States.</p><p>We do not currently offer any same or next-day guaranteed shipping services.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading-0",
+        "3bbff7d6-770f-4482-8c05-cf9a9e8d4a3b",
+        "question-1",
+        "question-2",
+        "28097c63-fb68-45c6-90c6-35802b15ddc9",
+        "question-3",
+        "19549083-0e5b-4b1e-8bb1-89b413c12c7d",
+        "25999bf7-8c43-48eb-934f-592f9cd78adc",
+        "1b896465-13fb-4afe-bd37-662915e6ac0a",
+        "9860d5da-a4cd-4d47-a792-226d54424a1a",
+        "b795cb55-5bb3-42e8-91ec-db95c204ea17"
+      ],
+      "settings": {
+        "width": "wrapper--narrow",
+        "height": "margin--small",
+        "text_color": "text-dark",
+        "bg_color": "#ffffff"
+      }
+    },
+    "1016cd4d-cbc1-4193-ba66-4d38ce4b23e7": {
+      "type": "custom-html",
+      "settings": {
+        "html": "<span id=\"gifts\"></span>",
+        "show_padding": false
+      }
+    },
+    "16578163333eccd6c7": {
+      "type": "page-faq",
+      "blocks": {
+        "1657816333f95dae56-0": {
+          "type": "heading",
+          "settings": {
+            "title": "Gifts"
+          }
+        },
+        "1657816333f95dae56-1": {
+          "type": "question",
+          "settings": {
+            "title": "Do you offer corporate gifts?",
+            "content": "<p>Yes, we have a robust wholesale coffee program that is happy to assist you. Please email us at <a href=\"mailto:info@equatorcoffees.com\" target=\"_blank\" title=\"mailto:info@equatorcoffees.com\">info@equatorcoffees.com</a> or call us at <a href=\"tel:1-800-8090-7687\" target=\"_blank\" title=\"tel:1-800-8090-7687\">1-800-8090-7687</a> (M-F 8am-5pm) to discuss your needs.</p>"
+          }
+        },
+        "1657816333f95dae56-2": {
+          "type": "question",
+          "settings": {
+            "title": "Do you offer gift cards?",
+            "content": "<p>We offer both <a href=\"/products/gift-card\" title=\"Gift Card - Website Store Only\"><strong>online e-gift cards</strong></a> for our website as well as <a href=\"/products/gift-card-equator-cafes\" title=\"Gift Card - Equator Cafes Only\"><strong>cafe gift cards</strong></a>.<br/><br/>Please note that, <strong>online e-gift cards</strong> are delivered to you by email and are only redeemable for orders here on equatorcoffees.com. </p><p>Our <strong>cafe gift cards</strong> will be mailed to you and can only be applied in-person at <a href=\"/pages/cafes\" title=\"Our Cafes\">our cafes</a>. </p>"
+          }
+        },
+        "1657816333f95dae56-3": {
+          "type": "question",
+          "settings": {
+            "title": "Why won’t my gift card work online?",
+            "content": "<p>Please make sure that your gift card (<a href=\"/products/gift-card\" title=\"Gift Card - Website Store Only\">e-gift card</a>) is for the <strong>online store </strong>and not for cafes. If you have a physical <a href=\"/products/gift-card-equator-cafes\" title=\"Gift Card - Equator Cafes Only\">cafe gift card</a>, not it will not work for our online store.</p><p>If you have an e-gift card for our online store and are having toruble redeeming it, please email us at <a href=\"mailto:info@equatorcoffees.com\" target=\"_blank\" title=\"mailto:info@equatorcoffees.com\">info@equatorcoffees.com</a> or call us at <a href=\"tel:1-800-8090-7687\" target=\"_blank\" title=\"tel:1-800-8090-7687\">1-800-8090-7687</a> (M-F 8am-5pm)</p>"
+          }
+        },
+        "39a00388-5810-453f-b13b-f7abd38d5b31": {
+          "type": "question",
+          "settings": {
+            "title": "My order is a gift; will the items in my order ship together in one box?",
+            "content": "<p>Yes, all items within an order will ship to the requested address in one box.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "1657816333f95dae56-0",
+        "1657816333f95dae56-1",
+        "1657816333f95dae56-2",
+        "1657816333f95dae56-3",
+        "39a00388-5810-453f-b13b-f7abd38d5b31"
+      ],
+      "settings": {
+        "width": "wrapper--narrow",
+        "height": "margin--small",
+        "text_color": "text-dark",
+        "bg_color": "#ffffff"
+      }
+    },
+    "d4db3f4b-9aea-4789-ab51-bcbb5d418ca2": {
+      "type": "custom-html",
+      "settings": {
+        "html": "<span id=\"wholesale\"></span>",
+        "show_padding": false
+      }
+    },
+    "1657816302737ff78f": {
+      "type": "page-faq",
+      "blocks": {
+        "16578163028e73c2f8-0": {
+          "type": "heading",
+          "settings": {
+            "title": "Wholesale & Bulk"
+          }
+        },
+        "16578163028e73c2f8-1": {
+          "type": "question",
+          "settings": {
+            "title": "Can I buy your coffee wholesale or in bulk?",
+            "content": "<p>If you are reaching out on behalf of a business, please complete our <a href=\"/pages/inquiries\" title=\"Wholesale Inquiries\">wholesale inquiry form</a>. We'd love to help your business build and maintain an excellent coffee program.</p><p>If you are just enjoying coffee from home and would like to get a bulk discount, most of our coffees offer 2lb and 5lb bag options. </p><p>To select a larger size, simply select the coffee of your choice and click on the 2lb red button or 5lb red button. 2lb bags save you 15% per oz, and 5lb bags save you 20% per oz.</p>"
+          }
+        },
+        "16578163028e73c2f8-2": {
+          "type": "question",
+          "settings": {
+            "title": "Where can I buy your coffee?",
+            "content": "<p>All Equator Coffees are <a href=\"/collections/coffees\" title=\"All Coffees\">available for purchase here online</a>, with select whole bean coffees also available for purchase at <a href=\"/pages/cafes\" title=\"Our Cafes\">our cafes</a>.<br/><br/>You can also find Equator Coffees for purchase at select Whole Foods Market locations (Northern California), Safeway, Nugget, Mollie Stone's, Draeger's, Berkeley Bowl, Woodlands Markets, and other local markets. </p>"
+          }
+        }
+      },
+      "block_order": [
+        "16578163028e73c2f8-0",
+        "16578163028e73c2f8-1",
+        "16578163028e73c2f8-2"
+      ],
+      "settings": {
+        "width": "wrapper--narrow",
+        "height": "margin--small",
+        "text_color": "text-dark",
+        "bg_color": "#ffffff"
+      }
+    },
+    "ed83f235-4ab4-43b4-8979-347dc61596d8": {
+      "type": "custom-html",
+      "settings": {
+        "html": "<span id=\"email\"></span>",
+        "show_padding": false
+      }
+    },
+    "16619756454729febd": {
+      "type": "page-faq",
+      "blocks": {
+        "1661975645a457d7ed-0": {
+          "type": "heading",
+          "settings": {
+            "title": "Email"
+          }
+        },
+        "1661975645a457d7ed-1": {
+          "type": "question",
+          "settings": {
+            "title": "I would like to subscribe to your emails.",
+            "content": "<p>Great! To subscribe to our email list, scroll down to the bottom of our homepage and enter your email in the textbox next to GET THE LATEST NEWS & 20% OFF YOUR FIRST ORDER, and then click SUBMIT.</p>"
+          }
+        },
+        "1661975645a457d7ed-2": {
+          "type": "question",
+          "settings": {
+            "title": "How do I unsubscribe from your emails?",
+            "content": "<p>For your convenience, we include a link to unsubscribe from all marketing communications in every marketing email that we send.</p><p>To unsubscribe from our email list, just open any marketing email from us and select \"UNSUBSCRIBE\" in the email footer. Once you click this you will be removed from our email list.</p><p>If you are having any trouble unsubscribing, please email us at <a href=\"mailto:info@equatorcoffees.com\" target=\"_blank\" title=\"mailto:info@equatorcoffees.com\">info@equatorcoffees.com</a> or call us at <a href=\"tel:1-800-8090-7687\" target=\"_blank\" title=\"tel:1-800-8090-7687\">1-800-8090-7687</a> (M-F 8am-5pm).</p>"
+          }
+        }
+      },
+      "block_order": [
+        "1661975645a457d7ed-0",
+        "1661975645a457d7ed-1",
+        "1661975645a457d7ed-2"
+      ],
+      "settings": {
+        "width": "wrapper--narrow",
+        "height": "margin--medium",
+        "text_color": "text-dark",
+        "bg_color": "#ffffff"
+      }
+    },
+    "2413b57d-1667-43d3-ab1b-9532f1de27ff": {
+      "type": "custom-html",
+      "settings": {
+        "html": "<span id=\"cafes\"></span>",
+        "show_padding": false
+      }
+    },
+    "1661975664219c6d72": {
+      "type": "page-faq",
+      "blocks": {
+        "166197566456223f2c-0": {
+          "type": "heading",
+          "settings": {
+            "title": "Cafes"
+          }
+        },
+        "166197566456223f2c-1": {
+          "type": "question",
+          "settings": {
+            "title": "Where are your cafes located?",
+            "content": "<p>Equator Coffees has twelve <a href=\"/pages/cafes\" title=\"Our Cafes\">cafe locations</a> in California throughout the San Francisco Bay Area, Peninsula, and greater Los Angeles area. We'd love for you to stop by for a visit!</p>"
+          }
+        },
+        "166197566456223f2c-2": {
+          "type": "question",
+          "settings": {
+            "title": "When are your cafes open?",
+            "content": "<p><a href=\"/pages/cafes\" title=\"Our Cafes\">Our Cafes</a> page details each location's operating hours, address, and contact phone number. All Equator cafes are closed Thanksgiving Day & Christmas Day.</p>"
+          }
+        },
+        "question_dFQPgG": {
+          "type": "question",
+          "settings": {
+            "title": "Do your cafes have food?",
+            "content": "<p>While classic drinks like Equator Blend coffee and Tigerwalk Espresso can be found at each of our locations, each Equator cafe also offers its own unique menu of food and snacks, ranging from assorted local pastries to robust options for breakfast and brunch.</p><p>Visit <a href=\"/pages/cafes\" title=\"Our Cafes\">our cafes</a>' page to view our menu and see what food options are offered at an Equator Coffees near you.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "166197566456223f2c-0",
+        "166197566456223f2c-1",
+        "166197566456223f2c-2",
+        "question_dFQPgG"
+      ],
+      "settings": {
+        "width": "wrapper--narrow",
+        "height": "margin--medium",
+        "text_color": "text-dark",
+        "bg_color": "#ffffff"
+      }
+    },
+    "1657816431b7155151": {
+      "type": "section-image-with-text",
+      "blocks": {
+        "16578164303cd43d02-1": {
+          "type": "text",
+          "settings": {
+            "content_settings": "",
+            "preheading": "",
+            "title": "Certified B-Corp Since 2011",
+            "text": "<p>Subscribe and receive all your favorite coffees delivered fresh & right to your doorstep.</p>",
+            "preheading_size": "h6",
+            "heading_size": "h1",
+            "text_size": 2,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "padding": "",
+            "padding_top": "",
+            "content_vertical_position": "",
+            "text_color": "text-dark",
+            "preheading_color": "#000000",
+            "heading_color": "#000000",
+            "bg_color": "#f4f5f5",
+            "button_text": "SUBSCRIBE TO A COFFEE",
+            "button_url": "shopify://pages/equator-subscriptions",
+            "button_color": "btn--primary",
+            "button_style": "hero__btn btn btn--large"
+          }
+        },
+        "16578164303cd43d02-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/20211110_Equator_Coffees-Holiday_2021-Kevin_Chin-0067_1.jpg",
+            "image_with": "section-one-half",
+            "bg_position": "center-center",
+            "margin_left": 0,
+            "margin_right": 0,
+            "overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "text_under_image": false,
+            "title": "",
+            "heading_size": "h1",
+            "description": "",
+            "flex_align": "align--middle-center",
+            "text_color": "text-light",
+            "transparent": true,
+            "link_text": "",
+            "product_for_link": "",
+            "btn_text_transform": "uppercase",
+            "link": "",
+            "button_color": "btn--white",
+            "button_style": "hero__btn btn btn--large btn--outline caps"
+          }
+        }
+      },
+      "block_order": [
+        "16578164303cd43d02-1",
+        "16578164303cd43d02-0"
+      ],
+      "settings": {
+        "height": "screen-height-one-half",
+        "padding": "brick--margin-bottom",
+        "borders": false,
+        "wrapper": false
+      }
+    },
+    "cs_flex_image_text_3K3JcJ": {
+      "type": "cs-flex-image-text",
+      "blocks": {
+        "text_7LCyc6": {
+          "type": "text",
+          "settings": {
+            "text": "Drinking good coffee"
+          }
+        },
+        "image_zrKaeC": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/EQ_Tiger_RED_916f6202-6346-4792-8532-ae1495615b30.png"
+          }
+        },
+        "text_gpYHrq": {
+          "type": "text",
+          "settings": {
+            "text": "leads to good things."
+          }
+        }
+      },
+      "block_order": [
+        "text_7LCyc6",
+        "image_zrKaeC",
+        "text_gpYHrq"
+      ],
+      "name": "CS Flex Image with Text",
+      "settings": {
+        "section_background": "",
+        "section_font_color": "#ed1c24",
+        "top_margin": 0,
+        "bottom_margin": 0,
+        "top_padding": 5,
+        "bottom_padding": 2
+      }
+    }
+  },
+  "order": [
+    "main",
+    "1657816748ed21a8c4",
+    "9256c728-8f78-4da5-9679-a423a5204e59",
+    "165815482818a5ea5a",
+    "73025b3a-c9f9-4fd6-9517-2521257cde6c",
+    "faq-first",
+    "e7e5bf1a-2bb8-4ea0-a5ac-7cf681189f1d",
+    "16620517656be2281a",
+    "396510a6-40ed-41ee-b728-dddc3e9149c4",
+    "faq-third",
+    "1016cd4d-cbc1-4193-ba66-4d38ce4b23e7",
+    "16578163333eccd6c7",
+    "d4db3f4b-9aea-4789-ab51-bcbb5d418ca2",
+    "1657816302737ff78f",
+    "ed83f235-4ab4-43b4-8979-347dc61596d8",
+    "16619756454729febd",
+    "2413b57d-1667-43d3-ab1b-9532f1de27ff",
+    "1661975664219c6d72",
+    "1657816431b7155151",
+    "cs_flex_image_text_3K3JcJ"
+  ]
+}

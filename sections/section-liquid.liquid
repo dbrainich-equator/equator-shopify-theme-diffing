@@ -1,0 +1,56 @@
+{%- assign custom_liquid = section.settings.custom_liquid -%}
+{%- assign heading = section.settings.heading -%}
+{%- assign text = section.settings.text | newline_to_br -%}
+{%- assign add_spacing = section.settings.add_spacing -%}
+
+{%- if custom_liquid != blank -%}
+  <section class="custom-liquid {% if add_spacing %}custom-liquid--spacing{% endif %}">
+  
+    {%- if heading != blank -%}
+      <h2 class="h2 custom-liquid__heading">{{ heading }}</h2>
+    {%- endif -%}
+    
+    {%- if text != blank -%}
+      <p class="custom-liquid__text">{{ text }}</p>
+    {%- endif -%}
+    <div class="custom-liquid__liquid">
+      {{ section.settings.custom_liquid }}
+    </div>
+  </section>
+{%- endif -%}
+
+
+{% schema %}
+{
+  "name": "Custom Liquid",
+  "settings": [
+    {
+      "type": "liquid",
+      "id": "custom_liquid",
+      "label": "Custom Liquid",
+      "info": "Add app snippets or other Liquid code to create advanced customizations."
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading"
+    },
+    {
+      "type": "textarea",
+      "id": "text",
+      "label": "Text"
+    },
+    {
+      "type": "checkbox",
+      "id": "add_spacing",
+      "label": "Add spacing"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Custom Liquid",
+      "category": "Text"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,526 @@
+{% comment %}
+ATB-SCHEMA{
+  "name": "Text columns with images",
+  "class": "index-section",
+  "id": "section-columns-with-accordion",
+  "banner": "",
+  "icon": "",
+  "tags": "",
+  "description": "",
+  "settings": [
+    {
+      "type": "text",
+      "id": "section_id",
+      "label": "Section ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": ""
+    },
+    {
+      "type": "text",
+      "id": "atb_title",
+      "label": "Heading",
+      "info": ""
+    },
+    {
+      "type": "header",
+      "content": "Style",
+      "info": ""
+    },
+    {
+      "type": "color",
+      "id": "atb_text_color",
+      "label": "Text Color",
+      "default": "#000000",
+      "info": ""
+    },
+    {
+      "type": "color",
+      "id": "atb_bg_color",
+      "label": "Background",
+      "default": "#ffffff",
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_align_text",
+      "label": "Text alignment",
+      "default": "text-left",
+      "options": [
+        {
+          "value": "text-left",
+          "label": "Left"
+        },
+        {
+          "value": "text-center",
+          "label": "Centered"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_width",
+      "label": "Width",
+      "default": "wrapper--full",
+      "options": [
+        {
+          "value": "wrapper",
+          "label": "Normal"
+        },
+        {
+          "value": "wrapper--narrow",
+          "label": "Narrow"
+        },
+        {
+          "value": "wrapper--full",
+          "label": "Wide"
+        },
+        {
+          "value": "",
+          "label": "Wide with borders"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "header",
+      "content": "Height",
+      "info": ""
+    },
+    {
+      "type": "checkbox",
+      "id": "atb_equalize_height",
+      "label": "Equalize image heights",
+      "default": true,
+      "info": ""
+    },
+    {
+      "type": "range",
+      "id": "atb_photo_aspect_ratio",
+      "min": 0.5,
+      "max": 1.5,
+      "step": 0.1,
+      "unit": ":1",
+      "label": "Photo height",
+      "info": "Wide to tall",
+      "default": 0.7
+    },
+    {
+      "type": "checkbox",
+      "id": "atb_enable_image",
+      "label": "Show images",
+      "default": true,
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "blocks",
+      "label": "Block ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": "",
+      "repeatable": "Column"
+    },
+    {
+      "type": "image_picker",
+      "id": "block_image",
+      "label": "Image",
+      "repeatable": "Column",
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "block_bg_position",
+      "label": "Position",
+      "default": "center-center",
+      "info": "Requires 'equalize image heights' to be enabled",
+      "options": [
+        {
+          "label": "Top",
+          "value": "center-top"
+        },
+        {
+          "label": "Right",
+          "value": "right-center"
+        },
+        {
+          "label": "Center",
+          "value": "center-center"
+        },
+        {
+          "label": "Left",
+          "value": "left-center"
+        },
+        {
+          "label": "Bottom",
+          "value": "center-bottom"
+        }
+      ],
+      "repeatable": "Column"
+    },
+    {
+      "type": "text",
+      "id": "block_title",
+      "label": "Heading",
+      "default": "Add a title or tagline",
+      "repeatable": "Column",
+      "info": ""
+    },
+    {
+      "type": "checkbox",
+      "id": "block_title_uppercase",
+      "label": "Heading uppercase",
+      "repeatable": "Column",
+      "info": ""
+    },
+    {
+      "type": "wysiwyg",
+      "id": "block_text",
+      "label": "Text",
+      "default": "<p>Use this text to describe products, share details on availability and style, or as a space to display recent reviews or FAQs.</p>",
+      "repeatable": "Column",
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "block_button_text",
+      "label": "Text",
+      "default": "Learn more",
+      "repeatable": "Column",
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "block_button_url",
+      "label": "Link",
+      "repeatable": "Column",
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "block_button_color",
+      "label": "Color",
+      "default": "btn--neutral",
+      "options": [
+        {
+          "value": "btn--primary",
+          "label": "Bright accent"
+        },
+        {
+          "value": "btn--secondary",
+          "label": "Secondary accent"
+        },
+        {
+          "value": "btn--link",
+          "label": "Link color"
+        },
+        {
+          "value": "btn--neutral",
+          "label": "Text color"
+        },
+        {
+          "value": "btn--black",
+          "label": "Black"
+        },
+        {
+          "value": "btn--white",
+          "label": "White"
+        }
+      ],
+      "repeatable": "Column",
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "block_button_style",
+      "label": "Style",
+      "default": "caps--large",
+      "options": [
+        {
+          "value": "caps--large",
+          "label": "Capitalized text"
+        },
+        {
+          "value": "hero__btn btn btn--input caps",
+          "label": "Small button"
+        },
+        {
+          "value": "hero__btn btn btn--large caps",
+          "label": "Large button"
+        },
+        {
+          "value": "hero__btn btn btn--input btn--outline caps",
+          "label": "Small outline button"
+        },
+        {
+          "value": "hero__btn btn btn--large btn--outline caps",
+          "label": "Large outline button"
+        }
+      ],
+      "repeatable": "Column",
+      "info": ""
+    },
+    {
+      "type": "checkbox",
+      "id": "block_enable_video",
+      "label": "Show video",
+      "default": false,
+      "repeatable": "Column",
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "block_video_link_type",
+      "label": "Video link Type",
+      "default": "youtube",
+      "options": [
+        {
+          "value": "youtube",
+          "label": "Youtube"
+        },
+        {
+          "value": "vimeo",
+          "label": "Vimeo"
+        }
+      ],
+      "repeatable": "Column"
+    },
+    {
+      "type": "text",
+      "id": "block_video_link_id",
+      "label": "YouTube or Vimeo ID",
+      "default": "_9VUPq3SxOc",
+      "repeatable": "Column"
+    }
+  ],
+  "warnings": [
+    "repeating checkbox fields may not be properly handled",
+    "repeating image fields may not be properly handled"
+  ]
+}ATB-SCHEMA
+{% endcomment %}
+
+
+{%- include 'atb-render' field:'section_id' -%}
+{%- assign section_id = val -%}
+{%- include 'atb-render' field:'atb_title' -%}
+{%- assign atb_title = val -%}
+{%- include 'atb-render' field:'atb_bg_color' -%}
+{%- assign atb_bg_color = val -%}
+{%- include 'atb-render' field:'atb_align_text' -%}
+{%- assign atb_align_text = val -%}
+{%- include 'atb-render' field:'atb_width' -%}
+{%- assign atb_width = val -%}
+{%- include 'atb-render' field:'atb_equalize_height' -%}
+{%- assign atb_equalize_height = val -%}
+{%- include 'atb-render' field:'atb_photo_aspect_ratio' -%}
+{%- assign atb_photo_aspect_ratio = val -%}
+{%- include 'atb-render' field:'atb_enable_image' -%}
+{%- assign atb_enable_image = val -%}
+{%- include 'atb-render' field:'blocks' -%}
+{%- assign blocks = val -%}
+{%- include 'atb-render' field:'block_image' -%}
+{%- assign block_image = val -%}
+{%- include 'atb-render' field:'block_bg_position' -%}
+{%- assign block_bg_position = val -%}
+{%- include 'atb-render' field:'block_title' -%}
+{%- assign block_title = val -%}
+{%- include 'atb-render' field:'block_title_uppercase' -%}
+{%- assign block_title_uppercase = val -%}
+{%- include 'atb-render' field:'block_text' -%}
+{%- assign block_text = val -%}
+{%- include 'atb-render' field:'block_button_text' -%}
+{%- assign block_button_text = val -%}
+{%- include 'atb-render' field:'block_button_url' -%}
+{%- assign block_button_url = val -%}
+{%- include 'atb-render' field:'block_button_color' -%}
+{%- assign block_button_color = val -%}
+{%- include 'atb-render' field:'block_button_style' -%}
+{%- assign block_button_style = val -%}
+{%- include 'atb-render' field:'block_enable_video' -%}
+{%- assign block_enable_video = val -%}
+{%- if atb_equalize_height == blank -%}
+{%- assign atb_equalize_height = false -%}
+{%- else -%}
+{%- assign atb_equalize_height = true -%}
+{%- endif -%}
+{%- if atb_enable_image == blank -%}
+{%- assign atb_enable_image = false -%}
+{%- else -%}
+{%- assign atb_enable_image = true -%}
+{%- endif -%}
+{%- include 'atb-render' field:'block_video_link_id' -%}
+{%- assign block_video_link_id = val -%}
+{%- include 'atb-render' field:'block_video_link_type' -%}
+{%- assign block_video_link_type = val -%}
+{%- assign atb_photo_aspect_ratio = atb_photo_aspect_ratio | plus: 0 -%}
+{%- assign no_image = images['no_image_comparison'] -%}
+
+<section id="shopify-section-{{section_id}}" class="shopify-section index-section">
+<!-- /sections/section-columns-with-accordion.liquid -->
+
+{%- liquid
+  assign border_class = 'column--borderless'
+  if atb_width == ''
+    assign border_class = 'column--border'
+  elsif atb_width == 'wrapper--narrow' or atb_width == 'wrapper'
+    assign border_class = ''
+  endif
+
+  case blocks.size
+    when 1
+      assign grid_item_width = 'large-up--one-whole medium--two-fifths small--seven-eighths'
+    when 2
+      assign grid_item_width = 'large-up--one-half medium--two-fifths small--seven-eighths'  
+    when 3
+      assign grid_item_width = 'large-up--one-third medium--two-fifths small--seven-eighths'
+    when 4
+      assign grid_item_width = 'large-up--one-quarter medium--two-fifths small--seven-eighths'
+    else
+      assign grid_item_width = 'large-up--one-quarter medium--two-fifths small--seven-eighths'
+
+      if atb_width == 'wrapper--narrow'
+      assign grid_item_width = 'large-up--four-tenths medium--two-fifths small--seven-eighths'
+      endif
+  endcase
+  
+  assign animation_anchor = "[data-section-id='" | append: section_id | append: "']"
+-%}
+
+{%- capture slider_attributes -%}
+  data-slider="{{ section_id }}" data-infinite="false" data-cell-align="left" data-group-cells="true" data-dots="hidden" data-arrows="true" data-arrow-position-middle data-watch-css="true"
+{%- endcapture -%}
+
+<div class="section-columns section-columns--mob-grid {{ border_class }}"
+  style="--bg: {{ atb_bg_color }};"
+  data-section-id="{{ section_id }}" 
+  data-section-type="columns-with-image-and-accordion">
+  <div class="{{ atb_width }}">
+
+    {%- if atb_title != '' -%}
+      <h2 class="grid__heading">{{ atb_title }}</h2>
+    {%- endif -%}
+
+    <div class="grid__outer">
+      <div class="grid">
+        {%- for block0 in blocks -%}
+{%- if block_enable_video[forloop.index0] == blank -%}
+{%- assign my_checkbox1 = false -%}
+{%- else -%}
+{%- assign my_checkbox1 = true -%}
+{%- endif -%}
+{%- if block_title_uppercase[forloop.index0] == blank -%}
+{%- assign my_checkbox0 = false -%}
+{%- else -%}
+{%- assign my_checkbox0 = true -%}
+{%- endif -%}
+{%- assign my_image_key0 = block_image[forloop.index0]| split: '/files/' | last -%}
+{%- assign my_image0 = images[my_image_key0] -%}
+          <div class="grid__item column__grid__item {{ grid_item_width }} {{ atb_align_text }}" {{ block.shopify_attributes }} {{ layout_slide_attributes }}>
+            {%- if atb_enable_image -%}
+              <div class="column__image__wrapper">
+                {%- if my_image0 != blank -%}
+                  {%- assign img_url = my_image0 | img_url: '1x1' | replace: '_1x1.', '_{width}x.' -%}
+                  {%- if atb_equalize_height -%}
+                    <div class="column__image"  style="padding-top: {{ atb_photo_aspect_ratio | times: 100 }}%;">
+                      <div class="column__image__bg lazyload fade-in"
+                        style="background-position: {{ block_bg_position[forloop.index0] | replace: '-', ' ' }};"
+                        data-aos="img-in"
+                        data-aos-anchor="{{ animation_anchor }}"
+                        data-aos-delay="{{ forloop.index0 | times: 150 }}"
+                        data-aos-duration="{{ forloop.index0 | times: 100 | plus: 800 }}"
+                        data-aos-easing="ease-out-quart"
+                        data-bgset="{% render 'bgset', image: img_url %}"></div>
+
+                        <noscript>
+                          <div class="column__image__bg"
+                            style="background-image:url('{{ my_image0 | img_url: '540x' }}'); background-size: cover; background-position: center center; background-repeat: no-repeat;"
+                            role="img"
+                            aria-label="{{ my_image0.alt | default: block_title[forloop.index0] | strip_html | escape }}"></div>
+                        </noscript>
+                    </div>
+                  {%- else -%}
+                    <div class="lazy-image" style="padding-top:{{ 1 | divided_by: my_image0.aspect_ratio | times: 100 }}%; background-image: url('{{ block_image[forloop.index0] | img_url: '1x1' }}');">
+                      <img class="lazyload fade-in"
+                        src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+                        alt="{{ my_image0.alt | strip_html | escape }}"
+                        data-aos="img-in"
+                        data-aos-anchor="{{ animation_anchor }}"
+                        data-aos-delay="{{ forloop.index0 | times: 150 }}"
+                        data-aos-duration="{{ forloop.index0 | times: 100 | plus: 800 }}"
+                        data-aos-easing="ease-out-quart"
+                        data-src="{{ img_url }}"
+                        data-widths="[180, 360, 540, 720, 900, 1080, 1296, 1512, 1728, 2048, 2450, 2700, 3000, 3350, 3750, 4100]"
+                        data-aspectratio="{{ my_image0.aspect_ratio }}"
+                        data-parent-fit="cover"
+                        data-sizes="auto"/>
+                    </div>
+
+                    <noscript>
+                      <img src="{{ my_image0 | img_url: '540x' }}" alt="{{ block_image[forloop.index0].alt | default: block_title[forloop.index0] | strip_html | escape }}"/>
+                    </noscript>
+                  {%- endif -%}
+
+                  {%- if my_checkbox1 -%}
+                    {%- if block_video_link_type[forloop.index0] == 'youtube' -%}
+                      {%- capture video_link %}https://www.youtube.com/watch?v={{ block_video_link_id[forloop.index0] }}{%- endcapture -%}
+                    {%- elsif block_video_link_type[forloop.index0] == 'vimeo' -%}
+                      {%- capture video_link %}https://vimeo.com/{{ block_video_link_id[forloop.index0] }}{%- endcapture -%}
+                    {%- endif -%}
+                    {%- assign video_parent_id = 'item-video-' | append: section_id -%}
+                    <a href="{{ video_link }}" class="column__image__link icon__play--column" data-video-play="{%- render 'photoswipe-video-html' item_link: block_video_link[forloop.index0], item_id: video_parent_id -%}">
+                      {%- render 'icon-play-circle' -%}
+                      <span class="icon-fallback-text">&#9658;</span>
+                    </a>
+                  {%- elsif block_button_text[forloop.index0] == '' and block_button_url[forloop.index0] != blank -%}
+                    <a class="column__image__link" href="{{ block_button_url[forloop.index0] }}"></a>
+                  {%- endif -%}
+                {%- else -%}
+                  {%- assign svg_holder_attr = '' -%}
+                  {%- assign svg_class = 'placeholder-svg' -%}
+                  {%- if atb_equalize_height -%}
+                    {%- assign svg_holder_aspect_ratio = atb_photo_aspect_ratio | times: 100 -%}
+                    {%- assign svg_holder_attr = 'class="column__image" style="padding-top: ' | append: svg_holder_aspect_ratio | append: '%;"' -%}
+                    {%- assign svg_class = 'placeholder-svg column__image__bg' -%}
+                  {%- endif -%}
+                  <div {{ svg_holder_attr }}>
+                    {{ 'image' | placeholder_svg_tag: svg_class }}
+                  </div>
+                {%- endif -%}
+              </div>
+            {%- endif -%}
+
+            <div class="column__content">
+              {%- if block_title[forloop.index0] != blank -%}
+                <h2 class="h6 column__heading {% if my_checkbox0 %}uppercase{% endif %}">{{ block_title[forloop.index0] | escape }}</h2>
+              {%- endif -%}
+
+              {%- if block_text[forloop.index0] != blank -%}
+                <div class="so-accordion-wrapper">{{ block_text[forloop.index0] }}</div>
+                <div class="so-tab">
+                <input id="so-tab-1" type="checkbox" name="tabs" />
+                <label for="so-tab-1">Question Number 1 is here?</label>
+                <div class="so-tab-content">
+                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</p>
+                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</p>
+              </div>
+              </div>
+              {%- endif -%}
+
+              {%- if block_button_text[forloop.index0] != '' -%}
+                <a href="{{ block_button_url[forloop.index0] }}" class="standard__cta {{ block_button_style[forloop.index0] }} {{ block_button_color[forloop.index0] }}">
+                  {{- block_button_text[forloop.index0] -}}
+                </a>
+              {%- endif -%}
+            </div>
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+
+    {%- if blocks.size == 0 -%}
+      {%- render 'no-blocks' -%}
+    {%- endif -%}
+  </div>
+</div>
+
+</section>

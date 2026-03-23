@@ -1,0 +1,251 @@
+<!-- /sections/section-text-row.liquid -->
+
+{%- assign text_alignment = section.settings.text_alignment -%}
+{%- assign bg_color = section.settings.bg_color -%}
+
+{%- case section.blocks.size -%}
+  {%- when 1 -%}
+    {%- assign grid_strings = 'large-up--one-half large-up--push-one-quarter medium--one-half medium--push-one-quarter small--one-whole' -%}
+  {%- when 2 -%}
+    {%- assign grid_strings = 'large-up--one-half medium--one-half small--one-whole' -%}
+  {%- when 3 -%}
+    {%- assign grid_strings = 'large-up--one-third medium--one-third small--one-whole' -%}
+  {%- when 4 -%}
+    {%- assign grid_strings = 'large-up--one-quarter medium--one-half small--one-whole' -%}
+  {%- else -%}
+    {%- assign grid_strings = 'large-up--one-fifth medium--one-third small--one-whole' -%}
+{%- endcase -%}
+
+{%- assign animation_anchor = '#text-row--' | append: section.id -%}
+
+<div class="text-row {{ section.settings.text_color }} {{ section.settings.height }}" id="text-row--{{ section.id }}" data-section-id="{{ section.id }}" data-section-type="slideshow" data-text-alignment="{{ text_alignment }}" style="background-color: {{ bg_color }};">
+  {%- if section.settings.heading != blank -%}
+    <h2 class="h2 text-row__heading">{{ section.settings.heading }}</h2>
+  {%- endif -%}
+  <div class="wrapper--columns {{ section.settings.icon_alignment }} {{ section.settings.icon_size }}">
+    <div class="grid grid--uniform slider--mobile-only flickity-button-circle" data-slider="{{ section.id }}" data-arrows="true" data-adaptive-height="false"  data-dots="hidden" data-watch-css="true" data-cell-align="left">
+
+      {%- if section.blocks.size -%}
+        {%- for block in section.blocks -%}
+          {%- assign icon_words = block.settings.icon | split: ' ' -%}
+          {%- capture icon -%}{%- for word in icon_words -%}{%- unless forloop.index == 1 -%}-{%- endunless -%}{{ word | downcase }}{%- endfor -%}{%- endcapture -%}
+            <div class="grid__item {{ grid_strings }}" {{ block.shopify_attributes }} data-slide="{{ block.id }}">
+              <div class="icon__column">
+                <style>
+                  .icon__animated--{{ block.id }} {
+                    --text: {{ block.settings.icon_color }};
+                  }
+                </style>
+                {%- if block.settings.icon_alt -%}
+                  <div class="icon__animated icon__animated--{{ block.id }} icon--custom lazyload"
+                    data-aos="hero"
+                    data-aos-delay="500"
+                    data-aos-anchor="{{ animation_anchor }}"
+                    data-bgset="{%- render 'bgset', image: block.settings.icon_alt -%}"
+                    data-sizes="auto"
+                    data-parent-fit="cover"
+                    data-aspectratio="{{ block.settings.icon_alt.aspect_ratio }}">
+                  </div>
+                {%- else -%}
+                  <div class="icon__animated icon__animated--{{ block.id }}"
+                    data-aos="svg-dash"
+                    data-aos-anchor="{{ animation_anchor }}"
+                    data-aos-delay="500">
+                    {% render 'animated-icon', filename: block.settings.icon_name %}
+                  </div>
+                {%- endif -%}
+
+                {%- if block.settings.title != blank or block.settings.text != blank -%}
+                  <div class="icon__column__text">
+                    {%- if block.settings.title != blank -%}
+                      <h2 class="icon__column__text__heading {{section.settings.heading_size}}"><strong>{{ block.settings.title }}</strong></h2>
+                    {%- endif -%}
+
+                    {%- if block.settings.text != blank -%}
+                      <p>{{ block.settings.text }}</p>
+                    {%- endif -%}
+                  </div>
+                {%- endif -%}
+              </div>
+            </div>
+        {%- endfor -%}
+      {%- endif -%}
+
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Text columns with icons",
+  "max_blocks": 5,
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading"
+    },
+    {
+      "type": "select",
+      "id": "text_alignment",
+      "label": "Text alignment",
+      "default": "left",
+      "options": [
+        { "label": "Left", "value": "left" },
+        { "label": "Center", "value": "center" }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "icon_size",
+      "label": "Icon size",
+      "default": "icon--small",
+      "options": [
+        { "value": "icon--small", "label": "Small" },
+        { "value": "icon--large", "label": "Large" }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "icon_alignment",
+      "label": "Icon placement",
+      "default": "icon--top",
+      "options": [
+        { "value": "icon--top", "label": "Top" },
+        { "value": "icon--left", "label": "Left" }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "text_color",
+      "label": "Text color",
+      "default": "text-dark",
+      "options": [
+        { "value": "text-light", "label": "White"},
+        { "value": "text-dark", "label": "Dark"}
+      ]
+    },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "label": "Heading size",
+      "default": "h5",
+      "options": [
+        { "value": "h5", "label": "Normal" },
+        { "value": "h4", "label": "Large" }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "height",
+      "label": "Height",
+      "default": "margin--medium",
+      "options": [
+        {"value": "margin--small", "label": "Small"},
+        {"value": "margin--medium", "label": "Medium"}
+      ]
+    },
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "Background color",
+      "default": "#ffffff"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text-item",
+      "name": "Icon column",
+      "settings": [
+      {
+          "type": "select",
+          "id": "icon_name",
+          "label": "Icon",
+          "default": "icon-award",
+          "options": [
+            { "value": "icon-animal", "label": "Animal" },
+            { "value": "icon-award", "label": "Award" },
+            { "value": "icon-basket-like", "label": "Basket like" },
+            { "value": "icon-basket-return", "label": "Basket return" },
+            { "value": "icon-cart-check", "label": "Cart check" },
+            { "value": "icon-cart-message", "label": "Cart message" },
+            { "value": "icon-chat", "label": "Chat" },
+            { "value": "icon-dollar", "label": "Dollar" },
+            { "value": "icon-earth", "label": "Earth" },
+            { "value": "icon-email", "label": "Email" },
+            { "value": "icon-leaf", "label": "Leaf" },
+            { "value": "icon-lock-card", "label": "Lock card" },
+            { "value": "icon-lock-shield", "label": "Lock shield" },
+            { "value": "icon-lock-window", "label": "Lock window" },
+            { "value": "icon-payment", "label": "Payment" },
+            { "value": "icon-phone", "label": "Phone" },
+            { "value": "icon-rating", "label": "Rating" },
+            { "value": "icon-send", "label": "Send" },
+            { "value": "icon-shipment-world", "label": "Shipment world" },
+            { "value": "icon-shipment", "label": "Shipment" },
+            { "value": "icon-store", "label": "Store" },
+            { "value": "icon-support-headphones", "label": "Support headphones" },
+            { "value": "icon-truck", "label": "Truck" },
+            { "value": "icon-water", "label": "Water" }
+          ]
+        },
+        {
+          "type": "image_picker",
+          "id": "icon_alt",
+          "label": "Alternative icon/image"
+        },
+        {
+          "type": "color",
+          "id": "icon_color",
+          "label": "Icon color",
+          "default": "#ED1C24"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Heading",
+          "default": "Title"
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "Text",
+          "default": "Share details about your shipping policies, item returns, or customer service."
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Text columns with icons",
+      "category": "Text",
+      "blocks": [
+        {
+          "type": "text-item",
+          "settings": {
+            "title": "Secure transactions",
+            "icon_name": "icon-lock-card",
+            "text": "Transactions are handled with bank-grade security."
+          }
+        },
+        {
+          "type": "text-item",
+          "settings": {
+            "title": "Simple checkout",
+            "icon_name": "icon-basket-like",
+            "text": "Our secure checkout is quick and easy to use."
+          }
+        },
+        {
+          "type": "text-item",
+          "settings": {
+            "title": "Get in touch",
+            "icon_name": "icon-chat",
+            "text": "Have questions? Get in touch with us at any time."
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

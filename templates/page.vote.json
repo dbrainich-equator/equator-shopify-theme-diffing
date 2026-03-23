@@ -1,0 +1,143 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "subheading": "",
+        "show_title": true,
+        "show_content": true,
+        "text_size": 2,
+        "align_text": "text-left",
+        "height": "margin--medium",
+        "width": "wrapper",
+        "text_color": "text-dark",
+        "bg_color": "#ffffff"
+      }
+    },
+    "section_h1_header_HczKx4": {
+      "type": "section-h1-header",
+      "settings": {
+        "preheading": "",
+        "title": "Get Out The Vote",
+        "text": "",
+        "preheading_size": "h6",
+        "heading_size": "h1",
+        "text_size": 2,
+        "blocks_heading_size": 2,
+        "text_columns": 1,
+        "align_text": "text-center",
+        "button_text": "",
+        "button_url": "",
+        "button_color": "btn--neutral",
+        "button_style": "caps--large",
+        "height": "margin--small",
+        "width": "wrapper",
+        "paddings": "30px",
+        "headings_transform": "uppercase",
+        "headings_weight": "bold",
+        "preheading_color": "#000000",
+        "heading_color": "#000000",
+        "text_color": "text-dark",
+        "bg_color": "#ffffff"
+      }
+    },
+    "section_navigation_yY77zF": {
+      "type": "section-navigation",
+      "settings": {
+        "bg_color": "#f4f5f5",
+        "text_color": "#000000",
+        "linklist": "vote",
+        "enable_sticky": true
+      }
+    },
+    "19e0eb7b-4a79-4f1e-86a0-54fcf785bee6": {
+      "type": "section-image-with-text",
+      "blocks": {
+        "template--14486473572434__19e0eb7b-4a79-4f1e-86a0-54fcf785bee6-1675101702d0d09ac6-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Get-Out-the-Vote-Equator-Sausalito-Cropped.jpg",
+            "image_with": "section-sixty-five-percent",
+            "bg_position": "center-center",
+            "margin_left": 0,
+            "margin_right": 0,
+            "overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "text_under_image": false,
+            "title": "",
+            "heading_size": "h1",
+            "description": "",
+            "flex_align": "align--middle-center",
+            "text_color": "text-light",
+            "transparent": true,
+            "link_text": "",
+            "product_for_link": "",
+            "btn_text_transform": "uppercase",
+            "link": "",
+            "button_color": "btn--white",
+            "button_style": "hero__btn btn btn--large btn--outline caps"
+          }
+        },
+        "template--14486473572434__19e0eb7b-4a79-4f1e-86a0-54fcf785bee6-1675101702d0d09ac6-1": {
+          "type": "text",
+          "settings": {
+            "content_settings": "",
+            "preheading": "Voting Resources",
+            "title": "",
+            "text": "<p>Equator Coffees is a proud partner of Vote.org: a crucial nonpartisan organization committed to making voting more accessible for all Americans.<br/><br/>No matter where you live in the United States, you can count on Vote.org for the resources and information you need to make your voice heard on Election Day, Tuesday, November 5, 2024.<br/><br/>For general voting resources, visit <a href=\"https://vote.org\" target=\"_blank\" title=\"Everything You Need to Vote - vote.org\"><strong>vote.org</strong></a><br/><br/>To find your county's specific polling location or ballot drop-off locations, visit <a href=\"https://iwillvote.com\" title=\"iwillvote.com\"><strong>iwillvote.com</strong></a></p>",
+            "preheading_size": "h2",
+            "heading_size": "h1",
+            "text_size": 3,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "padding": "brick__block__text--center-small",
+            "padding_top": "",
+            "content_vertical_position": "brick__block__text__inner--content-top",
+            "text_color": "text-dark",
+            "preheading_color": "#ed1c24",
+            "heading_color": "#000000",
+            "bg_color": "#ffffff",
+            "button_text": "",
+            "button_url": "",
+            "button_color": "btn--primary",
+            "button_style": "hero__btn btn btn--large btn--outline"
+          }
+        }
+      },
+      "block_order": [
+        "template--14486473572434__19e0eb7b-4a79-4f1e-86a0-54fcf785bee6-1675101702d0d09ac6-0",
+        "template--14486473572434__19e0eb7b-4a79-4f1e-86a0-54fcf785bee6-1675101702d0d09ac6-1"
+      ],
+      "settings": {
+        "height": "image-height",
+        "padding": "brick--margin",
+        "borders": false,
+        "wrapper": false
+      }
+    },
+    "custom_html_6RYm6t": {
+      "type": "custom-html",
+      "settings": {
+        "html": "<span id=\"check\"><iframe src=\"https://verify.vote.org/?partner=111111&amp;campaign=free-tools\" width=\"100%\" marginheight=\"0\" frameborder=\"0\" id=\"frame3\" scrollable=\"no\"></iframe><script type=\"text/javascript\" src=\"//cdnjs.cloudflare.com/ajax/libs/iframe-resizer/3.5.3/iframeResizer.min.js\"></script><script type=\"text/javascript\">iFrameResize({ log:true, checkOrigin:false});</script></span>",
+        "show_padding": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "section_h1_header_HczKx4",
+    "section_navigation_yY77zF",
+    "19e0eb7b-4a79-4f1e-86a0-54fcf785bee6",
+    "custom_html_6RYm6t"
+  ]
+}

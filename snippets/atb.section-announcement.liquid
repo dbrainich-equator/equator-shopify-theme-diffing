@@ -1,0 +1,205 @@
+{% comment %}
+ATB-SCHEMA{
+  "name": "Announcement bar",
+  "id": "section-announcement",
+  "banner": "",
+  "icon": "",
+  "tags": "",
+  "description": "",
+  "class": "",
+  "settings": [
+    {
+      "type": "text",
+      "id": "section_id",
+      "label": "Section ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": ""
+    },
+    {
+      "type": "header",
+      "content": "Colors",
+      "info": ""
+    },
+    {
+      "type": "color",
+      "id": "atb_bg_color",
+      "label": "Background",
+      "default": "#f7f7f7",
+      "info": ""
+    },
+    {
+      "type": "color",
+      "id": "atb_color",
+      "label": "Text",
+      "default": "#545454",
+      "info": ""
+    },
+    {
+      "type": "header",
+      "content": "Layout",
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_layout",
+      "label": "Layout",
+      "default": "marquee",
+      "options": [
+        {
+          "value": "slider",
+          "label": "Slider"
+        },
+        {
+          "value": "marquee",
+          "label": "Marquee"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "header",
+      "content": "Slider",
+      "info": ""
+    },
+    {
+      "type": "range",
+      "id": "atb_speed",
+      "label": "Autoplay speed",
+      "unit": "sec",
+      "min": 5,
+      "max": 20,
+      "step": 1,
+      "default": 7,
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "blocks",
+      "label": "Block ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": "",
+      "repeatable": "Text-announcement"
+    },
+    {
+      "type": "wysiwyg",
+      "id": "block_text",
+      "label": "Text",
+      "default": "<p><strong>Make an announcement</strong> | More info</p>",
+      "repeatable": "Text-announcement",
+      "info": ""
+    },
+    {
+      "id": "block_target_url_enabled",
+      "type": "checkbox",
+      "label": "Limit to specific page",
+      "repeatable": "Text-announcement",
+      "info": ""
+    },
+    {
+      "id": "block_target_url",
+      "type": "text",
+      "label": "Targeted page",
+      "repeatable": "Text-announcement",
+      "info": ""
+    },
+    {
+      "id": "block_target_referrer_enabled",
+      "type": "checkbox",
+      "label": "Limit to specific referrer path",
+      "repeatable": "Text-announcement",
+      "info": ""
+    },
+    {
+      "id": "block_target_referrer",
+      "type": "text",
+      "label": "Targeted referrer",
+      "repeatable": "Text-announcement",
+      "info": ""
+    },
+    {
+      "id": "block_target_device_enabled",
+      "type": "checkbox",
+      "label": "Limit to desktop or mobile",
+      "repeatable": "Text-announcement",
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "block_target_device",
+      "label": "Device ",
+      "default": "mobile",
+      "options": [
+        {
+          "value": "mobile",
+          "label": "Only show on mobile"
+        },
+        {
+          "value": "desktop",
+          "label": "Only show on desktop"
+        }
+      ],
+      "repeatable": "Text-announcement",
+      "info": ""
+    },
+    {
+      "type": "checkbox",
+      "id": "block_show_wheel",
+      "label": "Show progress wheel",
+      "default": true,
+      "repeatable": "Free-shipping-message",
+      "info": ""
+    },
+    {
+      "type": "wysiwyg",
+      "id": "block_message",
+      "label": "Message",
+      "info": "Use ||amount|| to display progress towards free shipping.",
+      "default": "Spend ||amount|| more for free shipping.",
+      "repeatable": "Free-shipping-message"
+    }
+  ],
+  "warnings": [
+    "repeating checkbox fields may not be properly handled",
+    "some fields may be named the same"
+  ]
+}ATB-SCHEMA
+{% endcomment %}
+
+
+{%- include 'atb-render' field:'section_id' -%}
+{%- assign section_id = val -%}
+{%- include 'atb-render' field:'atb_bg_color' -%}
+{%- assign atb_bg_color = val -%}
+{%- include 'atb-render' field:'atb_color' -%}
+{%- assign atb_color = val -%}
+{%- include 'atb-render' field:'atb_layout' -%}
+{%- assign atb_layout = val -%}
+{%- include 'atb-render' field:'atb_speed' -%}
+{%- assign atb_speed = val -%}
+{%- include 'atb-render' field:'blocks' -%}
+{%- assign blocks = val -%}
+{%- include 'atb-render' field:'block_text' -%}
+{%- assign block_text = val -%}
+{%- include 'atb-render' field:'block_target_url_enabled' -%}
+{%- assign block_target_url_enabled = val -%}
+{%- include 'atb-render' field:'block_target_url' -%}
+{%- assign block_target_url = val -%}
+{%- include 'atb-render' field:'block_target_referrer_enabled' -%}
+{%- assign block_target_referrer_enabled = val -%}
+{%- include 'atb-render' field:'block_target_referrer' -%}
+{%- assign block_target_referrer = val -%}
+{%- include 'atb-render' field:'block_target_device_enabled' -%}
+{%- assign block_target_device_enabled = val -%}
+{%- include 'atb-render' field:'block_target_device' -%}
+{%- assign block_target_device = val -%}
+{%- include 'atb-render' field:'block_show_wheel' -%}
+{%- assign block_show_wheel = val -%}
+{%- include 'atb-render' field:'block_message' -%}
+{%- assign block_message = val -%}
+{%- assign atb_speed = atb_speed | plus: 0 -%}
+{%- assign no_image = images['no_image_comparison'] -%}
+
+<section id="shopify-section-{{section_id}}" class="shopify-section ">
+{%- render 'announcement' section: section, is_top: false -%}
+
+</section>

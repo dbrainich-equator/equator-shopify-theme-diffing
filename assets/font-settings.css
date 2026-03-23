@@ -1,0 +1,68 @@
+@font-face {
+  font-family: "Instrument Sans";
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  src: url("//www.equatorcoffees.com/cdn/fonts/instrument_sans/instrumentsans_n6.27dc66245013a6f7f317d383a3cc9a0c347fb42d.woff2") format("woff2"),
+       url("//www.equatorcoffees.com/cdn/fonts/instrument_sans/instrumentsans_n6.1a71efbeeb140ec495af80aad612ad55e19e6d0e.woff") format("woff");
+}
+
+@font-face {
+  font-family: "Instrument Sans";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("//www.equatorcoffees.com/cdn/fonts/instrument_sans/instrumentsans_n4.db86542ae5e1596dbdb28c279ae6c2086c4c5bfa.woff2") format("woff2"),
+       url("//www.equatorcoffees.com/cdn/fonts/instrument_sans/instrumentsans_n4.510f1b081e58d08c30978f465518799851ef6d8b.woff") format("woff");
+}
+
+
+
+  @font-face {
+  font-family: "Instrument Sans";
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url("//www.equatorcoffees.com/cdn/fonts/instrument_sans/instrumentsans_n7.e4ad9032e203f9a0977786c356573ced65a7419a.woff2") format("woff2"),
+       url("//www.equatorcoffees.com/cdn/fonts/instrument_sans/instrumentsans_n7.b9e40f166fb7639074ba34738101a9d2990bb41a.woff") format("woff");
+}
+
+
+
+
+  @font-face {
+  font-family: "Instrument Sans";
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  src: url("//www.equatorcoffees.com/cdn/fonts/instrument_sans/instrumentsans_n5.1ce463e1cc056566f977610764d93d4704464858.woff2") format("woff2"),
+       url("//www.equatorcoffees.com/cdn/fonts/instrument_sans/instrumentsans_n5.9079eb7bba230c9d8d8d3a7d101aa9d9f40b6d14.woff") format("woff");
+}
+
+
+
+
+
+
+
+  @font-face {
+  font-family: "Instrument Sans";
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  src: url("//www.equatorcoffees.com/cdn/fonts/instrument_sans/instrumentsans_i4.028d3c3cd8d085648c808ceb20cd2fd1eb3560e5.woff2") format("woff2"),
+       url("//www.equatorcoffees.com/cdn/fonts/instrument_sans/instrumentsans_i4.7e90d82df8dee29a99237cd19cc529d2206706a2.woff") format("woff");
+}
+
+
+
+
+  @font-face {
+  font-family: "Instrument Sans";
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+  src: url("//www.equatorcoffees.com/cdn/fonts/instrument_sans/instrumentsans_i5.d2033775d4997e4dcd0d47ebdd5234b5c14e3f53.woff2") format("woff2"),
+       url("//www.equatorcoffees.com/cdn/fonts/instrument_sans/instrumentsans_i5.8e3cfa86b65acf809ce72bc4f9b58f185ef6b8c7.woff") format("woff");
+}
+

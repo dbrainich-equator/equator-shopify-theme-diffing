@@ -1,0 +1,202 @@
+{% comment %}
+ATB-SCHEMA{
+  "name": "Testimonials",
+  "id": "section-reviews",
+  "banner": "",
+  "icon": "",
+  "tags": "",
+  "description": "",
+  "class": "",
+  "settings": [
+    {
+      "type": "text",
+      "id": "section_id",
+      "label": "Section ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_text_align",
+      "label": "Text alignment",
+      "default": "text-left",
+      "options": [
+        {
+          "value": "text-left",
+          "label": "Left"
+        },
+        {
+          "value": "text-center",
+          "label": "Centered"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_text_color",
+      "label": "Text color",
+      "default": "text-dark",
+      "options": [
+        {
+          "value": "text-light",
+          "label": "White"
+        },
+        {
+          "value": "text-dark",
+          "label": "Dark"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "color",
+      "id": "atb_bg_color",
+      "label": "Background color",
+      "default": "#fafafa",
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "blocks",
+      "label": "Block ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": "",
+      "repeatable": "Testimonial"
+    },
+    {
+      "type": "text",
+      "id": "block_title",
+      "label": "Customer name",
+      "default": "Example Customer",
+      "repeatable": "Testimonial",
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "block_subheading",
+      "label": "Subheading",
+      "default": "Industry Expert",
+      "repeatable": "Testimonial",
+      "info": ""
+    },
+    {
+      "type": "wysiwyg",
+      "id": "block_review_text",
+      "label": "Testimonial",
+      "default": "<p>Use this text to showcase a review from one of your customers.  A great review is honest and speaks to the concerns of your customers.</p>",
+      "repeatable": "Testimonial",
+      "info": ""
+    },
+    {
+      "type": "image_picker",
+      "id": "block_bio_image",
+      "label": "Bio image",
+      "repeatable": "Testimonial",
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "block_review_url",
+      "label": "Link",
+      "repeatable": "Testimonial",
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "block_review_link_name",
+      "label": "Link name",
+      "repeatable": "Testimonial",
+      "info": ""
+    }
+  ],
+  "warnings": [
+    "repeating image fields may not be properly handled"
+  ]
+}ATB-SCHEMA
+{% endcomment %}
+
+
+{%- include 'atb-render' field:'section_id' -%}
+{%- assign section_id = val -%}
+{%- include 'atb-render' field:'atb_text_align' -%}
+{%- assign atb_text_align = val -%}
+{%- include 'atb-render' field:'atb_text_color' -%}
+{%- assign atb_text_color = val -%}
+{%- include 'atb-render' field:'atb_bg_color' -%}
+{%- assign atb_bg_color = val -%}
+{%- include 'atb-render' field:'blocks' -%}
+{%- assign blocks = val -%}
+{%- include 'atb-render' field:'block_title' -%}
+{%- assign block_title = val -%}
+{%- include 'atb-render' field:'block_subheading' -%}
+{%- assign block_subheading = val -%}
+{%- include 'atb-render' field:'block_review_text' -%}
+{%- assign block_review_text = val -%}
+{%- include 'atb-render' field:'block_bio_image' -%}
+{%- assign block_bio_image = val -%}
+{%- include 'atb-render' field:'block_review_url' -%}
+{%- assign block_review_url = val -%}
+{%- include 'atb-render' field:'block_review_link_name' -%}
+{%- assign block_review_link_name = val -%}
+{%- assign no_image = images['no_image_comparison'] -%}
+
+<section id="shopify-section-{{section_id}}" class="shopify-section ">
+<!-- /sections/section-reviews.liquid -->
+
+<div class="reviews {{ atb_text_color }} {{ atb_text_align }}" data-section-id="{{ section_id }}" data-section-type="reviews" style="background-color: {{ atb_bg_color }};">
+  <div class="reviews__slider {% if blocks.size == 1 %}reviews__slider--with-only-one-slide{% endif %} reviews__slider--{{ section_id }}">
+    {% if blocks.size > 0 %}
+      {% for block0 in blocks %}
+{%- assign my_image_key0 = block_bio_image[forloop.index0]| split: '/files/' | last -%}
+{%- assign my_image0 = images[my_image_key0] -%}
+        {% assign customer_name = block_title[forloop.index0] %}
+        {% assign review = block_review_text[forloop.index0] %}
+        {% assign bio_image = my_image0 %}
+        {% assign subheading = block_subheading[forloop.index0] %}
+        {% assign review_url = block_review_url[forloop.index0] %}
+
+        <div class="review__slide review__slide--{{ blocks[forloop.index0] }}" {{ block.shopify_attributes }}>
+          <div class="review">
+            <div class="review__content">
+              {% if review != blank %}
+                <blockquote>
+                  <span class="tesimonial__quotes">{% render 'icon-quotes' %}</span>
+                  {{ review }}
+                </blockquote>
+              {% endif %}
+
+              {% if customer_name != blank or review_url != blank or bio_image != blank %}
+                <div class="review__author {% if bio_image == blank %}review__author--no-bio-image{% endif %}">
+                  {% if bio_image != blank %}
+                    <div class="review__author-bio-image lazyload" data-bgset="{% render 'bgset', image: bio_image %}"></div>
+                    <noscript>
+                      <div class="review__author-bio-image no-js-image" style="background-image: url( {{ bio_image | img_url: '1024x' }} )"></div>
+                    </noscript>
+                  {% endif %}
+                  {% if customer_name != blank %}
+                    <strong>{{ customer_name }}</strong>
+                  {% endif %}
+                  {% if subheading != blank %}
+                    <span class="subheading">{{ subheading }}</span>
+                  {% endif %}
+                </div>
+              {% endif %}
+
+              {% if review_url != blank %}
+                <div class="review__tweet-url">
+                  <a href="{{ review_url }}" rel="noopener" target="_blank">
+                    {{ block_review_link_name[forloop.index0] }}
+                  </a>
+                </div>
+              {% endif %}
+            </div>
+          </div>
+        </div>
+      {% endfor %}
+    {% endif %}
+  </div>
+</div>
+
+
+</section>

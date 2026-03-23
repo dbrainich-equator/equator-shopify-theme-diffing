@@ -1,0 +1,79 @@
+{%- assign show_cart_upsell = settings.show_cart_upsell -%}
+{%- assign show_cart_recently = settings.show_cart_recently_viewed_products -%}
+{%- assign cart_upsell_heading = settings.cart_upsell_heading -%}
+{%- assign cart_upsell_products = settings.cart_upsell_products -%}
+{%- assign upsell_products_to_show = settings.upsell_products_to_show | plus: 0 -%}
+{%- assign shown_products = 0 -%}
+{%- assign all_products_in_cart = false -%}
+{%- assign products_counter = 0 -%}
+{%- assign all_available_products_size = 0 -%}
+
+ {%- for product in cart_upsell_products -%}
+   {%- if product.available -%}
+     {%- assign all_available_products_size = all_available_products_size | plus: 1 -%}
+   {%- endif -%}
+ {%- endfor -%}
+
+ {%- for cart_item in cart.items -%}
+
+   {%- for product in cart_upsell_products -%}
+     {%- if product.id == cart_item.product.id and product.available -%}
+       {%- assign products_counter = products_counter | plus: 1 -%}
+     {%- endif -%}
+   {%- endfor -%}
+
+   {%- if products_counter == all_available_products_size -%}
+     {%- assign all_products_in_cart = true -%}
+     {%- break -%}
+   {%- endif -%}
+
+ {%- endfor -%}
+
+ {%- if cart_upsell_products.count > 0 -%}
+   <cart-upsell class="cart-upsell
+                {% if show_cart_recently %}show-skeleton{% endif %}
+                {% if all_products_in_cart %}hide{% endif %}"
+                id="{{ section.id }}">
+
+     {%- if cart_upsell_heading != blank -%}
+         <h4 class="cart-upsell__heading">
+           {{ cart_upsell_heading }}
+         </h4>
+     {%- endif -%}
+
+     {%- if show_cart_recently -%}
+       <div class="cart-upsell__content" data-upsell-skeleton>
+         {%- for i in (1..upsell_products_to_show) -%}
+           {%- render 'product-upsell-card-skeleton' -%}
+         {%- endfor -%}
+       </div>
+     {%- endif -%}
+
+     <div class="cart-upsell__content"
+          data-upsell-content
+          data-limit="{{ upsell_products_to_show }}"
+          data-recently="{{ show_cart_recently }}">
+       {%- for product in cart_upsell_products -%}
+         {%- assign has_in_cart = false -%}
+
+         {%- for cart_item in cart.items -%}
+           {%- if product.id == cart_item.product.id -%}
+             {%- assign has_in_cart = true -%}
+           {%- endif -%}
+         {%- endfor -%}
+
+         {%- unless product.available == false or has_in_cart -%}
+          {% render 'product-upsell-card', product: product, index: forloop.index %}
+         {%- assign shown_products = shown_products | plus: 1 -%}
+         {%- endunless -%}
+
+         {%- if shown_products >= upsell_products_to_show -%}
+           {%- break -%}
+         {%- endif -%}
+
+       {%- endfor -%}
+     </div>
+
+     <p id="CartUpsellErrorMessage" class="p05" style="display:none;"></p>
+   </cart-upsell>
+ {%- endif -%}

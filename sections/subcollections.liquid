@@ -1,0 +1,139 @@
+{%- unless collection.metafields.custom.hide_subcollections_section -%}
+  {%- assign section_heading = section.settings.section_heading | default: 'Shop by category' -%}
+  {%- assign section_text = section.settings.section_text -%}
+  {%- assign collection_list = section.blocks | where: "type", "collection" -%}
+  {%- assign collection_title_handleize = collection.title | handleize -%}
+  {%- assign sub_collections = linklists[collection_title_handleize].links -%}
+  
+  {%- capture collections_html -%}
+    {%- if sub_collections != blank -%}
+      {%- for sublink in sub_collections -%}
+        {%- if sublink.type != 'collection_link' or sublink.object.handle == blank -%}
+          {%- continue -%}
+        {%- endif -%}
+      
+        {%- assign sub_collection_handle = sublink.object.handle -%}
+        {%- assign sub_collection_handle_separator = sub_collection_handle | append: ',' | prepend: ',' -%}
+        {%- assign sub_collection = collections[sub_collection_handle] -%}
+      
+        {%- if sublink.object.handle contains sub_collection_handle_separator or sub_collection.products.size == 0 -%}
+          {%- continue -%}
+        {%- endif -%}
+ 
+        <li class="image-list__item" data-slide="{{ froloop.index }}">
+          <a href="{{ collection.url }}">
+            {%- if sub_collection.image != blank -%}
+              <div class="image-list__image-wrapper">
+                <div class="image-list__image image_bg lazyload"
+                     aria-label="{{ sub_collection.image.alt | default: sub_collection.title }}"
+                     data-aos="img-in"
+                     data-aos-duration="800"
+                     data-aos-easing="ease-out-quart"
+                     data-bgset="{% render 'bgset', image: sub_collection.image %}">&nbsp;</div>
+              </div>
+            {%- endif -%}
+            <p class="image-list__item-text {% if sub_collection.title == collection.title %}active{% endif %}">{{ sub_collection.title }}</p>
+          </a>
+        </li>
+      {%- endfor -%}
+    {%- else -%}
+      {%- for block in collection_list -%}
+        {%- assign sub_collection = block.settings.collection -%}
+        
+        {%- if sub_collection != blank and sub_collection.products.size > 0 -%}
+          <li class="image-list__item" data-slide="{{ block.id }}">
+            <a href="{{ sub_collection.url }}">
+              {%- if sub_collection.image != blank -%}
+                <div class="image-list__image-wrapper">
+                  <div class="image-list__image image_bg lazyload"
+                       aria-label="{{ sub_collection.image.alt | default: sub_collection.title }}"
+                       data-aos="img-in"
+                       data-aos-duration="800"
+                       data-aos-easing="ease-out-quart"
+                       data-bgset="{% render 'bgset', image: sub_collection.image %}">&nbsp;</div>
+                </div>
+              {%- endif -%}
+              <p class="image-list__item-text {% if sub_collection.title == collection.title %}active{% endif %}">{{ sub_collection.title }}</p>
+            </a>
+          </li>
+        {%- endif -%}
+      {%- endfor -%}
+    {%- endif -%}
+  {%- endcapture -%}
+  
+  {%- if collections_html != blank -%}
+    <section class="image-list" data-section-id="{{ section.id }}" data-section-type="slideshow">
+      <div class="image-list__inner">
+        {%- if section_heading != blank -%}
+          <h2 class="h2 image-list__heading">{{ section_heading }}</h2>
+        {%- endif -%}
+        
+        {%- if section_text != blank -%}
+          <p class="image-list__text">{{ section_text }}</p>
+        {%- endif -%}
+  
+          <ul class="image-list__list unstyled hide-scrollbar slider--mobile-only flickity-button-circle"
+            {% if section.blocks.size > 2 %} data-slider="{{ section.id }}" {% endif %}
+              data-arrows="true"
+              data-adaptive-height="false"
+              data-dots="hidden"
+              data-watch-css="true"
+              data-cell-align="left">
+            
+            {{ collections_html }}
+          </ul>
+      </div>
+    </section>
+  {%- endif -%}
+{%- endunless -%}
+
+
+{% schema %}
+{
+  "name": "Subcollections",
+  "templates": ["collection"],
+  "settings": [
+    {
+      "type": "paragraph",
+      "content": "Create a [navigation list](/admin/menus) with the same name as this collection and link to other collections. If there is no navigation, collections from section settings will be displayed."
+    },
+    {
+      "type": "text",
+      "id": "section_heading",
+      "label": "Heading",
+      "info": "By default: Shop by category"
+    },
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "Background color",
+      "default": "#f4f5f5"
+    },
+    {
+      "type": "richtext",
+      "id": "section_text",
+      "label": "Text"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "collection",
+      "name": "Collection",
+      "limit": 6,
+      "settings": [
+        {
+          "type": "collection",
+          "id": "collection",
+          "label": "Collection"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "category": "Collection",
+      "name": "Subcollections"
+    }
+  ]
+}
+{% endschema %}

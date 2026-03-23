@@ -1,0 +1,185 @@
+{% comment %}
+ATB-SCHEMA{
+  "name": "Accordion group",
+  "id": "page-faq",
+  "banner": "",
+  "icon": "",
+  "tags": "",
+  "description": "",
+  "class": "",
+  "settings": [
+    {
+      "type": "text",
+      "id": "section_id",
+      "label": "Section ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_width",
+      "label": "Width",
+      "default": "wrapper--narrow",
+      "options": [
+        {
+          "value": "wrapper",
+          "label": "Normal"
+        },
+        {
+          "value": "wrapper--narrow",
+          "label": "Narrow"
+        },
+        {
+          "value": "wrapper--full",
+          "label": "Wide"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_height",
+      "label": "Height",
+      "default": "margin--medium",
+      "options": [
+        {
+          "value": "margin--small",
+          "label": "Small"
+        },
+        {
+          "value": "margin--medium",
+          "label": "Medium"
+        },
+        {
+          "value": "margin--large",
+          "label": "Large"
+        },
+        {
+          "value": "margin--zero",
+          "label": "Zero"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_text_color",
+      "label": "Text color",
+      "default": "text-dark",
+      "options": [
+        {
+          "value": "text-light",
+          "label": "White"
+        },
+        {
+          "value": "text-dark",
+          "label": "Dark"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "color",
+      "id": "atb_bg_color",
+      "label": "Background",
+      "default": "#ffffff",
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "block_type",
+      "label": "Block Type",
+      "info": "",
+      "default": "",
+      "options": [
+        {
+          "value": "heading",
+          "label": "heading"
+        },
+        {
+          "value": "question",
+          "label": "question"
+        }
+      ],
+      "repeatable": "block"
+    },
+    {
+      "type": "text",
+      "id": "blocks",
+      "label": "Block ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": "",
+      "repeatable": "block"
+    },
+    {
+      "type": "text",
+      "id": "block_title",
+      "label": "Heading",
+      "default": "FAQ",
+      "repeatable": "block",
+      "info": "",
+      "conditional": "block_type:heading,question"
+    },
+    {
+      "type": "wysiwyg",
+      "id": "block_content",
+      "label": "Answer",
+      "default": "<p>Share details about your shipping policies, item returns, or customer service.</p>",
+      "repeatable": "block",
+      "info": "",
+      "conditional": "block_type:question"
+    }
+  ],
+  "warnings": [
+    "some fields may be named the same"
+  ]
+}ATB-SCHEMA
+{% endcomment %}
+
+
+{%- include 'atb-render' field:'section_id' -%}
+{%- assign section_id = val -%}
+{%- include 'atb-render' field:'atb_width' -%}
+{%- assign atb_width = val -%}
+{%- include 'atb-render' field:'atb_height' -%}
+{%- assign atb_height = val -%}
+{%- include 'atb-render' field:'atb_text_color' -%}
+{%- assign atb_text_color = val -%}
+{%- include 'atb-render' field:'atb_bg_color' -%}
+{%- assign atb_bg_color = val -%}
+{%- include 'atb-render' field:'block_type' -%}
+{%- assign block_type = val -%}
+{%- include 'atb-render' field:'blocks' -%}
+{%- assign blocks = val -%}
+{%- include 'atb-render' field:'block_title' -%}
+{%- assign block_title = val -%}
+{%- include 'atb-render' field:'block_content' -%}
+{%- assign block_content = val -%}
+{%- assign no_image = images['no_image_comparison'] -%}
+
+<section id="shopify-section-{{section_id}}" class="shopify-section ">
+<div class="{{ atb_text_color }} {{ atb_height }}" style="background-color: {{ atb_bg_color }};" data-accordion-holder>
+  {%- if blocks.size > 0 -%}
+    <div class="faq {{ atb_width }}" data-section-id="{{ section_id }}" data-section-type="faq">
+      {%- for block0 in blocks -%}
+        {%- assign current_block = block_-[forloop.index0]%}
+
+        {%- if block_type[forloop.index0] == 'heading' and current_block.title != blank -%}
+          <h3 class="faq__title" id="faq-block-{{ current_block.title | handleize }}" {{ block.shopify_attributes }}>{{ current_block.title }}</h3>
+        {%- endif -%}
+
+        {%- if block_type[forloop.index0] == 'question' and current_block.title != blank and current_block.content != blank -%}
+          <div class="accordion" data-accordion {{ block.shopify_attributes }}>
+            <h4 class="accordion__title" data-focus-element tabindex="0" data-accordion-toggle data-block-id="{{ blocks[forloop.index0] }}">{{ current_block.title }}</h4>
+
+            <div class="rte accordion__body" data-accordion-body>
+              {{ current_block.content }}
+            </div>
+          </div>
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+  {%- endif -%}
+</div>
+
+</section>

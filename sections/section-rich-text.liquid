@@ -1,0 +1,362 @@
+<!-- /sections/section-rich-text.liquid -->
+{%- assign animation_anchor = '#rte--' | append: section.id -%}
+{%- assign preheading_color = section.settings.preheading_color -%}
+{%- assign preheading = section.settings.preheading -%}
+{%- assign heading = section.settings.title -%}
+{%- assign text = section.settings.text -%}
+{%- assign heading_color = section.settings.heading_color -%}
+{% assign preheading_font_size_class = section.settings.preheading_size %}
+{% assign heading_font_size_class = section.settings.heading_size %}
+{% assign headings_transform = section.settings.headings_transform %}
+{% assign headings_weight = section.settings.headings_weight %}
+{% assign paddings = section.settings.paddings %}
+{% assign font_size_class = section.settings.text_size | plus: 1 | prepend: 'font--' %}
+{% assign text_columns_class = section.settings.text_columns | prepend: 'columns--' %}
+{% assign blocks_heading_size_class = section.settings.blocks_heading_size  | plus: 1 | prepend: 'font--'%}
+
+
+<style>
+  #rte--{{ section.id }} {
+	  background-color: {{ section.settings.bg_color }};
+	  padding-top: {{ paddings }};
+	  padding-bottom: {{ paddings }};
+  }
+
+  #rte--{{ section.id }} .standard__subheading,
+  #rte--{{ section.id }} .standard__heading {
+	  color: {{ preheading_color }};
+    {% if headings_transform == "capitalize" %} margin-bottom: 0; {% endif %}
+    {% if headings_weight == "normal" %} line-height: 1.4; {% endif %}
+	  font-weight: {{ headings_weight }};
+	  text-transform: {{ headings_transform }}
+  }
+
+  #rte--{{ section.id }} .standard__heading {
+	  color: {{ heading_color }};
+    {% if headings_transform == "capitalize" %} margin-top: 0;  margin-bottom: 30px; {% endif %}
+    {% if preheading == blank and section.blocks.size == 0 and text == blank %}
+      margin-bottom: 0;
+    {% endif %}
+  }
+
+  @media only screen and (max-width: 749px) {
+	  #rte--{{ section.id }} {
+		  background-color: {{ section.settings.bg_color }};
+		  padding-top: 30px;
+		  padding-bottom: 30px;
+	  }
+  }
+</style>
+
+
+<section class="index-rte {{ section.settings.text_color }} {{ section.settings.height }}" id="rte--{{ section.id }}"
+         data-section-id="{{ section.id }}"
+         data-section-type="rich-text">
+  <div class="{{ section.settings.width }}">
+    <div class="text__standard {{ section.settings.align_text }}">
+      {% if preheading != blank %}
+        <h3 class="standard__subheading {{ preheading_font_size_class }}"
+          data-aos="hero"
+          data-aos-anchor="{{ animation_anchor }}"
+          data-aos-order="1">
+          {{ preheading }}
+        </h3>
+      {% endif %}
+
+      {% if heading != blank %}
+        <h2 class="standard__heading {{ heading_font_size_class }}"
+            id="section-{{ heading | handleize }}"
+            data-aos="hero"
+            data-aos-anchor="{{ animation_anchor }}"
+            data-aos-order="2">
+          {{ heading }}
+        </h2>
+      {% endif %}
+
+      {% if text != blank and section.blocks.size < 1 %}
+        <div class="standard__rte {{ font_size_class }} {{ text_columns_class }}"
+          data-aos="hero"
+          data-aos-anchor="{{ animation_anchor }}"
+          data-aos-order="3">
+          {{ text }}
+        </div>
+      {% endif %}
+
+      {% if section.blocks.size > 0 %}
+        {% for block in section.blocks %}
+          {%- assign heading = block.settings.title -%}
+          {%- assign text = block.settings.text -%}
+
+          {% if heading != blank %}
+            <p class="standard__rte standard__block-heading {{ blocks_heading_size_class }}">{{ heading }}</p>
+          {% endif %}
+
+          {% if text != blank %}
+            <div class="standard__rte standard__block-text {{ font_size_class }} {{ text_columns_class }}">{{ text }}</div>
+          {% endif %}
+        {% endfor %}
+      {% else %}
+
+      {% endif %}
+
+      {% if section.settings.button_text != blank %}
+        <a href="{{ section.settings.button_url }}" 
+          class="standard__cta {{ section.settings.button_style }} {{ section.settings.button_color }}"
+          data-aos="hero"
+          data-aos-anchor="{{ animation_anchor }}"
+          data-aos-order="4">
+          {{ section.settings.button_text }}
+        </a>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Rich text",
+  "settings": [
+    {
+      "type": "text",
+      "id": "preheading",
+      "label": "Preheading",
+      "default": "Introducing"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Heading",
+      "default": "Rich text"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Text",
+      "info" : "If you use paragraphs, this text will not be displayed",
+      "default": "<p>Use this text to share information about your brand with your customers. Describe a product, share announcements, or welcome customers to your store.</p>"
+    },
+    {
+      "type": "select",
+      "id": "preheading_size",
+      "label": "Preheading size",
+      "default": "h6",
+      "options": [
+        {"value": "body", "label": "0"},
+        {"value": "h6", "label": "1"},
+        {"value": "h5", "label": "2"},
+        {"value": "h4", "label": "3"},
+        {"value": "h3", "label": "4"},
+        {"value": "h2", "label": "5"},
+        {"value": "h1", "label": "6"}
+      ]
+    },
+    {
+      "type": "select",
+      "id":    "heading_size",
+      "label": "Heading size",
+      "default": "h4",
+      "options": [
+        {"value": "body", "label": "0"},
+        {"value": "h6", "label": "1"},
+        {"value": "h5", "label": "2"},
+        {"value": "h4", "label": "3"},
+        {"value": "h3", "label": "4"},
+        {"value": "h2", "label": "5"},
+        {"value": "h1", "label": "6"}
+      ]
+    },
+    {
+      "type":  "range",
+      "id":    "text_size",
+      "label": "Text size",
+      "min":    1,
+      "max":    7,
+      "step":   1,
+      "default":2
+    },
+    {
+      "type":  "range",
+      "id":    "blocks_heading_size",
+      "label": "Blocks heading size",
+      "min":    1,
+      "max":    5,
+      "step":   1,
+      "default":2
+    },
+    {
+      "type":  "range",
+      "id":    "text_columns",
+      "label": "Columns",
+      "min":    1,
+      "max":    3,
+      "step":   1,
+      "default":1,
+      "info": "Desktop only"
+    },
+    {
+      "type": "select",
+      "id": "align_text",
+      "label": "Text alignment",
+      "default": "text-left",
+      "options": [
+        {"value": "text-left","label": "Left"},
+        {"value": "text-center","label": "Centered"}
+      ]
+    },
+    {
+      "type": "header",
+      "content": "Button"
+    },
+    {
+      "type":"text",
+      "id":"button_text",
+      "label":"Text",
+      "default":"Learn more"
+    },
+    {
+      "type":"url",
+      "id":"button_url",
+      "label":"Link"
+    },
+    {
+      "type": "select",
+      "id": "button_color",
+      "label": "Color",
+      "default": "btn--neutral",
+      "options": [
+        {"value": "btn--primary", "label": "Bright accent"},
+        {"value": "btn--secondary", "label": "Secondary accent"},
+        {"value": "btn--link", "label": "Link color"},
+        {"value": "btn--neutral", "label": "Text color"},
+        {"value": "btn--black", "label": "Black"},
+        {"value": "btn--white", "label": "White"}
+      ]
+    },
+    {
+      "type": "select",
+      "id": "button_style",
+      "label": "Style",
+      "default": "caps--large",
+      "options": [
+        {"value": "caps--large", "label": "Capitalized text"},
+        {"value": "hero__btn btn btn--input caps", "label": "Small button"},
+        {"value": "hero__btn btn btn--large caps", "label": "Large button"},
+        {"value": "hero__btn btn btn--input btn--outline caps", "label": "Small outline button"},
+        {"value": "hero__btn btn btn--large btn--outline caps", "label": "Large outline button"}
+      ]
+    },
+    {
+      "type": "header",
+      "content": "Style"
+    },
+    {
+      "type": "select",
+      "id": "height",
+      "label": "Height",
+      "default": "margin--medium",
+      "options": [
+        {"value": "margin--small", "label": "Small"},
+        {"value": "margin--medium", "label": "Medium"},
+        {"value": "margin--large", "label": "Large"}
+      ]
+    },
+    {
+      "type": "select",
+      "id": "width",
+      "label": "Width",
+      "default": "wrapper",
+      "options": [
+        {"value": "wrapper", "label": "Normal"},
+        {"value": "wrapper--narrow", "label": "Narrow"},
+        {"value": "wrapper--full", "label": "Wide"},
+        {"value": "wrapper--790px", "label": "790px"},
+        {"value": "wrapper--565px", "label": "565px"}
+      ]
+    },
+    {
+      "type": "select",
+      "id": "paddings",
+      "label": "Add spacing",
+      "default": "120px",
+      "options": [
+        {"value": "120px", "label": "Big"},
+        {"value": "60px", "label": "Medium"},
+        {"value": "30px", "label": "Small"}
+      ]
+    },
+    {
+      "type": "select",
+      "id": "headings_transform",
+      "label": "Headings and Preheadings transform",
+      "default": "uppercase",
+      "options": [
+        {"value": "capitalize", "label": "Capitalize"},
+        {"value": "uppercase", "label": "Uppercase"}
+      ]
+    },
+    {
+      "type": "select",
+      "id": "headings_weight",
+      "label": "Headings and Preheadings weight",
+      "info": "Together with the change of font weight, the line height changes",
+      "default": "bold",
+      "options": [
+        {"value": "bold", "label": "Bold"},
+        {"value": "normal", "label": "Normal"}
+      ]
+    },
+    {
+      "type": "color",
+      "id": "preheading_color",
+      "label": "Preheading color",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "label": "Heading color",
+      "default": "#000000"
+    },
+    {
+      "type": "select",
+      "id": "text_color",
+      "label": "Text color",
+      "default": "text-dark",
+      "options": [
+        { "value": "text-light", "label": "White"},
+        { "value": "text-dark", "label": "Dark"}
+      ]
+    },
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "Background",
+      "default": "#ffffff"
+    }
+  ],
+  "blocks": [
+  {
+    "type": "text",
+    "name": "Paragraph",
+    "settings": [
+      {
+        "type": "text",
+        "id": "title",
+        "label": "Heading"
+      },
+      {
+        "type": "richtext",
+        "id": "text",
+        "label": "Preheading"
+      }
+    ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Rich text",
+      "category": "Text"
+    }
+  ]
+}
+{% endschema %}

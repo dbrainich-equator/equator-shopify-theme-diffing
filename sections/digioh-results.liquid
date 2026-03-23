@@ -1,0 +1,802 @@
+{%- comment -%}
+  ************************************
+  Digioh Product Recommendation Template
+
+  This template renders a list of products from a Digioh Product Recommendation Quiz
+
+  Possible places to edit tagged with "DIGIOH-OPTION"
+
+  URL Parameters:
+    products : comma separated list of product handles
+    show_hero : if set to 'true' will show the hero section, defaults to 'false'
+    rowlen : the number of products to show per row, defaults to 3
+    max_products : the maximum number of products to show, default to 12
+    hide_oos : hide products that are out of stock, defaults to false
+    add_to_cart : add to cart, with option selection, default to true
+
+  Required Snippets:
+    card-product.liquid (included in default theme)
+  ************************************
+{%- endcomment -%}
+
+{%- comment -%} Include Required CSS {%- endcomment -%}
+<style>
+      .product__thumbs--square {
+      display: none;
+  }
+
+  :root {
+    --result-text: #333;
+    --result-text-muted: #777;
+    --result-text-strong: #111;
+    --result-bg: #f7f7f7;
+    --result-divider: #ccc;
+    ---color-bg-secondary:#fff;
+  }
+  .result-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    padding: 30px 0px;
+    margin: 0 auto;
+  }
+
+  .result-title {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 400;
+    color: var(--result-text-strong);
+    text-align: center;
+  }
+
+  .result-title strong {
+    font-weight: 700;
+  }
+
+  .result-nav-link {
+    font-size: 16px;
+    color: var(--result-text-muted);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+    transition: color 0.2s ease;
+  }
+
+  .result-nav-link:hover {
+    color: var(--result-text-strong);
+  }
+
+  .result-arrow {
+    font-size: 18px;
+    line-height: 1;
+  }
+
+  .result-left .result-arrow {
+    order: -1;
+  }
+
+  .result-divider {
+    border: 0;
+    border-top: 2px solid var(--result-divider);
+    margin: 0 auto;
+  }
+  .template-collection, .template-collection .product-grid, .product-item {
+      background-color: #F4F5F5;
+  }
+  .product__slides .flickity-button{
+      display: none;
+  }
+
+  div#template-product {
+      background: linear-gradient(to right, #F4F5F5 50%, #fff 50%);*/
+  }
+  .product__wrapper {
+      margin: 0px;
+      margin-top: 0px;
+
+  }
+  .product__page-media{
+      padding: 0px 0 0px 3.6vw;
+  }
+  .left-corner {
+      position: absolute;
+      z-index: 9;
+      width: 500px;
+      top: 0px;
+  }
+  .left-corner img, .right-corner img {
+      width: 100%;
+  }
+  .right-corner {
+      position: absolute;
+      right: 0px;
+      top: 0px;
+      z-index: 9;
+      width: 450px;
+  }
+  .product-hero {
+        position: relative;
+        padding: 10rem 0px;
+        background: #F4F5F5;
+        padding-top: 2rem;
+  }
+  .branding-text {
+        position: relative;
+        width: 100%;
+        line-height: 100%;
+        font-size: 24px;
+        font-weight: 400;
+        color: var(--result-text-strong);
+        padding: 1rem;
+        text-align: center;
+        padding-bottom: 3rem;
+      margin-bottom: 2rem;
+    }
+  .branding-text h2 {
+        text-transform: capitalize;
+        font-weight: 400;
+    }
+  @media (min-width: 1000px) {
+      .product__wrapper--thumbnails-left .grid__item.medium-up--one-half:first-child{
+          position: relative;
+      }
+      .product__wrapper--thumbnails-left .product__slides {
+          position: absolute;
+          width: 700px;
+          right: 0px;
+      }
+      /*
+      .flickity-enabled.is-fade .flickity-slider > .is-selected{
+          background: linear-gradient(to right, #F4F5F5 50%, #fff 50%);
+      }*/
+      
+  }
+  /* ===== Responsive ===== */
+
+  /* Tablets and below */
+  @media (max-width: 992px) {
+    .result-container {
+      padding: 24px 32px;
+    }
+    .result-title {
+      font-size: 22px;
+    }
+    .left-corner, .right-corner{
+        width: 40%;
+    }
+    .product-hero {
+      position: relative;
+          padding: 10rem 0px;
+  }
+  }
+  /* Phones */
+  @media (max-width: 750px) {
+    .product-hero {
+        padding: 0px;
+    }
+    /*
+    .result-container {
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      gap: 12px;
+      padding: 20px 16px;
+    }
+    */
+
+    .result-title {
+      order: 0;
+      font-size: 14px;
+      line-height: 1.3;
+    }
+
+    .result-left,
+    .result-right {
+      order: 0;
+      font-size: 12px;
+    }
+
+    .result-nav-link { gap: 6px; }
+
+    .result-divider {
+      width: 100%;
+      margin-top: 8px;
+    }
+    .branding-text{
+    padding-top: 3rem;
+    }
+    .result-container {
+        padding: 24px 10px;
+    }
+    .branding-text{
+      margin-bottom: 0rem;
+    }
+    #sticky-atc.sticky-add-to-cart-mobile.hidden-sticky-on-mobile {
+        display: none !important;
+    }
+  }
+
+  /* Extra-small phones */
+  @media (max-width: 380px) {
+    .result-title { font-size: 12px; }
+    .result-left, .result-right { font-size: 10px; }
+    .result-arrow { font-size: 10px; }
+  }
+</style>
+{%- comment -%}
+  ************************************
+  SECTION: Template Variables
+  ************************************
+{%- endcomment -%}
+{% assign queryString = '' %}
+{% assign product_handles = '' | split: ',' %}
+{% comment %} product_handles the products to display, in order {% endcomment %}
+{% assign show_hero = false %}
+{% comment %} show_hero Show the first recommended product on a single line {% endcomment %}
+{% assign rowlen = 3 %}
+{% comment %} rowlen sets default number of products to display per row, aliased to rowlen {% endcomment %}
+{% assign max_products = 12 %}
+{% comment %} max_products maximum  number of products to render {% endcomment %}
+{% assign hide_oos = false %}
+{% comment %} hide_oos if true will skip displaying products that are not currently available (out of stock) {% endcomment %}
+{% assign add_to_cart = true %}
+{% comment %} enable quick add on product item, defaults to true {% endcomment %}
+{% assign my_custom_param = '' %}
+{% comment %} debug used to display debug info. see SECTION: Set custom variables {% endcomment %}
+{% assign debug = false %}
+{% comment %} debug used to display debug info {% endcomment %}
+{%- comment -%}
+  ************************************
+  END SECTION:Template Variables
+  ************************************
+{%- endcomment -%}
+
+{%- comment -%}
+  ************************************
+  SECTION: Url Parsing
+  ************************************
+{%- endcomment -%}
+
+{%- comment -%} Capture the content for header containing the tracking data {%- endcomment -%}
+{%- capture contentForQuerystring -%}{{ content_for_header }}{%- endcapture -%}
+
+{% comment %} Use string splitting to pull the value from content_for_header and apply some string clean up {% endcomment %}
+{%- assign pageUrl = contentForQuerystring
+  | split: '"pageurl":"'
+  | last
+  | split: '"'
+  | first
+  | split: '.myshopify.com'
+  | last
+  | replace: '\/', '/'
+  | replace: '%20', ' '
+  | replace: '\u0026', '&'
+-%}
+{% assign debug = false %}
+{%- for i in (1..1) -%}
+  {%- comment -%} If the string doesn't contain a ? then we have no querystring. Go no further {%- endcomment -%}
+  {%- unless pageUrl contains '?' -%}{% break %}{%- endunless -%}
+
+  {%- comment -%} Split the url at the ? to get all values after it {%- endcomment -%}
+  {%- assign pageQuerystring = pageUrl | split: '?' | last -%}
+  {%- assign parts = pageQuerystring | split: '&' -%}
+  {% assign queryString = parts %}
+  {%- for part in parts -%}
+    {%- assign keyAndValue = part | split: '=' -%}
+    {%- if keyAndValue.size > 1 -%}
+      {% comment %} Set Template Variables {% endcomment %}
+      {%- if keyAndValue[0] == 'show_hero' and keyAndValue[1] == 'true' -%}
+        {%- assign show_hero = true -%}
+      {%- endif -%}
+      {%- if keyAndValue[0] == 'hide_oos' and keyAndValue[1] == 'true' -%}
+        {%- assign hide_oos = true -%}
+      {%- endif -%}
+      {%- if keyAndValue[0] == 'add_to_cart' -%}
+        {%- if keyAndValue[1] == 'true' -%}
+          {%- assign add_to_cart = true -%}
+        {%- endif -%}
+        {%- if keyAndValue[1] == 'false' -%}
+          {%- assign add_to_cart = false -%}
+        {%- endif -%}
+      {%- endif -%}
+      {%- if keyAndValue[0] == 'rowlen' or keyAndValue[0] == 'rowlenN' -%}
+        {%- assign rowlen = keyAndValue[1] | plus: 0 -%}
+      {%- endif -%}
+      {%- if keyAndValue[0] == 'max_products' -%}
+        {%- assign max_products = keyAndValue[1] | plus: 0 -%}
+      {%- endif -%}
+      {% if keyAndValue[0] == 'products' %}
+        {% assign product_handles = keyAndValue[1] | url_decode | split: ',' %}
+      {%- endif -%}
+      {% if keyAndValue[0] == 'debug' %}
+        {% assign debug = true %}
+      {%- endif -%}
+
+      {%- comment -%}
+        ************************************
+        SECTION: Set custom params
+        ************************************
+      {%- endcomment -%}
+
+      {%- if keyAndValue[0] == 'my_custom_param' -%}
+        {%- assign my_custom_param = keyAndValue[1] | url_decode | strip_html -%}
+      {%- endif -%}
+
+      {%- comment -%}
+        ************************************
+        END SECTION: Set custom params
+        ************************************
+      {%- endcomment -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endfor -%}
+
+{%- comment -%}
+  ************************************
+  END SECTION: Url Parsing
+  ************************************
+{%- endcomment -%}
+
+{% comment %} Conditional includes {% endcomment %}
+{%- comment -%}
+  ************************************
+  SECTION: Display Recommended Products
+  ************************************
+{%- endcomment -%}
+<div class="product-hero">
+    <div class="branding-text"><h2>Meet your <strong>#1 match:</strong></h2>
+      <a href="#collection-runner-up"><h4>and your runner-ups too</h4></a>
+    </div>
+  <div class="left-corner">
+    <img src="https://s3.lightboxcdn.com/vendors/a509aeed-6a70-4cb4-9125-554da1e571cc/uploads/6c1f0ae3-cec3-4b94-87d8-90216327b8cc/Coffee-Tree-Upper-Left.png">
+  </div>
+  {% if show_hero == true %}
+    {% assign hero_product = all_products[product_handles[0]] %}
+    {% render 'digioh-hero-product', product: hero_product, section: section %}
+  {% endif %}
+  <div class="right-corner">
+    <img src="https://s3.lightboxcdn.com/vendors/a509aeed-6a70-4cb4-9125-554da1e571cc/uploads/69f5b32f-7791-4171-82da-157b8e240404/Coffee-Tree-Upper-Right.png">
+  </div>
+</div>
+
+{% assign products_rendered_count = 0 %}
+{% comment %} local counter to keep track of how many products we have shown {% endcomment %}
+{% assign products_rendered_in_row = 0 %}
+{% comment %} local counter to keep track of how many products we have shown for this row {% endcomment %}
+{% assign current_row = 1 %}
+{% comment %} local counter to keep track of the current row {% endcomment %}
+<div class="template-collection" id="collection-runner-up">
+  <div class="collection__products{% if show_filter or show_group_filter %} collection__products--group-tags{% endif %}">
+    <div class="result-container">
+      <a href="https://www.equatorcoffees.com/pages/coffee-quiz" class="result-nav-link result-left"> <span class="result-arrow">←</span> Retake the Quiz </a>
+
+      <h2 class="result-title">and your <strong>runner-ups:</strong></h2>
+
+      <a href="/collections/coffees" class="result-nav-link result-right"> Shop Our Coffees <span class="result-arrow">→</span> </a>
+    </div>
+    <hr class="result-divider">
+    <div class="loading-overlay gradient"></div>
+    <div class="product-grid product-grid--loader product-grid--borderless" id="CollectionLoop" data-products-grid>
+      {% comment %} Loop over the passed in products {% endcomment %}
+      {%- for product_handle in product_handles -%}
+        {% assign product = all_products[product_handle] %}
+        {% if show_hero == true and forloop.index == 1 %}
+          {% assign current_row = current_row | plus: 1 %}
+          {% continue %}
+        {% endif %}
+        {% comment %} Check if we should skip this product because it is out of stock {% endcomment %}
+        {% if hide_oos == true %}
+          {% if product.available == false %}
+            {% continue %}
+          {% endif %}
+          {% comment %} loop over variants to see if any have quantity > 0 {% endcomment %}
+          {% assign quantityFound = false %}
+          {% for variant in product.variants %}
+            {% if variant.available and variant.inventory_quantity > 0 %}
+              {% assign quantityFound = true %}
+            {% endif %}
+          {% endfor %}
+          {% if quantityFound == false %}
+            {% continue %}
+          {% endif %}
+        {% endif %}
+
+        {% comment %} Render an individual product {% endcomment %}
+
+        {%- comment -%}DIGIOH-OPTION: change to a different snippet to render item if desired {%- endcomment -%}
+
+        {% comment %}    To render the hero product differently than other products uncomment this section {% endcomment %}
+        {% comment %}
+          {% if current_row == 1 and show_hero == true %}
+            {% render 'hero-product', product: product%}
+          {%  else %}
+            {% render 'card-product', card_product: product, show_quick_add: add_to_cart %}
+          {% endif %}
+        {% endcomment %}
+
+        {% render 'product-card', product: product, , grid_strings: 'large-up--one-third medium--one-third small--one-whole product-item--borderless', animation_delay: animation_delay, index: forloop.index %}
+
+        {%- comment -%}
+          ************************************
+          SUB SECTION: Check New Row
+          ************************************
+        {%- endcomment -%}
+
+        {% assign products_rendered_count = products_rendered_count | plus: 1 %}
+        {% comment %} Increase rendered count {% endcomment %}
+        {% assign products_rendered_in_row = products_rendered_in_row | plus: 1 %}
+        {% comment %} Increase rendered count {% endcomment %}
+
+        {% comment %} Determine if we are at the max products to display {% endcomment %}
+        {% if products_rendered_count >= max_products %}
+          {% break %}
+        {% endif %}
+
+        {% comment %} Determine if we need to start a new row {% endcomment %}
+        {% assign need_new_row = false %}
+        {% if current_row == 1 and show_hero == true %}
+          {% assign need_new_row = true %}
+        {% endif %}
+        {% if products_rendered_in_row >= rowlen %}
+          {% assign need_new_row = true %}
+        {% endif %}
+
+        {% if need_new_row == true %}
+          {% assign products_rendered_in_row = 0 %}
+          {% assign current_row = current_row | plus: 1 %}
+          {% assign need_new_row = false %}
+          {% comment %} reset for new row {% endcomment %}
+        {% endif %}
+
+        {%- comment -%}
+          ************************************
+          END SUB SECTION: Check New Row
+          ************************************
+        {%- endcomment -%}
+      {%- endfor -%}
+    </div>
+  </div>
+</div>
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+  const stickyAtc = document.querySelector("#sticky-atc");
+  const targetSection = document.querySelector("#collection-runner-up");
+
+  if (!stickyAtc || !targetSection) return;
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          // When target is visible in viewport
+          stickyAtc.classList.add("hidden-sticky-on-mobile");
+        } else {
+          // When target leaves viewport
+          stickyAtc.classList.remove("hidden-sticky-on-mobile");
+        }
+      });
+    },
+    {
+      root: null,
+      threshold: 0, // trigger when even a small part is visible
+    }
+  );
+
+  observer.observe(targetSection);
+});
+</script>
+{%- comment -%}
+  ************************************
+  END SECTION: Display Recommended Products
+  ************************************
+{%- endcomment -%}
+
+{% schema %}
+{
+  "name": "Digioh Results",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Product description"
+    },
+    {
+      "type": "checkbox",
+      "id": "product_sticky_enable",
+      "label": "Enable sticky form",
+      "info": "Product form stays in view for stacked image display.",
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": "Layout"
+    },
+    {
+      "type": "select",
+      "id": "image_layout",
+      "label": "Image display",
+      "default": "stacked",
+      "options": [
+        {
+          "value": "thumbnails-left",
+          "label": "Thumbnails - Left"
+        },
+        {
+          "value": "stacked",
+          "label": "Stacked"
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": "Cart bar"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_cart_bar",
+      "label": "Enable cart bar",
+      "default": true
+    },
+    {
+      "type": "header",
+      "content": "Media",
+      "info": "Learn more about [media types](https://help.shopify.com/manual/products/product-media)"
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_zoom",
+      "label": "Enable zoom",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_video_looping",
+      "label": "Enable video looping",
+      "default": false
+    }
+  ],
+  "blocks": [
+    {
+      "type": "@app"
+    },
+    {
+      "type": "title",
+      "name": "Title",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "select",
+          "id": "subheading_option",
+          "label": "Navigation",
+          "default": "none",
+          "options": [
+            {
+              "value": "none",
+              "label": "None"
+            },
+            {
+              "value": "breadcrumb",
+              "label": "Breadcrumb"
+            },
+            {
+              "value": "collection",
+              "label": "Collection"
+            },
+            {
+              "value": "vendor",
+              "label": "Vendor"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "preheading",
+          "label": "Pre heading"
+        }
+      ]
+    },
+    {
+      "type": "form",
+      "name": "Form",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "header",
+          "content": "Size chart"
+        },
+        {
+          "type": "page",
+          "id": "info_page",
+          "label": "Page"
+        },
+        {
+          "type": "header",
+          "content": "Form elements"
+        },
+        {
+          "type": "checkbox",
+          "id": "show_quantity",
+          "label": "Show quantity selector",
+          "default": true
+        },
+        {
+          "type": "checkbox",
+          "id": "show_payment_button",
+          "label": "Show dynamic checkout buttons",
+          "info": "Each customer will see their preferred payment method from those available on your store, such as PayPal or Apple Pay. [Learn more](https://help.shopify.com/en/manual/online-store/os/dynamic-checkout)",
+          "default": true
+        },
+        {
+          "type": "checkbox",
+          "id": "show_buy_now_button",
+          "label": "Show buy now button",
+          "default": false
+        },
+        {
+          "type": "header",
+          "content": "Subscriptions",
+          "info": "Learn more about [subscriptions](https://help.shopify.com/en/manual/products/subscriptions)"
+        },
+        {
+          "type": "checkbox",
+          "id": "subscriptions_enable_selectors",
+          "label": "Enable subscription selectors",
+          "info": "Shown on products with subscription options",
+          "default": true
+        },
+        {
+          "type": "richtext",
+          "id": "subscriptions_text",
+          "label": "Text"
+        }
+      ]
+    },
+    {
+      "type": "tab_richtext",
+      "name": "Product description tabs",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "checkbox",
+          "id": "show_read_more",
+          "label": "Show read more button",
+          "default": true
+        },
+        {
+          "type": "select",
+          "id": "style",
+          "label": "Tab style",
+          "default": "tabs",
+          "options": [
+            {
+              "value": "inline",
+              "label": "Disable tabs"
+            },
+            {
+              "value": "tabs",
+              "label": "Tabs"
+            },
+            {
+              "value": "accordions",
+              "label": "Accordions"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "title_1",
+          "label": "Tab heading",
+          "default": "Tab"
+        },
+        {
+          "type": "richtext",
+          "id": "raw_content_1",
+          "label": "Tab text",
+          "default": "<p>This content type will accept <strong>rich text</strong> to help with adding styles and links to additional pages or content. Use this to add supplementary information to help your buyers.</p>"
+        },
+        {
+          "type": "text",
+          "id": "title_2",
+          "label": "Tab heading",
+          "default": "Info"
+        },
+        {
+          "type": "richtext",
+          "id": "raw_content_2",
+          "label": "Tab text",
+          "default": "<p>You can use product metafields to assign content to this tab that is unique to an individual product.  Use tabs to highlight unique features, sizing information, or other sales information.</p>"
+        },
+        {
+          "type": "text",
+          "id": "title_3",
+          "label": "Tab heading"
+        },
+        {
+          "type": "richtext",
+          "id": "raw_content_3",
+          "label": "Tab text"
+        },
+        {
+          "type": "text",
+          "id": "title_4",
+          "label": "Tab heading"
+        },
+        {
+          "type": "richtext",
+          "id": "raw_content_4",
+          "label": "Tab text"
+        },
+        {
+          "type": "text",
+          "id": "title_5",
+          "label": "Tab heading"
+        },
+        {
+          "type": "richtext",
+          "id": "raw_content_5",
+          "label": "Tab text"
+        }
+      ]
+    },
+    {
+      "type": "upsell",
+      "name": "Upsell",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "header",
+          "content": "Upsell info",
+          "info": "Tag this product with an _upsell tag to show an upsell for a related product. The _upsell tag uses the name in the product link, called a handle, to show a one-click buy link for a product that customers may also like.The product handle is just the name shown in the link to a product. A necklace at /products/necklace would have the handle necklace."
+        }
+      ]
+    },
+    {
+      "type": "product-description",
+      "name": "Product description",
+      "limit": 1
+    },
+    {
+      "type": "sharing",
+      "name": "Sharing",
+      "limit": 1
+    },
+    {
+      "type": "pickup",
+      "name": "Local pickup",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "paragraph",
+          "content": "Show customers where they can pick up the product. [Learn more](https://help.shopify.com/en/manual/shipping/setting-up-and-managing-your-shipping/local-methods/local-pickup#show-pickup-availability-to-your-customers)"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "name": "Text",
+      "settings": [
+        {
+          "type": "richtext",
+          "id": "title",
+          "label": "Text"
+        }
+      ]
+    },
+    {
+      "type": "liquid",
+      "name": "Liquid",
+      "settings": [
+        {
+          "type": "liquid",
+          "id": "custom_liquid",
+          "label": "Custom Liquid",
+          "info": "Add app snippets or other Liquid code to create advanced customizations."
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

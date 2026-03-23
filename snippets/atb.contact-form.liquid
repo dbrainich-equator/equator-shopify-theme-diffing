@@ -1,0 +1,506 @@
+{% comment %}
+ATB-SCHEMA{
+  "name": "Contact form",
+  "id": "contact-form",
+  "banner": "",
+  "icon": "",
+  "tags": "",
+  "description": "",
+  "class": "",
+  "settings": [
+    {
+      "type": "text",
+      "id": "section_id",
+      "label": "Section ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": ""
+    },
+    {
+      "type": "text",
+      "id": "atb_title",
+      "label": "Heading",
+      "default": "Contact us",
+      "info": ""
+    },
+    {
+      "type": "checkbox",
+      "id": "atb_terms",
+      "label": "Show reCAPTCHA terms",
+      "default": true,
+      "info": "Reccomended if your online store preferences have spam protection enabled."
+    },
+    {
+      "type": "header",
+      "content": "Style",
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_height",
+      "label": "Height",
+      "default": "margin--medium",
+      "options": [
+        {
+          "value": "margin--small",
+          "label": "Small"
+        },
+        {
+          "value": "margin--medium",
+          "label": "Medium"
+        },
+        {
+          "value": "margin--large",
+          "label": "Large"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_width",
+      "label": "Width",
+      "default": "wrapper--narrow",
+      "options": [
+        {
+          "value": "wrapper",
+          "label": "Normal"
+        },
+        {
+          "value": "wrapper--narrow",
+          "label": "Narrow"
+        },
+        {
+          "value": "wrapper--full",
+          "label": "Wide"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_text_color",
+      "label": "Text color",
+      "default": "text-dark",
+      "options": [
+        {
+          "value": "text-light",
+          "label": "White"
+        },
+        {
+          "value": "text-dark",
+          "label": "Dark"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "color",
+      "id": "atb_bg_color",
+      "label": "Background",
+      "default": "#ffffff",
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "block_type",
+      "label": "Block Type",
+      "info": "",
+      "default": "",
+      "options": [
+        {
+          "value": "email",
+          "label": "email"
+        },
+        {
+          "value": "body",
+          "label": "body"
+        },
+        {
+          "value": "text",
+          "label": "text"
+        },
+        {
+          "value": "textarea",
+          "label": "textarea"
+        },
+        {
+          "value": "telephone",
+          "label": "telephone"
+        },
+        {
+          "value": "formHeading",
+          "label": "formHeading"
+        },
+        {
+          "value": "spacer",
+          "label": "spacer"
+        },
+        {
+          "value": "checkbox",
+          "label": "checkbox"
+        },
+        {
+          "value": "select",
+          "label": "select"
+        },
+        {
+          "value": "radio",
+          "label": "radio"
+        }
+      ],
+      "repeatable": "block"
+    },
+    {
+      "type": "text",
+      "id": "blocks",
+      "label": "Block ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": "",
+      "repeatable": "block"
+    },
+    {
+      "type": "text",
+      "id": "block_title",
+      "label": "Label",
+      "default": "Email",
+      "repeatable": "block",
+      "info": "",
+      "conditional": "block_type:email,body,text,textarea,telephone,formHeading,checkbox,select,radio"
+    },
+    {
+      "type": "checkbox",
+      "id": "block_required",
+      "label": "Required",
+      "default": true,
+      "repeatable": "block",
+      "info": "",
+      "conditional": "block_type:email,body,text,textarea,telephone,checkbox,radio"
+    },
+    {
+      "type": "checkbox",
+      "id": "block_line",
+      "label": "Show line",
+      "default": false,
+      "repeatable": "block",
+      "info": "",
+      "conditional": "block_type:spacer"
+    },
+    {
+      "type": "text",
+      "id": "block_label-one",
+      "default": "Option one",
+      "label": "Option one",
+      "repeatable": "block",
+      "info": "",
+      "conditional": "block_type:select,radio"
+    },
+    {
+      "type": "text",
+      "id": "block_label-two",
+      "default": "Option two",
+      "label": "Option two",
+      "repeatable": "block",
+      "info": "",
+      "conditional": "block_type:select,radio"
+    },
+    {
+      "type": "text",
+      "id": "block_label-three",
+      "default": "Option three",
+      "label": "Option three",
+      "repeatable": "block",
+      "info": "",
+      "conditional": "block_type:select,radio"
+    },
+    {
+      "type": "text",
+      "id": "block_label-four",
+      "default": "Option four",
+      "label": "Option four",
+      "repeatable": "block",
+      "info": "",
+      "conditional": "block_type:select,radio"
+    },
+    {
+      "type": "text",
+      "id": "block_label-five",
+      "default": "Option five",
+      "label": "Option five",
+      "repeatable": "block",
+      "info": "",
+      "conditional": "block_type:select,radio"
+    },
+    {
+      "type": "text",
+      "id": "block_label-six",
+      "default": "Option six",
+      "label": "Option six",
+      "repeatable": "block",
+      "info": "",
+      "conditional": "block_type:select,radio"
+    }
+  ],
+  "warnings": [
+    "repeating checkbox fields may not be properly handled",
+    "some fields may be named the same"
+  ]
+}ATB-SCHEMA
+{% endcomment %}
+
+
+{%- include 'atb-render' field:'section_id' -%}
+{%- assign section_id = val -%}
+{%- include 'atb-render' field:'atb_title' -%}
+{%- assign atb_title = val -%}
+{%- include 'atb-render' field:'atb_terms' -%}
+{%- assign atb_terms = val -%}
+{%- include 'atb-render' field:'atb_height' -%}
+{%- assign atb_height = val -%}
+{%- include 'atb-render' field:'atb_width' -%}
+{%- assign atb_width = val -%}
+{%- include 'atb-render' field:'atb_text_color' -%}
+{%- assign atb_text_color = val -%}
+{%- include 'atb-render' field:'atb_bg_color' -%}
+{%- assign atb_bg_color = val -%}
+{%- include 'atb-render' field:'block_type' -%}
+{%- assign block_type = val -%}
+{%- include 'atb-render' field:'blocks' -%}
+{%- assign blocks = val -%}
+{%- include 'atb-render' field:'block_title' -%}
+{%- assign block_title = val -%}
+{%- include 'atb-render' field:'block_required' -%}
+{%- assign block_required = val -%}
+{%- include 'atb-render' field:'block_line' -%}
+{%- assign block_line = val -%}
+{%- include 'atb-render' field:'block_label-one' -%}
+{%- assign block_label-one = val -%}
+{%- include 'atb-render' field:'block_label-two' -%}
+{%- assign block_label-two = val -%}
+{%- include 'atb-render' field:'block_label-three' -%}
+{%- assign block_label-three = val -%}
+{%- include 'atb-render' field:'block_label-four' -%}
+{%- assign block_label-four = val -%}
+{%- include 'atb-render' field:'block_label-five' -%}
+{%- assign block_label-five = val -%}
+{%- include 'atb-render' field:'block_label-six' -%}
+{%- assign block_label-six = val -%}
+{%- if atb_terms == blank -%}
+{%- assign atb_terms = false -%}
+{%- else -%}
+{%- assign atb_terms = true -%}
+{%- endif -%}
+{%- assign no_image = images['no_image_comparison'] -%}
+
+<section id="shopify-section-{{section_id}}" class="shopify-section ">
+<!-- /sections/contact-form.liquid -->
+
+<section class="index-contact {{ atb_text_color }} {{ atb_height }}" style="background-color: {{ atb_bg_color }};" data-section-id="{{ section_id }}" data-section-type="contact">
+  <div class="{{ atb_width }}">
+    {%- if atb_title != blank -%}
+      <h2 class="h3 contact__form__heading">{{ atb_title }}</h2>
+    {%- endif -%}
+
+    {% form 'contact', id: 'contact-us-page' %}
+      {% if form.posted_successfully? %}
+        <p class="form-success">
+          {{ 'contact.form.post_success' | t }}
+        </p>
+      {% endif %}
+
+      {{ form.errors | default_errors }}
+
+      {% for block0 in blocks %}
+{%- if block_line[forloop.index0] == blank -%}
+{%- assign my_checkbox1 = false -%}
+{%- else -%}
+{%- assign my_checkbox1 = true -%}
+{%- endif -%}
+{%- if block_required[forloop.index0] == blank -%}
+{%- assign my_checkbox0 = false -%}
+{%- else -%}
+{%- assign my_checkbox0 = true -%}
+{%- endif -%}
+        {%- assign required = '' -%}
+        {%- if my_checkbox0 -%}
+            {%- assign required = 'required' -%}
+        {%- endif -%}
+
+        {% case block_type[forloop.index0] %}
+
+          {% when 'email' %}
+            <div class="custom-form__block form-field" {{ block.shopify_attributes }}>
+              <label for="Form-{{ section_id }}-{{ forloop.index0 }}">{{ block_title[forloop.index0] }}</label>
+              <input type="email" class="contactFormEmail" id="Form-{{ section_id }}-{{ forloop.index0 }}" name="contact[email]" placeholder="{{ block_title[forloop.index0] }}" autocorrect="off" autocapitalize="off" {{ required }}/>
+            </div>
+
+          {% when 'body' %}
+            <div class="custom-form__block form-field" {{ block.shopify_attributes }}>
+              <label for="Form-{{ section_id }}-{{ forloop.index0 }}">{{ block_title[forloop.index0] }}</label>
+              <textarea rows="10" id="Form-{{ section_id }}-{{ forloop.index0 }}" class="contactFormMessage" name="contact[body]" placeholder="{{ block_title[forloop.index0] }}" {{ required }}></textarea>
+            </div>
+
+          {% when 'text' %}
+            <div class="custom-form__block form-field" {{ block.shopify_attributes }}>
+              <label for="Form-{{ section_id }}-{{ forloop.index0 }}">{{ block_title[forloop.index0] }}</label>
+              <input type="text" class="contactFormText" id="Form-{{ section_id }}-{{ forloop.index0 }}" name="contact[{{ block_title[forloop.index0] | handleize | default: 'text' }}]" placeholder="{{ block_title[forloop.index0] }}" autocapitalize="words" value="" {{ required }}/>
+            </div>
+
+          {% when 'textarea' %}
+            <div class="custom-form__block form-field" {{ block.shopify_attributes }}>
+              <label for="Form-{{ section_id }}-{{ forloop.index0 }}">{{ block_title[forloop.index0] }}</label>
+              <textarea rows="10" id="Form-{{ section_id }}-{{ forloop.index0 }}" class="contactFormMessage" name="contact[{{ block_title[forloop.index0] | handleize | default: 'textarea' }}]" placeholder="{{ block_title[forloop.index0] }}" {{ required }}></textarea>
+            </div>
+
+          {% when 'telephone' %}
+            <div class="custom-form__block form-field" {{ block.shopify_attributes }}>
+              <label for="Form-{{ section_id }}-{{ forloop.index0 }}">{{ block_title[forloop.index0] }}</label>
+              <input type="tel" id="Form-{{ section_id }}-{{ forloop.index0 }}" class="contactFormPhone" name="contact[telephone]" placeholder="{{ block_title[forloop.index0] }}" value="" {{ required }}/>
+            </div>
+
+          {% when 'name' %}
+            <div class="custom-form__block form-field" {{ block.shopify_attributes }}>
+              <label  for="Form-{{ section_id }}-{{ forloop.index0 }}" class="label--hidden">{{ block_title[forloop.index0] }}</label>
+              <input type="text" class="contactFormText" id="Form-{{ section_id }}-{{ forloop.index0 }}" name="contact[{{ block_title[forloop.index0] | handleize | default: 'name' }}]" placeholder="{{ block_title[forloop.index0] }}" autocapitalize="words" value="" {{ required }}/>
+            </div>
+
+          {% when 'formHeading' %}
+            <div class="custom-form__block custom-form__block--heading form-item" {{ block.shopify_attributes }}>
+              <p class="strong">{{ block_title[forloop.index0] }}</p>
+            </div>
+
+          {% when 'spacer' %}
+            {%- assign hr_class = 'hr--clear' -%}
+            {%- if my_checkbox1 -%}
+              {%- assign hr_class = '' -%}
+            {%- endif -%}
+            <div class="form-item" {{ block.shopify_attributes }}>
+              <hr class="{{ hr_class }}">
+            </div>
+
+          {% when 'checkbox' %}
+            <div class="custom-form__block form-item" {{ block.shopify_attributes }}>
+              <label for="Form-{{ section_id }}-{{ forloop.index0 }}">
+                <input type="checkbox" id="Form-{{ section_id }}-{{ forloop.index0 }}" class="contactFormCheckbox" name="contact[{{ block_title[forloop.index0] | handleize | default: 'checkbox' }}]" value="{{ block_title[forloop.index0] }}" {{ required }}>
+                {{ block_title[forloop.index0] }}
+              </label>
+            </div>
+
+          {% when 'radio' %}
+            <fieldset class="custom-form__block custom-form__block--group form-item" {{ block.shopify_attributes }}>
+              {% if block_title[forloop.index0] != blank %}
+                <legend class="custom-form__label">{{ block_title[forloop.index0] }}</legend>
+              {% endif %}
+              {% if block_label-one[forloop.index0] != blank %}
+                <div>
+                  <input type="radio" id="Form-{{ section_id }}-{{ forloop.index0 }}-1" class="contactFormRadio" name="contact[{{ block_title[forloop.index0] | handleize | default: 'radio' }}]" value="{{ block_label-one[forloop.index0] }}" {{ required }}>
+                  <label for="Form-{{ section_id }}-{{ forloop.index0 }}-1">{{ block_label-one[forloop.index0] }}</label>
+                </div>
+              {% endif %}
+              {% if block_label-two[forloop.index0] != blank %}
+                <div>
+                  <input type="radio" id="Form-{{ section_id }}-{{ forloop.index0 }}-2" class="contactFormRadio" name="contact[{{ block_title[forloop.index0] | handleize | default: 'radio' }}]" value="{{ block_label-two[forloop.index0] }}" {{ required }}>
+                  <label for="Form-{{ section_id }}-{{ forloop.index0 }}-2">{{ block_label-two[forloop.index0] }}</label>
+                </div>
+              {% endif %}
+              {% if block_label-three[forloop.index0] != blank %}
+                <div>
+                  <input type="radio" id="Form-{{ section_id }}-{{ forloop.index0 }}-3" class="contactFormRadio" name="contact[{{ block_title[forloop.index0] | handleize | default: 'radio' }}]" value="{{ block_label-three[forloop.index0] }}" {{ required }}>
+                  <label for="Form-{{ section_id }}-{{ forloop.index0 }}-3">{{ block_label-three[forloop.index0] }}</label>
+                </div>
+              {% endif %}
+              {% if block_label-four[forloop.index0] != blank %}
+                <div>
+                  <input type="radio" id="Form-{{ section_id }}-{{ forloop.index0 }}-4" class="contactFormRadio" name="contact[{{ block_title[forloop.index0] | handleize | default: 'radio' }}]" value="{{ block_label-four[forloop.index0] }}" {{ required }}>
+                  <label for="Form-{{ section_id }}-{{ forloop.index0 }}-4">{{ block_label-four[forloop.index0] }}</label>
+                </div>
+              {% endif %}
+              {% if block_label-five[forloop.index0] != blank %}
+                <div>
+                  <input type="radio" id="Form-{{ section_id }}-{{ forloop.index0 }}-5" class="contactFormRadio" name="contact[{{ block_title[forloop.index0] | handleize | default: 'radio' }}]" value="{{ block_label-five[forloop.index0] }}" {{ required }}>
+                  <label for="Form-{{ section_id }}-{{ forloop.index0 }}-5">{{ block_label-five[forloop.index0] }}</label>
+                </div>
+              {% endif %}
+              {% if block_label-six[forloop.index0] != blank %}
+                <div>
+                  <input type="radio" id="Form-{{ section_id }}-{{ forloop.index0 }}-6" class="contactFormRadio" name="contact[{{ block_title[forloop.index0] | handleize | default: 'radio' }}]" value="{{ block_label-six[forloop.index0] }}" {{ required }}>
+                  <label for="Form-{{ section_id }}-{{ forloop.index0 }}-6">{{ block_label-six[forloop.index0] }}</label>
+                </div>
+              {% endif %}
+            </fieldset>
+
+          {% when 'select' %}
+            <fieldset class="custom-form__block custom-form__block--group form-item" {{ block.shopify_attributes }}>
+              {% if block_title[forloop.index0] != blank %}
+                <label for="Form-{{ section_id }}-{{ forloop.index0 }}" class="custom-form__label label--block">{{ block_title[forloop.index0] }}</label>
+              {% endif %}
+              <select id="Form-{{ section_id }}-{{ forloop.index0 }}" class="contactFormSelect" name="contact[{{ block_title[forloop.index0] | handleize | default: 'select' }}]">
+                {% if block_label-one[forloop.index0] != blank %}
+                  <option value="{{ block_label-one[forloop.index0] }}">{{ block_label-one[forloop.index0] }}</option>
+                {% endif %}
+                {% if block_label-two[forloop.index0] != blank %}
+                  <option value="{{ block_label-two[forloop.index0] }}">{{ block_label-two[forloop.index0] }}</option>
+                {% endif %}
+                {% if block_label-three[forloop.index0] != blank %}
+                  <option value="{{ block_label-three[forloop.index0] }}">{{ block_label-three[forloop.index0] }}</option>
+                {% endif %}
+                {% if block_label-four[forloop.index0] != blank %}
+                  <option value="{{ block_label-four[forloop.index0] }}">{{ block_label-four[forloop.index0] }}</option>
+                {% endif %}
+                {% if block_label-five[forloop.index0] != blank %}
+                  <option value="{{ block_label-five[forloop.index0] }}">{{ block_label-five[forloop.index0] }}</option>
+                {% endif %}
+                {% if block_label-six[forloop.index0] != blank %}
+                  <option value="{{ block_label-six[forloop.index0] }}">{{ block_label-six[forloop.index0] }}</option>
+                {% endif %}
+
+              </select>
+            </fieldset>
+          {% else %}
+        {% endcase %}
+
+      {% endfor %}
+
+      {% assign types = '' %}
+      {% for block0 in blocks %}
+{%- if block_line[forloop.index0] == blank -%}
+{%- assign my_checkbox1 = false -%}
+{%- else -%}
+{%- assign my_checkbox1 = true -%}
+{%- endif -%}
+{%- if block_required[forloop.index0] == blank -%}
+{%- assign my_checkbox0 = false -%}
+{%- else -%}
+{%- assign my_checkbox0 = true -%}
+{%- endif -%}
+        {% assign types = types | append: block_type[forloop.index0] %}
+      {% endfor %}
+
+      {% unless types contains "email" %}
+      <div class="custom-form__block form-field">
+        <label for="contactFormEmail">{{ 'contact.form.email' | t }}</label>
+        <input type="email" id="contactFormEmail" class="contactFormEmail" name="contact[email]" placeholder="{{ 'contact.form.email' | t }}" autocorrect="off" autocapitalize="off" required>
+      </div>
+      {% endunless  %}
+
+      {% unless types contains "body" %}
+      <div class="custom-form__block form-field">
+        <label for="ContactFormMessage">{{ 'contact.form.message' | t }}</label>
+        <textarea rows="10" id="ContactFormMessage" class="contactFormMessage" name="contact[body]" placeholder="{{ 'contact.form.message' | t }}"></textarea>
+      </div>
+      {% endunless  %}
+
+      <div class="form-item">
+        <input type="submit" class="btn btn--large btn--full" value="{{ 'contact.form.send' | t }}">
+      </div>
+
+      {% if atb_terms %}
+        <div class="form-item form__legal">
+          {{ 'shopify.online_store.spam_detection.disclaimer_html' | t }}
+        </div>
+      {% endif %}
+
+    {% endform %}
+  </div>
+</section>
+
+</section>

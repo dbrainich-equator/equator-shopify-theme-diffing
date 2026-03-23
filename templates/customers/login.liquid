@@ -1,0 +1,150 @@
+<!-- /templates/customers/login.liquid -->
+
+{% if customer %}
+<p class="center">Redirecting...</p>
+<script type="text/javascript">
+  window.location = '{{ routes.account_url }}';
+</script>
+{% else %}
+<section data-account-form id="Login" class="account account--login {% if shop.checkout.guest_login %} just{% endif %}">
+	<section class="col">
+      <div data-login-form class="animates login{% if shop.checkout.guest_login %} align-left{% endif %}">
+          <h2 class="theme">{{ 'customer.login.title' | t }}</h2>
+          <p>{{ 'customer.login.create_account_prompt' | t }} <span class="text-link"><a href="{{ routes.account_register_url }}">{{ 'customer.login.create_account_cta' | t }}</a></span>.</p>
+          {% form 'customer_login' %}
+          <div class="form-field">
+          {{ form.errors | default_errors }}
+          </div>
+          <div class="form-field">
+              <label for="customer_email">{{ 'customer.login.email' | t }}</label>
+              <input type="email" value="" name="customer[email]" id="customer_email"
+                class="{% if form.errors contains 'email' %}input-error{% endif %}"
+                placeholder="{{ 'customer.login.email' | t }}"
+                spellcheck="false"
+                autocomplete="off"
+                autocapitalize="off"
+                autofocus/>
+          </div>
+          {% if form.password_needed %}
+          <div class="form-field">
+              <label for="customer_password">{{ 'customer.login.password' | t }}</label>
+              <input type="password" value="" name="customer[password]" id="customer_password"
+                class="password"
+                class="{% if form.errors contains 'password' %}input-error{% endif %}"
+                placeholder="{{ 'customer.login.password' | t }}"/>
+              <div class="forgot-password">
+                  <button type="button" class="text-link small" data-show-reset>{{ 'customer.login.forgot_password' | t }}</button>
+              </div>
+          </div>
+          {% endif %}
+          <div class="form-field action-bottom">
+              <input class="btn" type="submit" value="{{ 'customer.login.sign_in' | t }}" />
+              &nbsp;
+              <span class="text-link small"><a href="{{ routes.root_url }}">{{ 'customer.login.cancel' | t }}</a></span>
+          </div>
+          {% endform %}
+
+
+<html>
+  <style>
+    .cta-section {
+      background-color: #fff;
+      padding: 40px 20px;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 30px;
+      text-align: center;
+      flex-wrap: wrap;
+    }
+
+    .cta-column {
+      max-width: 500px;
+      width: 100%;
+      padding: 20px;
+      border-radius: 8px;
+    }
+
+    .dark-bg {
+      background-color: #212121;
+      color: white;
+    }
+
+    .cta-button {
+      display: inline-block;
+      padding: 10px 20px;
+      font-weight: 700;
+      font-size: 13px;
+      text-transform: uppercase;
+      border: 1px solid;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+
+    .cta-dark {
+      background-color: #ed1c24;
+      color: #ffffff;
+      border-color: #ed1c24;
+    }
+
+    .cta-dark:hover {
+      background-color: #ffffff;
+      color: #212121;
+    }
+
+    .cta-column h2 {
+      font-size: 18px;
+      margin-bottom: 18px;
+    }
+  </style>
+
+  <div class="cta-section">
+    <div class="cta-column dark-bg">
+      <h2>Are you a Coffee Subscriber?</h2>
+      <a href="https://www.equatorcoffees.com/tools/recurring/get-subscription-access" class="cta-button cta-dark">
+        Manage my Subscription
+      </a>
+    </div>
+  </div>
+</html>
+
+
+
+      </div>
+
+      <div class="animates is-hidden" data-recover-password>
+          <h2 class="theme">{{ 'customer.recover_password.title' | t }}</h2>
+          <p>{{ 'customer.recover_password.subtext' | t }}</p>
+          {% form 'recover_customer_password' %}
+          {{ form.errors | default_errors }}
+          <div class="form-field">
+              <label for="email">{{ 'customer.login.email' | t }}</label>
+              <input type="email" value="" size="30" name="email" id="recover-email" class="large" />
+          </div>
+          <div class="form-field action-bottom">
+              <input class="btn" type="submit" value="{{ 'customer.recover_password.submit' | t }}" />
+              <span class="note">
+                {{ 'cart.general.or' | t }} 
+                <button class="text-link small" data-hide-reset>{{ 'customer.recover_password.cancel' | t }}</button>
+              </span>
+          </div>
+          {% endform %}
+      </div>
+	</section>
+
+    {% if shop.checkout.guest_login %}
+      <section class="col">
+        <div class="guest-checkout">
+          <div class="form-field">
+              <h2 class="theme">{{ 'customer.login.guest_title' | t }}</h2>
+              {% form 'guest_login' %}
+              <input class="btn" type="submit" value="{{ 'customer.login.guest_continue' | t }}" />
+              {% endform %}
+          </div>
+        </div>
+      </section>
+    {% endif %}
+
+</section>
+
+{% endif %}

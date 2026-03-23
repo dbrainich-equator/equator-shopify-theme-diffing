@@ -1,0 +1,360 @@
+{% comment %}
+ATB-SCHEMA{
+  "name": "Newsletter",
+  "id": "section-newsletter",
+  "banner": "",
+  "icon": "",
+  "tags": "",
+  "description": "",
+  "class": "",
+  "settings": [
+    {
+      "type": "text",
+      "id": "section_id",
+      "label": "Section ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": ""
+    },
+    {
+      "type": "header",
+      "content": "Content",
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "atb_title",
+      "label": "Heading",
+      "default": "Newsletter",
+      "info": ""
+    },
+    {
+      "id": "atb_richtext",
+      "type": "wysiwyg",
+      "label": "Subheading",
+      "default": "<p>Subscribe to get special offers, free giveaways, and once-in-a-lifetime deals.</p>",
+      "info": ""
+    },
+    {
+      "type": "paragraph",
+      "content": "Subscribers are under 'Accepts Marketing' in your [customer admin](/admin/customers).",
+      "info": ""
+    },
+    {
+      "type": "checkbox",
+      "id": "atb_enable_name",
+      "label": "Show name field",
+      "default": false,
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_flex_align",
+      "label": "Position",
+      "default": "align--middle-left",
+      "options": [
+        {
+          "value": "align--middle-left",
+          "label": "Left"
+        },
+        {
+          "value": "align--middle-center",
+          "label": "Center"
+        },
+        {
+          "value": "align--middle-right",
+          "label": "Right"
+        },
+        {
+          "value": "align--middle-stacked",
+          "label": "Stacked"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_text_color",
+      "label": "Text color",
+      "default": "dark",
+      "options": [
+        {
+          "value": "dark",
+          "label": "Dark"
+        },
+        {
+          "value": "white",
+          "label": "White"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_button_color",
+      "label": "Button color",
+      "default": "btn--neutral",
+      "options": [
+        {
+          "value": "btn--primary",
+          "label": "Bright accent"
+        },
+        {
+          "value": "btn--secondary",
+          "label": "Secondary accent"
+        },
+        {
+          "value": "btn--link",
+          "label": "Link color"
+        },
+        {
+          "value": "btn--neutral",
+          "label": "Text color"
+        },
+        {
+          "value": "btn--black",
+          "label": "Black"
+        },
+        {
+          "value": "btn--white",
+          "label": "White"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_height",
+      "label": "Height",
+      "default": "three-fifty-height-hero",
+      "options": [
+        {
+          "value": "screen-height-one-half",
+          "label": "1/2 of screen"
+        },
+        {
+          "value": "screen-height-one-third",
+          "label": "1/3 of screen"
+        },
+        {
+          "value": "five-fifty-height-hero ",
+          "label": "550px"
+        },
+        {
+          "value": "four-fifty-height-hero",
+          "label": "450px"
+        },
+        {
+          "value": "three-fifty-height-hero",
+          "label": "350px"
+        },
+        {
+          "value": "two-fifty-height-hero",
+          "label": "250px"
+        },
+        {
+          "value": "image-height",
+          "label": "Image height"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_width",
+      "label": "Width",
+      "default": "default",
+      "options": [
+        {
+          "value": "full",
+          "label": "Full"
+        },
+        {
+          "value": "default",
+          "label": "Default"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "header",
+      "content": "Background",
+      "info": ""
+    },
+    {
+      "type": "image_picker",
+      "id": "atb_bg_image",
+      "label": "Image",
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_bg_position",
+      "label": "Position",
+      "default": "center-center",
+      "options": [
+        {
+          "label": "Top",
+          "value": "center-top"
+        },
+        {
+          "label": "Right",
+          "value": "right-center"
+        },
+        {
+          "label": "Center",
+          "value": "center-center"
+        },
+        {
+          "label": "Left",
+          "value": "left-center"
+        },
+        {
+          "label": "Bottom",
+          "value": "center-bottom"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "header",
+      "content": "Opacity",
+      "info": ""
+    },
+    {
+      "type": "range",
+      "id": "atb_overlay_opacity",
+      "label": "Opacity",
+      "info": "Increase contrast for legible text.",
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "default": 0
+    },
+    {
+      "type": "color",
+      "id": "atb_overlay_color",
+      "label": "Overlay color",
+      "default": "#000",
+      "info": ""
+    }
+  ],
+  "warnings": []
+}ATB-SCHEMA
+{% endcomment %}
+
+
+{%- include 'atb-render' field:'section_id' -%}
+{%- assign section_id = val -%}
+{%- include 'atb-render' field:'atb_title' -%}
+{%- assign atb_title = val -%}
+{%- include 'atb-render' field:'atb_richtext' -%}
+{%- assign atb_richtext = val -%}
+{%- include 'atb-render' field:'undefined' -%}
+{%- assign undefined = val -%}
+{%- include 'atb-render' field:'atb_enable_name' -%}
+{%- assign atb_enable_name = val -%}
+{%- include 'atb-render' field:'atb_flex_align' -%}
+{%- assign atb_flex_align = val -%}
+{%- include 'atb-render' field:'atb_text_color' -%}
+{%- assign atb_text_color = val -%}
+{%- include 'atb-render' field:'atb_button_color' -%}
+{%- assign atb_button_color = val -%}
+{%- include 'atb-render' field:'atb_height' -%}
+{%- assign atb_height = val -%}
+{%- include 'atb-render' field:'atb_width' -%}
+{%- assign atb_width = val -%}
+{%- include 'atb-render' field:'atb_bg_image' -%}
+{%- assign atb_bg_image = val -%}
+{%- include 'atb-render' field:'atb_bg_position' -%}
+{%- assign atb_bg_position = val -%}
+{%- include 'atb-render' field:'atb_overlay_opacity' -%}
+{%- assign atb_overlay_opacity = val -%}
+{%- include 'atb-render' field:'atb_overlay_color' -%}
+{%- assign atb_overlay_color = val -%}
+{%- if atb_enable_name == blank -%}
+{%- assign atb_enable_name = false -%}
+{%- else -%}
+{%- assign atb_enable_name = true -%}
+{%- endif -%}
+{%- assign atb_overlay_opacity = atb_overlay_opacity | plus: 0 -%}
+{%- assign atb_bg_image_key = atb_bg_image| split: '/files/' | last -%}{%- assign atb_bg_image = images[atb_bg_image_key] -%}{%- assign no_image = images['no_image_comparison'] -%}
+
+<section id="shopify-section-{{section_id}}" class="shopify-section ">
+<!-- /sections/newsletter.liquid -->
+{%- assign img_url = atb_bg_image | img_url: '1x1' | replace: '_1x1.', '_{width}x.' -%}
+{%- assign animation_anchor = '.index-newsletter--' | append: section_id -%}
+
+{%- if atb_text_color == 'white' -%}
+  {%- style -%}
+    .index-newsletter--{{ section_id }},
+    .index-newsletter--{{ section_id }} .input-group.newsletter-form input::placeholder,
+    .index-newsletter--{{ section_id }} .input-group.newsletter-form input { color: #fff; }
+  {%- endstyle -%}
+{%- endif -%}
+
+<div class="index-newsletter index-newsletter--{{ section_id }}" data-section-id="{{ section_id }}" data-section-type="newsletter">
+  <div class="wide-image js-overflow-container {{ atb_height }}">
+    <div class="hero__content__wrapper hero__content--transparent {{ atb_flex_align }}">
+      <div class="hero__content hero__content--{{ atb_width }} js-overflow-content">
+        <div class="newsletter__content">
+          {%- if atb_title != blank or atb_richtext != blank -%}
+            <div class="newsletter__entry">
+              {%- if atb_title != blank -%}
+                <h2 class="h5 newsletter__title"
+                  data-aos="hero"
+                  data-aos-anchor="{{ animation_anchor }}"
+                  data-aos-order="1">{{ atb_title }}</h2>
+              {%- endif -%}
+              {%- if atb_richtext != blank -%}
+                <div class="rte"
+                  data-aos="hero"
+                  data-aos-anchor="{{ animation_anchor }}"
+                  data-aos-order="2">
+                  {{ atb_richtext }}
+                </div>
+              {%- endif -%}
+            </div>
+          {%- endif -%}
+
+          <div class="newsletter-signup"
+            data-aos="hero"
+            data-aos-anchor="{{ animation_anchor }}"
+            data-aos-order="3">
+            {%- assign field_id = 'email_input' | append: section_id -%}
+            {%- assign button_id = 'subscribe' | append: section_id -%}
+            {%- assign form_id = 'contact-newsletter-' | append: section_id -%}
+
+            {%- render 'newsletter-form' form_id: form_id, show_name: atb_enable_name, field_id: field_id, button_id: button_id, button_type: atb_button_color -%}
+          </div>
+        </div>
+      </div>
+    </div>
+    {%- if atb_bg_image != no_image -%}
+      {%- if atb_height == 'image-height' -%}
+        <img class="lazyload responsive-wide-image"
+          alt="{{ atb_bg_image.alt | default: atb_title | strip_html | escape }}"
+          src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
+          data-src="{{ img_url }}"
+          data-widths="[180, 360, 540, 720, 900, 1080, 1296, 1512, 1728, 2048, 2450, 2700, 3000, 3350, 3750, 4100]"
+          data-aspectratio="{{ atb_bg_image.aspect_ratio }}"
+          data-parent-fit="cover"
+          data-sizes="auto"/>
+      {%- else -%}
+        <div class="background-size-cover lazyload" style="background-position: {{ atb_bg_position | replace: '-', ' ' }};" data-bgset="{% render 'bgset', image: atb_bg_image %}"></div>
+      {%- endif -%}
+      <noscript>
+        <img src="{{ atb_bg_image | img_url: '1440x' }}" alt="{{ atb_bg_image.alt | default: collection.title | strip_html | escape }}" class="responsive-wide-image"/>
+      </noscript>
+      {%- assign overlay_opacity = atb_overlay_opacity | times: 0.01 -%}
+      <div class="image-overlay" style="background-color:{{ atb_overlay_color }} !important; opacity:{{ overlay_opacity }};"></div>
+    {%- endif -%}
+  </div>
+</div>
+
+{%- for block0 in blocks -%}
+  {%- render block -%}
+{%- endfor -%}
+
+
+</section>

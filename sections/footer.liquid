@@ -1,0 +1,588 @@
+<!-- /sections/footer.liquid -->
+
+{%- style -%}
+	#shopify-section-{{ section.id }} {
+		margin-top: {{ section.settings.top_margin }}rem;
+    margin-bottom: {{ section.settings.bottom_margin }}rem;
+    padding-top: {{ section.settings.top_padding }}rem;
+    padding-bottom: {{ section.settings.bottom_padding }}rem;
+		{% if section.settings.section_background != blank %}
+			background: {{ section.settings.section_background }};
+		{% endif %}
+		h2, h3, h4, h5, h6, p, li, span, a {
+			color: {{ section.settings.section_font_color }};
+		}
+		a {
+			transition: color 0.3s;
+		}
+		a:hover {
+			color: var(---color-primary);
+		}
+		.container {
+			padding: 0 1rem;
+			max-width: 100rem;
+			margin: 0 auto;
+			background: transparent;
+		}		
+		.footer-grid {
+			display: flex;
+			width: 100%;
+			gap: 2rem;
+		}
+		.footer-grid > .footer-block:first-child {
+			flex: 0 0 24%;
+			margin-right: 2rem;
+		}
+		.footer-grid > .footer-block:last-child {
+			flex: 0 0 6%;
+			margin-left: 2rem;
+		}
+		.footer-grid > .footer-block:not(:first-child):not(:last-child) {
+			flex: 1;
+		}
+		.footer-block {
+			ul {
+				display: grid;
+				gap: 10px;
+			}
+			ul, li {
+				list-style: none;
+				margin: 0;
+			}
+			&.linklist a {
+				font-size: 14px;
+				line-height: 1.2;
+			}
+			.title {
+				font-size: 1.2rem;
+				font-weight: 600;
+				text-transform: unset;
+			}
+			&.image {
+				text-align: center;
+			}
+			&.image img {
+				margin: 11px 0;
+				width: 100%;
+				height: auto;
+				max-width: 5rem;				
+			}
+			.footer-newsletter {
+				padding: 1rem 1.4rem;
+				display: grid;
+				gap: 0.8rem;
+				p {
+					line-height: 1.6;
+				}
+				.title {
+					margin: 0;					
+				}
+			}
+			.footer-newsletter__wrapper {
+				padding: 0 !important;
+				max-width: 100%;
+				width: 100%;
+				margin-top: 0.4rem;
+				display: grid;
+				justify-content: stretch;
+			}
+			.footer-newsletter__form {
+				max-width: 100%;
+			}
+			.footer-newsletter__wrapper .input-group.newsletter-form {
+				margin: 0;
+				display: grid;
+				height: 100%;
+				background: none !important;
+				border: none !important;
+			}
+			.footer-newsletter__form .input-group.newsletter-form input[type="email"] {
+				background: #fff;
+				text-align: center;
+				padding-right: 18px;
+			}
+			.footer-newsletter__form .input-group.newsletter-form input[type="email"]::placeholder {
+				text-transform: none;
+				color: #000;
+			}
+			.input-group.newsletter-form .input-group-btn {
+				margin-top: 8px;
+				width: 100%;
+			}
+			.footer-newsletter__form .input-group.newsletter-form .input-group-btn .btn {
+				width: 100%;
+				padding: 12px 18px;
+				margin: 0 !important;
+				height: auto;
+				color: #fff;
+				font-size: 12px;
+				line-height: 14px;
+				border: 1px solid var(---color-primary);
+			}
+			.footer-newsletter__form .input-group.newsletter-form .input-group-btn .btn:hover {
+				color: var(---color-primary);
+				border: 1px solid var(---color-primary);
+			}
+		}
+		.footer-block.linklist .title .icon {
+			display: none;
+		}
+		.bottom-footer {
+			margin-top: 2rem;
+			padding: 2rem 0;
+			border-top: 1px solid #d1d1d1;
+			.linklist {
+				display: flex;
+				gap: 1rem;
+				justify-content: center;
+				ul, li {
+					list-style: none;
+				}
+				li {
+					border-right: 1px solid #d1d1d1;
+					padding-right: 1rem;
+					text-align: center;
+				}
+				li:last-child {
+					padding-right: 0;
+					border-right: none;
+				}
+			}
+		}
+	}
+	@media screen and (max-width: 990px) {
+		#shopify-section-{{ section.id }} {
+			margin-top: calc({{ section.settings.top_margin }}rem / 1.4);
+      margin-bottom: calc({{ section.settings.bottom_margin }}rem / 1.4);
+      padding-top: calc({{ section.settings.top_padding }}rem / 1.4);
+      padding-bottom: calc({{ section.settings.bottom_padding }}rem / 1.4);
+			.footer-grid {
+				gap: 1rem;
+			}
+			.footer-grid > .footer-block:first-child {
+				margin-right: 1rem;
+			}
+			.footer-grid > .footer-block:last-child {
+				margin-left: 1rem;
+			}
+		}
+	}
+	@media screen and (max-width: 768px) {
+		#shopify-section-{{ section.id }} {
+			.footer-grid {
+				flex-wrap: wrap;
+				gap: 0;
+			}
+			.footer-grid > .footer-block {
+				flex: 1 1 100% !important;
+				margin: 0;
+			}
+			.footer-block.linklist {
+				border-bottom: 1px solid #fff;
+				padding: 0;
+			}			
+			.footer-block.linklist.first-linklist {
+				margin-top: 1rem !important;
+			}
+			.footer-block.linklist .footer-linklist__content {
+				box-sizing: border-box;
+				height: 0;
+				overflow: hidden;
+				padding: 0 0;
+				opacity: 0;
+				transform: translateY(-4px);
+				transition: height 0.3s ease, opacity 0.3s ease, transform 0.3s ease;
+			}
+			.footer-block.linklist.active .footer-linklist__content {
+				opacity: 1;
+				transform: translateY(0);
+				padding: 10px 0;
+			}
+			.footer-block.linklist:not(:last-child) {
+				margin-bottom: 12px;
+				padding-bottom: 12px;
+			}
+			.footer-block.linklist .title {
+				cursor: pointer;
+				position: relative;
+				padding: 0;
+				margin: 0;
+				display: flex;
+				align-items: center;
+				gap: 1rem;
+				justify-content: space-between;
+			}
+			.footer-block.linklist .title .icon {
+				display: block;
+			}
+			.footer-block.linklist .title .icon svg {				
+				width: 18px;
+				height: 18px;
+				transition: transform 0.3s ease;
+				line-height: 1;
+			}
+			.footer-block.linklist.active .title .icon svg {
+				transform: rotate(135deg);
+			}
+			.footer-grid > .footer-block:last-child {
+				margin-top: 1rem !important;
+				margin-left: 0;
+			}
+			.footer-block {
+				&.image img {
+					max-width: 4rem;				
+				}
+			}
+			.bottom-footer {
+				margin-top: 1rem;
+				padding: 1rem 0;
+				.linklist {
+					gap: 0.3rem;
+					flex-wrap: wrap;
+					li {
+						padding-right: 0.3rem;
+						font-size: 10px;
+					}
+					li.last {
+						padding-right: 0;
+						border-right: none;
+					}
+				}
+				.bottom-copyright-text {
+					text-align: center;
+					font-size: 10px;
+					margin-top: 0.4rem;
+				}
+			}
+		}
+	}
+	@media screen and (max-width: 390px) {
+		#shopify-section-{{ section.id }} {
+			.bottom-footer {
+				.linklist {
+					gap: 0.2rem;
+					li {
+						padding-right: 0.2rem;
+						font-size: 9px;
+					}
+				}
+				.bottom-copyright-text {
+					font-size: 9px;
+				}
+			}
+		}
+	}
+{%- endstyle -%}
+
+<footer role="contentinfo" data-section-id="{{ section.id }}" data-section-type="footer">
+	<div class="container">
+		<div class="footer-grid">
+			{%- assign linklist_index = 0 -%}
+			{%- for block in section.blocks -%}
+				{%- case block.type -%}
+				{%- when 'newsletter' -%}
+					<div class="footer-block" {{ block.shopify_attributes }}>
+						<div class="footer-newsletter" style="background-color: {{ block.settings.newsletter_bg | append: '33' }}">
+							<h4 class="title">Be the first to know:</h4>
+							<div class="richtext">
+								<p>Email subscribers receive first access to special offers and deals</p>
+							</div>
+							<div class="footer-newsletter__wrapper">
+								{% if section.settings.newsletter_title != blank %}
+									<h2 class="footer-newsletter__title" style="color: {{ block.settings.newsletter_title_color }};">
+										{{ section.settings.newsletter_title }}
+									</h2>
+								{% endif %}
+								<newsletter-footer class="footer-newsletter__form" {% if block.settings.enable_klaviyo %}data-klaviyo-list-id="{{ block.settings.klaviyo_list_id }}"{% endif %}>
+									{% render 'newsletter-form-footer', section: block %}
+								</newsletter-footer>
+								
+								{% if block.settings.success_message != blank %}
+									<div class="footer-newsletter__message footer-newsletter__success hide" style="color: {{ block.settings.newsletter_title_color }};">
+										{{ block.settings.success_message }}
+									</div>
+								{% endif %}
+								{% if block.settings.is_subscribed != blank %}
+									<div class="footer-newsletter__message footer-newsletter__is-subscribed hide" style="color: {{ block.settings.newsletter_title_color }};">
+										{{ block.settings.is_subscribed }}
+									</div>
+								{% endif %}
+								
+								{% if block.settings.error_message != blank %}
+									<div class="footer-newsletter__message footer-newsletter__error hide" style="color: {{ block.settings.newsletter_title_color }};">
+										{{ block.settings.error_message }}
+									</div>
+								{% endif %}
+							</div>
+						</div>
+					</div>
+				{%- when 'linklist' -%}
+					{%- assign linklist_index = linklist_index | plus: 1 -%}
+					<div class="footer-block linklist{% if linklist_index == 1 %} first-linklist{% endif %}" {{ block.shopify_attributes }}> 
+						{% if block.settings.link_list != blank %}
+							{% assign link_list = block.settings.link_list %}
+							<h4 class="title">{{ link_list.title }} <span class="icon">{% render 'icon-plus' %}</span></h4>
+							<ul class="footer-linklist__content">
+								{% for link in link_list.links %}
+									<li><a href="{{ link.url }}">{{ link.title }}</a></li>
+								{% endfor %}
+							</ul>
+						{% endif %}
+					</div>
+				{%- when 'image' -%}
+					<div class="footer-block image" {{ block.shopify_attributes }}> 						
+						{% if block.settings.image != blank %}
+							{{ block.settings.image | image_url: width: 800 | image_tag }}
+						{% endif %}
+					</div>
+				{%- endcase -%}
+			{%- endfor -%}
+		</div>
+		<div class="bottom-footer">
+			{% if section.settings.bottom_link_list != blank %}
+				<div class="linklist">
+					{% for link in section.settings.bottom_link_list.links %}
+						<li{% if forloop.last %} class="last"{% endif %}><a href="{{ link.url }}">{{ link.title }}</a></li>
+					{% endfor %}
+					{% if section.settings.bottom_copyright_text != blank %}						
+						<li class="desktop"><a href="{{ routes.root_url }}">{{ section.settings.bottom_copyright_text }}</a></li>
+					{% endif %}
+				</div>
+			{% endif %}
+			{% if section.settings.bottom_copyright_text != blank %}						
+				<p class="bottom-copyright-text mobile"><a href="{{ routes.root_url }}">{{ section.settings.bottom_copyright_text }}</a></p>
+			{% endif %}
+		</div>
+	</div>
+</footer>
+
+<script>
+	document.addEventListener('DOMContentLoaded', () => {
+		if (window.innerWidth <= 768) {
+			const footerLists = document.querySelectorAll('.footer-block.linklist');
+
+			footerLists.forEach(block => {
+				const title = block.querySelector('.title');
+				const content = block.querySelector('.footer-linklist__content');
+				if (!title || !content) return;
+
+				content.style.height = '0';
+				content.style.overflow = 'hidden';
+				content.style.transition = 'height 0.3s ease';
+
+				title.addEventListener('click', () => {
+					const isActive = block.classList.contains('active');
+
+					if (isActive) {
+						content.style.height = content.scrollHeight + 'px';
+						requestAnimationFrame(() => {
+							content.style.height = '0';
+						});
+						block.classList.remove('active');
+					} else {
+						block.classList.add('active');
+						content.style.height = content.scrollHeight + 'px';
+						content.addEventListener('transitionend', () => {
+							if (block.classList.contains('active')) {
+								content.style.height = 'auto';
+							}
+						}, { once: true });
+					}
+				});
+			});
+		}
+	});
+</script>
+
+{% schema %}
+{
+  "name": "Footer",
+  "max_blocks": 6,
+  "settings": [
+		{
+      "label": "Section background",
+      "type": "color",
+      "id": "section_background"
+    },
+		{
+      "label": "Section font color",
+      "type": "color",
+      "id": "section_font_color",
+			"default": "#fff"
+    },
+    {
+      "type": "header",
+      "content": "Margins and Paddings"
+    },
+    {
+      "type": "range",
+      "id": "top_margin",
+      "label": "Top Margin",
+      "min": 0,
+      "max": 20,
+      "unit": "rem",
+      "step": 0.5,
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "bottom_margin",
+      "label": "Bottom Margin",
+      "min": 0,
+      "max": 20,
+      "unit": "rem",
+      "step": 0.5,
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "top_padding",
+      "label": "Top Padding",
+      "min": 0,
+      "max": 20,
+      "unit": "rem",
+      "step": 0.5,
+      "default": 4
+    },
+    {
+      "type": "range",
+      "id": "bottom_padding",
+      "label": "Bottom Padding",
+      "min": 0,
+      "max": 20,
+      "unit": "rem",
+      "step": 0.5,
+      "default": 4
+    },
+		{
+			"type": "header",
+			"content": "Bottom footer settings"
+		},
+		{
+			"type": "link_list",
+			"id": "bottom_link_list",
+			"label": "Bottom linklist"
+		},
+		{
+			"type": "text",
+			"id": "bottom_copyright_text",
+			"label": "Bottom copyright text",
+			"default": "© Equator Coffees, LLC 2025"
+		}		
+  ],
+  "blocks" : [
+    {
+      "type": "newsletter",
+      "name": "Newsletter",
+      "limit": 1,
+      "settings": [
+        {
+					"type": "header",
+					"content": "Newsletter"
+				},
+				{
+					"type": "checkbox",
+					"id": "newsletter_show",
+					"default": true,
+					"label": "Newsletter show"
+				},
+				{
+					"type": "text",
+					"id": "newsletter_title",
+					"label": "Newsletter title"
+				},
+				{
+					"type": "color",
+					"id": "newsletter_title_color",
+					"label": "Newsletter title color",
+					"default": "#ffffff"
+				},
+				{
+					"type": "text",
+					"id": "newsletter_placeholder",
+					"label": "Newsletter placeholder"
+				},
+				{
+					"type": "color",
+					"id": "newsletter_bg",
+					"label": "Newsletter background color",
+					"default": "#F4F5F533"
+				},
+				{
+					"type": "color",
+					"id": "newsletter_input_bg",
+					"label": "Newsletter input background color",
+					"default": "#ffffff"
+				},
+				{
+					"type": "color",
+					"id": "newsletter_input_border",
+					"label": "Newsletter input border color",
+					"default": "#ffffff"
+				},
+				{
+					"type": "color",
+					"id": "newsletter_btn_color",
+					"label": "Newsletter button color",
+					"default": "#000000"
+				},
+				{
+					"type": "header",
+					"content": "Klaviyo configuration"
+				},
+				{
+					"type": "checkbox",
+					"id": "enable_klaviyo",
+					"label": "Enable Klaviyo",
+					"default": true
+				},
+				{
+					"type": "text",
+					"id": "klaviyo_list_id",
+					"label": "Klaviyo list ID"
+				},
+				{
+					"type": "textarea",
+					"id": "success_message",
+					"label": "Success message",
+					"default": "You have successfully subscribed. Thank you!"
+				},
+				{
+					"type": "textarea",
+					"id": "is_subscribed",
+					"label": "Is subscribed message",
+					"default": "You have already subscribed!"
+				},
+				{
+					"type": "textarea",
+					"id": "error_message",
+					"label": "Error message",
+					"default": "Something went wrong. Try again later."
+				}
+      ]
+    },
+		{
+			"type": "linklist",
+			"name": "Lisklist",
+			"settings": [
+				{
+					"type": "link_list",
+					"id": "link_list",
+					"label": "Linklist"
+				}
+			]
+		},
+		{
+			"type": "image",
+			"name": "Image",
+			"settings": [
+				{
+					"type": "image_picker",
+					"id": "image",
+					"label": "Image"
+				}
+			]
+		}
+  ]
+}
+{% endschema %}

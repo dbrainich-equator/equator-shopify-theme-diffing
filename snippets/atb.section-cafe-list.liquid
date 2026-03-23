@@ -1,0 +1,282 @@
+{% comment %}
+ATB-SCHEMA{
+  "name": "Cafe list",
+  "id": "section-cafe-list",
+  "banner": "",
+  "icon": "",
+  "tags": "",
+  "description": "",
+  "class": "",
+  "settings": [
+    {
+      "type": "text",
+      "id": "section_id",
+      "label": "Section ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": ""
+    },
+    {
+      "type": "text",
+      "id": "atb_section_heading",
+      "label": "Heading",
+      "info": ""
+    },
+    {
+      "type": "checkbox",
+      "id": "atb_show_locations_quantity",
+      "label": "Show locations quantity",
+      "default": true,
+      "info": ""
+    },
+    {
+      "type": "checkbox",
+      "id": "atb_add_top_spacing",
+      "label": "Add top spacing",
+      "default": true,
+      "info": ""
+    },
+    {
+      "type": "checkbox",
+      "id": "atb_add_bottom_spacing",
+      "label": "Add bottom spacing",
+      "default": true,
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "blocks",
+      "label": "Block ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": "",
+      "repeatable": "Cafe"
+    },
+    {
+      "type": "image_picker",
+      "id": "block_image",
+      "label": "Image",
+      "repeatable": "Cafe",
+      "info": ""
+    },
+    {
+      "type": "image_picker",
+      "id": "block_image_hover",
+      "label": "Hover image",
+      "repeatable": "Cafe",
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "block_heading",
+      "label": "Title",
+      "repeatable": "Cafe",
+      "info": ""
+    },
+    {
+      "type": "wysiwyg",
+      "id": "block_address",
+      "label": "Address",
+      "repeatable": "Cafe",
+      "info": ""
+    },
+    {
+      "type": "wysiwyg",
+      "id": "block_open_hours",
+      "label": "Cafe open hours",
+      "default": "<p>Mon - Tues <strong>7.5am-4.5pm</strong></p><p>Wed - Sun <strong>7.5am-4.5pm</strong></p>",
+      "repeatable": "Cafe",
+      "info": ""
+    },
+    {
+      "type": "wysiwyg",
+      "id": "block_working_days",
+      "label": "Working day - time",
+      "info": "Use this format: Mon | 6am-7pm or Mon | closed",
+      "default": "<p>Mon | 7.5am-3pm</p><p>Tue | 7.5am-3pm</p><p>Wed| 7.5am-3pm</p><p>Thu | 7.5am-3pm</p><p>Fri | 7.5am-3pm </p><p>Sat | 7.5am-4.5pm</p><p>Sun | 7.5am-4.5pm</p>",
+      "repeatable": "Cafe"
+    },
+    {
+      "type": "text",
+      "id": "block_btn_text",
+      "label": "Button text",
+      "default": "order ahead",
+      "repeatable": "Cafe",
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "block_btn_url",
+      "label": "Button URL",
+      "repeatable": "Cafe",
+      "info": ""
+    }
+  ],
+  "warnings": [
+    "repeating image fields may not be properly handled"
+  ]
+}ATB-SCHEMA
+{% endcomment %}
+
+
+{%- include 'atb-render' field:'section_id' -%}
+{%- assign section_id = val -%}
+{%- include 'atb-render' field:'atb_section_heading' -%}
+{%- assign atb_section_heading = val -%}
+{%- include 'atb-render' field:'atb_show_locations_quantity' -%}
+{%- assign atb_show_locations_quantity = val -%}
+{%- include 'atb-render' field:'atb_add_top_spacing' -%}
+{%- assign atb_add_top_spacing = val -%}
+{%- include 'atb-render' field:'atb_add_bottom_spacing' -%}
+{%- assign atb_add_bottom_spacing = val -%}
+{%- include 'atb-render' field:'blocks' -%}
+{%- assign blocks = val -%}
+{%- include 'atb-render' field:'block_image' -%}
+{%- assign block_image = val -%}
+{%- include 'atb-render' field:'block_image_hover' -%}
+{%- assign block_image_hover = val -%}
+{%- include 'atb-render' field:'block_heading' -%}
+{%- assign block_heading = val -%}
+{%- include 'atb-render' field:'block_address' -%}
+{%- assign block_address = val -%}
+{%- include 'atb-render' field:'block_open_hours' -%}
+{%- assign block_open_hours = val -%}
+{%- include 'atb-render' field:'block_working_days' -%}
+{%- assign block_working_days = val -%}
+{%- include 'atb-render' field:'block_btn_text' -%}
+{%- assign block_btn_text = val -%}
+{%- include 'atb-render' field:'block_btn_url' -%}
+{%- assign block_btn_url = val -%}
+{%- if atb_show_locations_quantity == blank -%}
+{%- assign atb_show_locations_quantity = false -%}
+{%- else -%}
+{%- assign atb_show_locations_quantity = true -%}
+{%- endif -%}
+{%- if atb_add_top_spacing == blank -%}
+{%- assign atb_add_top_spacing = false -%}
+{%- else -%}
+{%- assign atb_add_top_spacing = true -%}
+{%- endif -%}
+{%- if atb_add_bottom_spacing == blank -%}
+{%- assign atb_add_bottom_spacing = false -%}
+{%- else -%}
+{%- assign atb_add_bottom_spacing = true -%}
+{%- endif -%}
+{%- assign no_image = images['no_image_comparison'] -%}
+
+<section id="shopify-section-{{section_id}}" class="shopify-section ">
+{%- assign section_heading = atb_section_heading -%}
+{%- assign show_locations_quantity = atb_show_locations_quantity -%}
+{%- assign add_top_spacing = atb_add_top_spacing -%}
+{%- assign add_bottom_spacing = atb_add_bottom_spacing -%}
+{%- assign spacing_classes = ''-%}
+
+{%- if add_top_spacing -%}
+  {%- assign spacing_classes = spacing_classes | append: 'cafe-list--top-spacing '-%}
+{%- endif -%}
+{%- if add_bottom_spacing -%}
+  {%- assign spacing_classes = spacing_classes | append: ' cafe-list--bottom-spacing'-%}
+{%- endif -%}
+
+{%- if blocks.size > 0 -%}
+  <section id="section-{{ section_heading | handleize }}" class="cafe-list {{ spacing_classes }}" data-section-id="{{ section_id }}" data-section-type="faq">
+    <div class="cafe-list__inner">
+      {%- if section_heading != blank -%}
+        <h2 class="h2 cafe-list__heading">{{ section_heading }}</h2>
+      {%- endif -%}
+      {%- if show_locations_quantity -%}
+        <div class="cafe-list__quantity">{{ blocks.size }} {{ blocks.size | pluralize: 'location', 'locations' }}</div>
+      {%- endif -%}
+      
+      <ul class="cafe-list__list unstyled">
+        {%- for block0 in blocks -%}
+{%- assign my_image_key1 = block_image_hover[forloop.index0]| split: '/files/' | last -%}
+{%- assign my_image1 = images[my_image_key1] -%}
+{%- assign my_image_key0 = block_image[forloop.index0]| split: '/files/' | last -%}
+{%- assign my_image0 = images[my_image_key0] -%}
+          {%- assign image = my_image0 -%}
+          {%- assign image_hover = my_image1 -%}
+          {%- assign title = block_heading[forloop.index0] -%}
+          {%- assign address = block_address[forloop.index0] | newline_to_br -%}
+          {%- assign open_hours = block_open_hours[forloop.index0] -%}
+          {%- assign working_days = block_working_days[forloop.index0] -%}
+          {%- assign btn_text = block_btn_text[forloop.index0] -%}
+          {%- assign btn_url = block_btn_url[forloop.index0] -%}
+  
+          {%- if image != blank or title != blank or address != blank -%}
+            <li class="cafe-item" id="{{ title | handleize }}">
+              {%- if image != blank -%}
+                <div class="cafe-item__image-wrapper {% if image_hover != blank %}cafe-item__image-alt{% endif %}">
+                  <div class="cafe-item__image image_bg lazyload"
+                       aria-label="{{ image.alt | default: name }}"
+                       data-aos="img-in"
+                       data-aos-duration="800"
+                       data-aos-easing="ease-out-quart"
+                       data-bgset="{% render 'bgset', image: image %}">&nbsp;</div>
+  
+                  {%- if image_hover != blank -%}
+                    <div class="cafe-item__image image_bg cafe-item__image-hover lazyload"
+                         aria-label="{{ image_hover.alt | default: name }}"
+                         data-bgset="{% render 'bgset', image: image_hover %}">&nbsp;</div>
+                  {%- endif -%}
+                  {%- if btn_url != blank -%}
+                    <a href="{{ btn_url }}" class="btn btn--primary btn--full no-hover cafe-item__btn" target="_blank">
+                      {{ btn_text }}
+                    </a>
+                  {%- endif -%}
+                </div>
+              {%- endif -%}
+              
+              <div class="cafe-item__content" data-aos="hero">
+                <div class="cafe-item__info">
+                  {%- if title != blank -%}
+                    <h3 class="h3 cafe-item__title">{{ title }}</h3>
+                  {%- endif -%}
+                  {%- if address != blank -%}
+                    <address class="cafe-item__address">{{ address }}</address>
+                  {%- endif -%}
+                </div>
+  
+                {%- if working_days != blank and open_hours != blanks -%}
+                  <div class="cafe-item__hours" id="accordion-{{ section_id }}-{{ forloop.index }}" data-accordion>
+                    <div class="cafe-item__hours-current" data-focus-element tabindex="0" data-accordion-toggle>
+                      {%- assign current_day = 'now' | date: '%a' -%}
+                      {%- assign working_days_arr = working_days | remove: '<p>' | split: '</p>'-%}
+      
+                      {%- for working_day in working_days_arr -%}
+                        {% assign working_day_time = working_day | split: ' |' %}
+                        {% assign day = working_day_time[0] %}
+                        {% assign times = working_day_time[1] %}
+                        {% assign times_handleize = times | handleize %}
+       
+                        {%- if day == current_day -%}
+                          {%- if times_handleize contains 'closed' -%}
+                            <span>Closed today</span>
+                          {% else %}
+                            <span class="open-hours"><span>Open today</span> {{ times }}</span>
+                          {%- endif -%}
+                       
+                        {%- endif -%}
+                      {%- endfor -%}
+      
+                      {%- render 'icon-dropdown' -%}
+                    </div>
+    
+                    <div class="cafe-item__hours-body" data-accordion-body>
+                      {{ open_hours }}
+                    </div>
+                  </div>
+                {%- endif -%}
+              </div>
+              
+            </li>
+          {%- endif -%}
+        {%- endfor -%}
+      </ul>
+    </div>
+  </section>
+{%- endif -%}
+
+
+
+
+
+</section>

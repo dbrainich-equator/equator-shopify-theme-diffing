@@ -1,0 +1,787 @@
+<script>
+  // Function to fetch the current cart and update the message
+  function updateShippingMessage() {
+    console.log('📦📦📦 Updating shipping message');
+
+    fetch('/cart.js')
+      .then((response) => response.json())
+      .then((cart) => {
+        // log cart total price
+        console.log('📦📦📦 Cart total price:', cart.total_price);
+        const threshold = 4500;
+        const cartTotal = cart.total_price;
+
+        const difference = threshold - cartTotal;
+        const messageElement = document.getElementById('free-shipping-tracker-content');
+        const progressPercentage = Math.min((cartTotal / threshold) * 100, 100);
+        console.log('📦📦📦 Progress percentage:', progressPercentage);
+
+        // Update progress bar width and optional text
+        const progressBar = document.getElementById('free-shipping-progress-bar');
+        progressBar.style.width = `${progressPercentage}%`;
+
+        if (difference > 0) {
+          messageElement.innerHTML = `📦 spend $${(difference / 100).toFixed(2)} more for free shipping`;
+        } else {
+          messageElement.innerHTML = '✅ your order qualifies for free shipping';
+        }
+      })
+      .catch((error) => console.error('Error fetching cart:', error));
+  }
+
+  // Example of triggering the update, e.g., after an item is added to the cart
+  // For real scenarios, bind this to cart update events or actions
+  document.addEventListener('DOMContentLoaded', () => {
+    // Initial check in case the cart changes while on the page
+    console.log('📦📦📦 DOM loaded');
+    updateShippingMessage();
+    // check if the add to cart form was submitted
+    // Listen for clicks on "Add to Cart" buttons
+    const addToCartButtons = document.querySelectorAll('[data-add-to-cart], .add-to-cart-button');
+    addToCartButtons.forEach((button) => {
+      button.addEventListener('click', () => {
+        setTimeout(() => {
+          console.log('📦 Cart likely updated');
+          updateShippingMessage();
+        }, 1000); // Delay to allow AJAX call to complete
+      });
+    });
+
+    // event delegation
+    // Use event delegation for dynamic elements like the remove button in the slide-out cart
+    document.addEventListener('click', (event) => {
+      // Check if the clicked element matches or is inside a matching element
+      const removeButton = event.target.closest('.rebuy-cart__flyout-item-remove');
+      const quantityButton = event.target.closest('.rebuy-cart__flyout-item-quantity-widget-button');
+      if (removeButton || quantityButton) {
+        console.log('📦 Remove or quantity button clicked');
+        // Wait a bit for the cart to update after removal
+        setTimeout(updateShippingMessage, 1000); // Adjust timeout as needed
+      }
+    });
+  });
+</script>
+
+<!-- /snippets/product-form.liquid -->
+{{ 'cecom.css' | asset_url | stylesheet_tag }}
+{%- assign current_variant = product.selected_or_first_available_variant -%}
+{%- assign unique = unique | default: '' -%}
+{%- assign buy_now_button = block.settings.show_buy_now_button -%}
+
+{% comment %}
+  This is for sections/product and sections/index-product
+{% endcomment %}
+{%- assign buybutton_setting = block.settings.show_payment_button -%}
+{% comment %}
+  This is for templates/ajax-quick-add
+{% endcomment %}
+{%- if buybutton_setting == null -%}
+  {% assign buybutton_setting = settings.quickview_buybutton_enable -%}
+{%- endif -%}
+{% comment %}
+  Override buy button setting if there are selling plan groups
+{% endcomment %}
+
+{%- comment -%}
+  Size chart
+{%- endcomment -%}
+{%- assign show_size_chart = false -%}
+{%- assign tags_string = product.tags | join: ',' -%}
+{%- assign size_separator = '_size_' -%}
+{%- assign specific_pages = '' -%}
+{%- assign show_size_link_outside = false -%}
+
+{%- if block.settings.info_page != blank -%}
+  {%- assign size_translation = 'general.size_chart.size' | t -%}
+
+  {%- assign info_page = pages[block.settings.info_page] -%}
+{%- endif -%}
+
+{%- if tags_string contains size_separator -%}
+  {%- for tag in product.tags -%}
+    {%- if tag contains size_separator -%}
+      {%- assign page_handle = tag | split: size_separator | last | split: ',' | first -%}
+      {%- assign specific_pages = specific_pages | append: page_handle | append: ',' -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endif -%}
+
+{%- if block.settings.info_page != blank or specific_pages != '' -%}
+  {%- assign show_size_chart = true -%}
+  {%- assign specific_pages_arr = specific_pages | split: ',' -%}
+
+  {%- capture size_chart -%}
+    <a href="{{ info_page.url }}" data-product-popup="size-{{ section.id }}" {% if product.has_only_default_variant %} class="size-popup-link" {% endif %}>
+
+      {%- if pages[specific_pages_arr[0]].title != blank -%}
+        {{ pages[specific_pages_arr[0]].title }}
+      {%- else -%}
+        {{ info_page.title }}
+      {%- endif -%}
+    </a>
+  {%- endcapture -%}
+
+  {%- capture size_chart_modal -%}
+    <div class="product-modal" id="size-{{ section.id }}" aria-hidden="true" data-product-modal>
+      <div class="product-modal__inner" role="dialog" aria-modal="true">
+        <div class="product-modal__overlay" data-product-popup="size-{{ section.id }}"></div>
+
+        <div class="product-modal__content">
+          <button type="button" class="product-modal__close" data-product-popup="size-{{ section.id }}" aria-label="{{ 'general.accessibility.close' | t }}">
+            {% render 'icon-close' %}
+          </button>
+
+          <div class="rte product-tabs" data-tabs-holder>
+            {%- liquid
+              assign tabs_navigation = ''
+              assign tabs = ''
+              assign has_current = false
+              assign number_tabs = 0
+            -%}
+
+            {%- for page_handle in specific_pages_arr -%}
+              {%- assign page_size_chart = pages[page_handle] -%}
+
+              {%- if page_size_chart.title != blank -%}
+                {%- capture tabs_navigation -%}
+                  {{ tabs_navigation }}
+
+                  <li class="tab-link tab-link-{{ forloop.index0 }}" data-focus-element data-tab="{{ forloop.index0 }}" tabindex="0">{{ page_size_chart.title }}</li>
+                {%- endcapture -%}
+
+                {%- capture tabs -%}
+                  {{ tabs }}
+
+                  <div class="tab-content tab-content-{{ forloop.index0 }}{% unless has_current %} current{% endunless %}">
+                    {{ page_size_chart.content }}
+                  </div>
+                {%- endcapture -%}
+
+                {%- assign has_current = true -%}
+              {%- endif -%}
+            {%- endfor -%}
+
+            {%- if info_page -%}
+              {% assign number_tabs = specific_pages_arr.size %}
+
+              {%- capture tabs_navigation -%}
+                {{ tabs_navigation }}
+
+                <li class="tab-link tab-link-{{ number_tabs }}" data-focus-element data-tab="{{ number_tabs }}" data-lock-scroll tabindex="0">{{ info_page.title }}
+                </li>
+              {%- endcapture -%}
+
+              {%- capture tabs -%}
+                {{ tabs }}
+
+                <div class="tab-content tab-content-{{ number_tabs }}{% unless has_current %} current{% endunless %}">
+                  {{ info_page.content }}
+                </div>
+              {%- endcapture -%}
+
+              {%- assign has_current = true -%}
+            {%- endif -%}
+
+            {%- if specific_pages_arr.size > 1 -%}
+              <div class="tabs__head product-tabs__head">
+                <ul class="tabs product-tabs-title" data-scrollbar data-scrollbar-slider>
+                  {{ tabs_navigation }}
+                </ul>
+
+                <button type="button" class="tabs__arrow tabs__arrow--prev tabs-collections__arrow tabs-collections__arrow--prev is-hidden" data-scrollbar-arrow-prev>
+                  <span class="visually-hidden">{{ 'products.general.see_all' | t }}</span>
+                </button>
+
+                <button type="button" class="tabs__arrow tabs__arrow--next tabs-collections__arrow tabs-collections__arrow--next is-hidden" data-scrollbar-arrow-next>
+                  <span class="visually-hidden">{{ 'products.general.see_all' | t }}</span>
+                </button>
+              </div>
+            {%- endif -%}
+
+            {%- if tabs != '' -%}
+              {{ tabs }}
+            {%- endif -%}
+          </div>
+        </div>
+      </div>
+    </div>
+  {%- endcapture -%}
+{%- endif -%}
+
+{% form 'product', product, data-productid: product.id, class: 'product-form', data-product-form: '' %}
+  {% comment %} The input with name="id" data-productid="{{ product.id }}" submits to cart {% endcomment %}
+  <input type="hidden" name="id" data-productid="{{ product.id }}" value="{{ current_variant.id }}">
+
+  {% unless block.settings.show_quantity %}
+    <input type="hidden" name="quantity" value="1">
+  {% endunless %}
+
+  {% comment %}
+        Shop pay split payment terms
+    <div class="shop-pay-terms">{{ form | payment_terms }}</div>
+  {% endcomment %}
+
+  {%- assign quantity_bottom_show = true -%}
+  {%- capture quantity_selector -%}
+    <div class="quantity-selector" data-quantity-holder>
+      <label for="product-quantity-buttons-{{ section.id }}" class="label-hidden">{{ 'products.product.quantity' | t }}</label>
+
+      <button type="button" class="quantity__minus" data-quantity-minus data-quantity-button tabindex="0"
+      title="{{ 'cart.general.decrease_quantity_label' | t }} - {{ product.title | strip_html -}}">-</button>
+
+      <input id="product-quantity-buttons-{{ section.id }}" data-popout-input type="number" class="quantity__input" value="1" min="1" aria-label="quantity" autocomplete="off" name="quantity" data-quantity-field title="{{- 'cart.general.quantity_field_label' | t }} - {{ product.title | strip_html -}}" pattern="[0-9]*" />
+
+      <button type="button" class="quantity__plus" data-quantity-plus data-quantity-button tabindex="0" title="
+        {{- 'cart.general.increase_quantity_label' | t }} - {{ product.title | strip_html -}}">+</button>
+    </div>
+  {%- endcapture -%}
+
+  {%- capture form_fields -%}
+    {% if product.variants.size > 1 %}
+      {%- assign selects_counter = 0 -%}
+      <div class="product__selectors">
+        {% for option in product.options_with_values %}
+          {%- assign option_name_handle_separator = option.name | handle | prepend: ',' | append: ',' -%}
+
+          {%- if settings.color_swatches -%}
+            {% comment %} Determine if current option matches swatch handle translations {% endcomment %}
+            {%- assign is_swatch_option = false -%}
+            {%- assign swatch_translation = 'general.swatches.color' | t -%}
+            {%- assign translation_string = swatch_translation | remove: '  ' | replace: ', ', ',' | replace: ' ,', ',' | replace: ',', '____' | handle | replace: '____', ',' | append: ',' | prepend: ',' -%}
+
+            {%- if translation_string contains option_name_handle_separator -%}
+              {%- assign is_swatch_option = true -%}
+            {%- endif -%}
+          {%- endif -%}
+
+          {%- assign is_size_option = false -%}
+          {%- if show_size_chart and is_size_option == false -%}
+            {% comment %} Determine if current option matches size handle translations {% endcomment %}
+            {%- assign size_translation = 'general.swatches.size' | t -%}
+            {%- assign translation_string = size_translation | remove: '  ' | replace: ', ', ',' | replace: ' ,', ',' | replace: ',', '____' | handle | replace: '____', ',' | append: ',' | prepend: ',' -%}
+
+            {%- if translation_string contains option_name_handle_separator -%}
+            {%- assign is_size_option = true -%}
+            {%- assign show_size_link_outside = true -%}
+            {%- endif -%}
+          {%- endif -%}
+
+          <div class="selector-wrapper{% if settings.variant_lines or is_swatch_option %} selector-wrapper--fullwidth{% endif %}" data-select-position="{{ option.position }}">
+          {% comment %} custom button text splitter {% endcomment %}
+
+            {%- if settings.variant_lines or is_swatch_option or option.name == "Size" and product.tags contains 'pdp_size_button' -%}
+
+              {% assign current_value = current_variant.options[forloop.index0] %}
+
+                <fieldset class="radio__fieldset cecom-fieldset">
+                  <div class="cecom-padding">
+                  <legend class="radio__legend {% if is_size_option %} radio__legend--flex {% endif %}">
+                    <span class="radio__legend__label cecom-legend cecom-bold">{{ option.name | escape_once }}</span>
+
+                    {%- if is_size_option -%}
+                      {% if block.settings.show_labels %}
+                        <div class="radio__legend__dot">&nbsp;</div>
+                      {% endif %}
+
+                      {{ size_chart }}
+                    {%- endif -%}
+                  </legend>
+                </div>
+                  <div class="cecom-radio-button-wrapper">
+                    {% for value in option.values %}
+                      {% capture input_id %}{{product.id}}-{{ option.name | escape_once }}-{{ value | escape_once }}{% endcapture %}
+
+                      {%- if is_swatch_option -%}
+                        <span class="swatch__button" data-tooltip="{{ value | escape_once | capitalize }}">
+                          <input type="radio"
+                              data-single-option-selector
+                              data-index="option{{ option.position }}"
+                              name="options[{{ option.name | escape_once }}]"
+                              value="{{ value | escape_once }}"
+                              id="{{ input_id }}"
+                              {% if value == current_value %}checked{% endif %}>
+                          <label for="{{ input_id }}" data-swatch="{{ value | escape_once }}">
+                            <span class="visually-hidden">{{ value | escape_once }}</span>
+                          </label>
+                        </span>
+
+                      {%- else -%}
+
+                        <span class="radio__button cecom-center-no-pad">
+                          <input
+                            type="radio"
+                            data-single-option-selector
+                            data-index="option{{ option.position }}"
+                            name="options[{{ option.name | escape_once }}]"
+                            value="{{ value | escape_once }}" id="{{ input_id }}"
+                            {% if value == current_value %}checked{% endif %}>
+                            {% comment %} custom button text splitter {% endcomment %}
+                            {% assign value_parts = value | split: ' / ' %}
+                            {% assign size_text = value_parts[0] %}
+                            {% if value_parts[1] %}
+                              {% assign discount_text = value_parts[1] %}
+                            {% else %}
+                              {% assign discount_text = "cecom-special" %}
+                            {% endif %}
+
+                            <div class="cecom-discount-text {{ discount_text }}">
+                              {{ discount_text | downcase | escape_once }}
+                            </div>
+
+                            <label for="{{ input_id }}" class="cecom-size-selector">
+                              <div class="radio__legend__label cecom-legend cecom-bold">{{ size_text | escape_once }}</div>
+                            </label>
+                            {% assign is_type_blend = false %}
+                            {% if size_text == "2lb" %}
+                              {% assign is_2lb_size = true %}
+                            {% else %}
+                              {% assign is_2lb_size = false %}
+                            {% endif %}
+
+                            {% for tag in product.tags %}
+                              {% if tag == 'type_blend' %}
+                                {% assign is_type_blend = true %}
+                              {% endif %}
+                            {% endfor %}
+
+                            {% if is_type_blend and is_2lb_size %}
+                              <div class="cecom-most-popular" style="text-decoration: underline;">most popular</div>
+                            {% endif %}
+
+                           {% if size_text == "12oz" %}
+                              {% assign is_12oz_size = true %}
+                            {% else %}
+                              {% assign is_12oz_size = false %}
+                            {% endif %}
+
+                             {% for tag in product.tags %}
+                              {% if tag == '12oz_most_popular' %}
+                                {% assign is_12oz_most_popular = true %}
+                              {% endif %}
+                            {% endfor %}
+
+                            {% if is_12oz_most_popular and is_12oz_size %}
+                              <div class="cecom-most-popular" style="text-decoration: underline;">most popular</div>
+                            {% endif %}
+
+                            {% for tag in product.tags %}
+                              {% if tag == '2lb_most_popular' %}
+                                {% assign is_2lb_most_popular = true %}
+                              {% endif %}
+                            {% endfor %}
+
+                            {% if is_2lb_most_popular and is_2lb_size %}
+                              <div class="cecom-most-popular" style="text-decoration: underline;">most popular</div>
+                            {% endif %}
+
+                        </span>
+                      {%- endif -%}
+
+                    {% endfor %}
+                </div>
+                </fieldset>
+
+            {%- else -%}
+              {%- assign selects_counter = selects_counter | plus: 1 -%}
+              <div class="select__fieldset">
+                {% capture input_id %}{{product.id}}-option-{{ option.position }}{% endcapture %}
+
+                <div class="select-popout" data-popout data-popout-prevent="true">
+                  <button type="button" class="select-popout__toggle" aria-expanded="false" aria-controls="{{ unique }}-select-{{ option.name | handle }}" aria-labelledby="{{ unique }}-select-{{ option.name | handle }}-label" data-popout-toggle>
+                    <span class="radio__legend">
+                      <span class="radio__legend__label" id="{{ unique }}-select-{{ option.name | handle }}-label">{{ option.name | escape_once }}</span>
+                    </span>
+                    <span class="select-popout__toggle-value">
+                      {{ option.selected_value }}
+                    </span>
+                  </button>
+
+                  <ul id="{{ unique }}-select-{{ option.name | handle }}" class="select-popout__list" data-popout-list>
+                    {% for value in option.values %}
+                      <li class="select-popout__item {% if option.selected_value == value %}select-popout__item--current{% endif %}">
+                        <a class="select-popout__option" href="#" {% if option.selected_value == value %}aria-current="true"{% endif %} data-value="{{ value | escape_once }}" data-popout-option>
+                          <span>
+                            {{ value | escape_once }}
+                          </span>
+                        </a>
+                      </li>
+                    {%- endfor -%}
+                  </ul>
+                  <input type="hidden" name="options[{{ option.name | escape_once }}]" id="{{ input_id }}" value="{{ option.selected_value }}" data-popout-input data-single-option-selector data-index="option{{ option.position }}"/>
+                </div>
+              </div>
+            {%- endif -%}
+          </div>
+        {% endfor %}
+      </div>
+    {% endif %}
+  {%- endcapture -%}
+
+  {%- unless show_size_link_outside -%}
+    {{ size_chart }}
+  {%- endunless -%}
+
+  {{ form_fields }}
+
+  {{ size_chart_modal }}
+  <noscript>
+    <select
+      name="id"
+      data-productid="{{ product.id }}"
+      class="product__form__select product__form__select--hidden no-js"
+      aria-label="{{ product.options_with_values | map: 'name' | uniq | join: ', ' }}"
+    >
+      {% for variant in product.variants %}
+        <option
+          {% if variant == current_variant %}
+            selected="selected"
+          {% endif %}
+          {% unless variant.available %}
+            disabled="disabled"
+          {% endunless %}
+          value="{{ variant.id }}"
+        >
+          {{ variant.title }}
+        </option>
+      {% endfor %}
+    </select>
+  </noscript>
+
+  {%- if product.selling_plan_groups.size > 0 and block.settings.subscriptions_enable_selectors -%}
+    {% comment %} Delete the following line to block the theme from updating subscription prices  {% endcomment %}
+    {% render 'subscription-form',
+      product: product,
+      current_variant: current_variant,
+      uniq: uniq,
+      subscriptions_text: block.settings.subscriptions_text
+    %}
+    <span data-subscription-watch-price></span>
+    <span data-price-off-amount class="hidden"></span>
+    <span data-price-off class="hidden"></span>
+  {%- else -%}
+    <div class="product__subs__group product__subs">
+      <label class="product__subs__option">
+        <input
+          type="radio"
+          name="selling-plan-group"
+          value=""
+          data-toggles-group
+          checked
+        >
+        <span>{{ 'products.product.one_time_purchase' | t }}</span>
+
+        <div class="product__price__wrap">
+          <div class="product__price" data-price-wrapper>
+            {% if product.compare_at_price_max > product.price %}
+              <span
+                class="visually-hidden"
+                data-compare-text
+              >
+                {{- 'products.product.regular_price' | t -}}
+              </span>
+              <s class="product__price--strike" data-compare-price>
+                {% if current_variant.compare_at_price > current_variant.price %}
+                  {{ current_variant.compare_at_price | money }}
+                {% endif %}
+              </s>
+            {% endif %}
+
+            <span
+              data-product-price
+              {% if current_variant.compare_at_price > current_variant.price %}
+                class="product__price--sale"
+              {% endif %}
+            >
+              {%- if current_variant.price == 0 -%}
+                {{ 'general.money.free' | t }}
+              {%- else -%}
+                {{ current_variant.price | money }}
+              {%- endif -%}
+            </span>
+
+            {% liquid
+              assign units = product.variants | map: 'unit_price'
+              if units[0]
+                assign has_units = true
+              else
+                assign has_units = false
+              endif
+            %}
+            {% if has_units %}
+              {% capture show_units %}
+                {%- unless current_variant.unit_price -%}style="display: none;"{%- endunless -%}
+              {% endcapture %}
+              {% capture unit_price_separator %}
+                <span aria-hidden="true">/</span><span
+                class="visually-hidden">{{ 'general.accessibility.unit_price_separator' | t }}&nbsp;</span>
+              {% endcapture %}
+              {% capture unit_price_base_unit %}
+                <span>
+              {% if current_variant.unit_price_measurement %}
+                {% if current_variant.unit_price_measurement.reference_value != 1 %}
+                  {{ current_variant.unit_price_measurement.reference_value }}
+                {%- endif -%}
+                {{ current_variant.unit_price_measurement.reference_unit }}
+              {% endif %}
+            </span>
+              {% endcapture %}
+              <div class="product__price__meta">
+                <span data-product-unit {{ show_units }} class="product__price--unit">
+                  <span
+                    class="visually-hidden visually-hidden--inline"
+                  >
+                    {{- 'products.product.unit_price_label' | t -}}
+                  </span>
+                  <span
+                    data-product-unit-price
+                    id="unit-price-{{ section.id }}"
+                  >
+                    {{- current_variant.unit_price | money -}}
+                  </span>
+                  {{ unit_price_separator }}
+                  <span
+                    data-product-base
+                    id="unit-price-base-{{ section.id }}"
+                  >
+                    {{- unit_price_base_unit -}}
+                  </span>
+                </span>
+                <span data-price-each class="product__price--unit hide">
+                  {{ 'products.product.each' | t }}
+                  <span data-price-each-amount></span>
+                </span>
+              </div>
+            {% endif %}
+          </div>
+          <span data-price-off class="product__price--off hide">
+            {{ 'products.product.subscription' | t }}
+            <em>•</em>
+            {{ 'products.product.save' | t }}
+            <span data-price-off-amount></span>
+          </span>
+        </div>
+      </label>
+    </div>
+  {%- endif -%}
+
+  <div class="product__submit-wrapper">
+    {%- if quantity_bottom_show and block.settings.show_quantity -%}
+      {{ quantity_selector }}
+    {%- endif -%}
+
+    <div
+      class="product__submit{% if buybutton_setting %} product__submit--spb{% endif %}"
+      data-product-id="{{ product.id }}"
+    >
+      <div class="product__submit__buttons">
+        <div class="product__submit__item  {% if buy_now_button %}product__submit__item--half{% endif %}">
+          {%- if buy_now_button and product.available -%}
+            <input type="hidden" name="return_to" value="/checkout/">
+            <button
+              type="submit"
+              class="btn btn--secondary product__submit__buy-now"
+              data-buy-now
+              {% unless current_variant.available %}
+                disabled="disabled"
+              {% endunless %}
+            >
+              {{ 'products.product.buy_now' | t }}
+            </button>
+          {%- endif -%}
+
+          <button
+            type="submit"
+            name="add"
+            class="btn btn--primary product__submit__add {% unless buy_now_button %}btn--full{% endunless %}"
+            data-add-to-cart
+            data-focus-element
+            {% unless current_variant.available %}
+              disabled="disabled"
+            {% endunless %}
+          >
+            <span data-add-to-cart-text>
+              {%- if current_variant.available and product.tags contains '_preorder' -%}
+                {{ 'products.product.pre_order' | t }}
+              {%- elsif current_variant.available -%}
+                {{ 'products.product.add_to_cart' | t }}
+              {%- else -%}
+                {{ 'products.product.sold_out' | t }}
+              {%- endif -%}
+            </span>
+
+            <svg height="18" width="18" class="svg-loader">
+              <circle r="7" cx="9" cy="9" />
+              <circle stroke-dasharray="87.96459430051421 87.96459430051421" r="7" cx="9" cy="9" />
+            </svg>
+          </button>
+        </div>
+
+        {% if buybutton_setting %}
+          <div class="product__submit__item">
+            {{ form | payment_button }}
+          </div>
+        {% endif %}
+      </div>
+
+      <div data-cart-errors-container class="product__form__errors"></div>
+
+      <script data-cart-popover-template type="text/x-template">
+        <a href="#" class="close">{% render 'icon-close-thin' %}</a>
+        <div class="product__add__notification">
+          <div class="product__add__success">
+            <div class="product__add__success__image">
+              <div class="product__add__success__image-bg"
+                   style="background-image: url('{% raw %}{{ it.product_image }}{% endraw %}');">
+              </div>
+            </div>
+            <div class="product__add__success__content">
+              <h6>{{ 'products.product.added' | t }}</h6>
+              {% raw %}
+                <h3 class="product__title">{{ it.item_count }} {{ it.product_title }}</h3>
+                {{@if(it.variant)}}
+                <p class="product__variant">{{ it.variant }}</p>
+                {{/if}}
+                <p class="product__price">{{ it.price_formatted  | safe }}</p>
+                {{@if(it.unit_price)}}
+                {{ it.unit_price  | safe }}
+                {{/if}}
+              {% endraw %}
+              <div class="buttons-wrap">
+                <form action="{{ routes.cart_url }}" method="post" novalidate>
+                  <button type="submit" name="checkout"class="btn btn--primary">{{ "cart_popover.checkout" | t }}</button>
+                </form>
+                <a href="{{ routes.cart_url }}" class="btn btn--outline">{{ "cart_popover.view_cart" | t }}</a>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </script>
+
+      {% comment %} Sticky Add To Cart Element {% endcomment %}
+      <div class="btn btn--primary sticky-add-to-cart-mobile" id="sticky-atc">
+        <div class="clickable-overlay"></div>
+        <button
+          type="submit"
+          name="add"
+          class="btn btn--primary sticky-add-to-cart-mobile"
+          id="sticky-atc-button"
+          data-add-to-cart
+          data-focus-element
+          {% unless current_variant.available %}
+            disabled="disabled"
+          {% endunless %}
+        >
+          <span data-add-to-cart-text>
+            {%- if current_variant.available and product.tags contains '_preorder' -%}
+              {{ 'products.product.pre_order' | t }}
+            {%- elsif current_variant.available -%}
+              {{ 'products.product.add_to_cart' | t }}
+            {%- else -%}
+              {{ 'products.product.sold_out' | t }}
+            {%- endif -%}
+          </span>
+
+          <svg height="18" width="18" class="svg-loader">
+            <circle r="7" cx="9" cy="9" />
+            <circle stroke-dasharray="87.96459430051421 87.96459430051421" r="7" cx="9" cy="9" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="free-shipping-tracker-outer-wrapper">
+    <div id="free-shipping-tracker-content"></div>
+    <div
+      id="free-shipping-progress-container"
+      style="background-color: #f5f5f5; border-radius: 4px; height: 5px; width: 100%;"
+    >
+      <div
+        id="free-shipping-progress-bar"
+        style="background-color: #ed1c24; height: 100%; width: 0%; border-radius: 4px;"
+      >
+        <!-- Optionally, add text inside the progress bar or elsewhere to display the percentage -->
+        &nbsp;
+      </div>
+    </div>
+  </div>
+{% endform %}
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    console.log('DOM loaded');
+
+    const button = document.querySelector('#sticky-atc-button');
+    const div = document.querySelector('#sticky-atc');
+    const overlay = document.querySelector('.clickable-overlay');
+
+    div.style.height = `${button.offsetHeight}px`;
+    overlay.style.height = `${button.offsetHeight}px`;
+
+    // Listen for window resize events to adjust overlay height
+    window.addEventListener('resize', function () {
+      overlay.style.height = `${button.offsetHeight}px`;
+    });
+  });
+</script>
+
+{%- if product.selling_plan_groups.size > 0 and block.settings.subscriptions_enable_selectors -%}
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const subscription = document.querySelector('[data-purchase-type]');
+      const oneTime = document.querySelector('.input-one-time-purchase');
+  
+      // Function to wait for the consentText element to be present
+      function waitForConsentText(callback) {
+        const observer = new MutationObserver((mutations, obs) => {
+          const consentText = document.querySelector('buyer-consent');
+          if (consentText) {
+            callback(consentText);
+            obs.disconnect(); // Stop observing once the element is found
+          }
+        });
+  
+        observer.observe(document.body, {
+          childList: true,
+          subtree: true
+        });
+      }
+  
+      // Function to check the initial state of the checkboxes and set the display of consentText
+      function checkInitialState(consentText) {
+        if (oneTime.checked) {
+          consentText.style.display = "none";
+        } else if (subscription.checked) {
+          consentText.style.display = "initial";
+        }
+      }
+  
+      waitForConsentText((consentText) => {
+        // Check the initial state on page load
+        checkInitialState(consentText);
+  
+        // Add event listeners to handle changes
+        subscription.addEventListener('change', () => {
+          if (subscription.checked) {
+            // Remove any duplicate consentText elements
+            const consentTexts = document.querySelectorAll('buyer-consent');
+            if (consentTexts.length > 1) {
+              consentTexts.forEach((element, index) => {
+                if (index > 0) {
+                  element.remove();
+                }
+              });
+            }
+            consentText.style.display = "initial";
+          }
+        });
+  
+        oneTime.addEventListener('change', () => {
+          if (oneTime.checked) {
+            consentText.style.display = "none";
+          }
+        });
+      });
+    });
+  </script>
+{% endif %}            

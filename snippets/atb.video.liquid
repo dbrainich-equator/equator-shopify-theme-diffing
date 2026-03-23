@@ -1,0 +1,176 @@
+{% comment %}
+ATB-SCHEMA{
+  "name": "Deferred video",
+  "tag": "section",
+  "class": "video-section",
+  "id": "video",
+  "banner": "",
+  "icon": "",
+  "tags": "",
+  "description": "",
+  "settings": [
+    {
+      "type": "text",
+      "id": "section_id",
+      "label": "Section ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_height",
+      "label": "Height",
+      "default": "video-height",
+      "options": [
+        {
+          "value": "screen-height-three-quarters",
+          "label": "3/4 of screen"
+        },
+        {
+          "value": "screen-height-two-thirds",
+          "label": "2/3 of screen"
+        },
+        {
+          "value": "screen-height-one-half",
+          "label": "1/2 of screen"
+        },
+        {
+          "value": "screen-height-one-third",
+          "label": "1/3 of screen"
+        },
+        {
+          "value": "seven-fifty-height-hero",
+          "label": "750px"
+        },
+        {
+          "value": "sixty-fifty-height-hero",
+          "label": "650px"
+        },
+        {
+          "value": "sixty-height-hero",
+          "label": "600px"
+        },
+        {
+          "value": "five-fifty-height-hero ",
+          "label": "550px"
+        },
+        {
+          "value": "four-height-hero",
+          "label": "400px"
+        },
+        {
+          "value": "video-height",
+          "label": "aspect ratio 4:3"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "image_picker",
+      "id": "atb_cover_image",
+      "label": "Cover image",
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "atb_video_mp4",
+      "info": "Only .mp4 is required for it to work. You can upload videos [here](https://truelinkswear.com/admin/settings/files) to get the url",
+      "label": "Video file url .mp4"
+    },
+    {
+      "type": "select",
+      "id": "atb_video_url_type",
+      "label": "Video URL Type",
+      "default": "youtube",
+      "options": [
+        {
+          "value": "youtube",
+          "label": "Youtube"
+        },
+        {
+          "value": "vimeo",
+          "label": "Vimeo"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "atb_video_url_id",
+      "label": "YouTube or Vimeo ID",
+      "default": "_9VUPq3SxOc"
+    },
+    {
+      "type": "text",
+      "id": "atb_description",
+      "label": "Video alt text",
+      "info": ""
+    }
+  ],
+  "warnings": []
+}ATB-SCHEMA
+{% endcomment %}
+
+
+{%- include 'atb-render' field:'section_id' -%}
+{%- assign section_id = val -%}
+{%- include 'atb-render' field:'atb_height' -%}
+{%- assign atb_height = val -%}
+{%- include 'atb-render' field:'atb_cover_image' -%}
+{%- assign atb_cover_image = val -%}
+{%- include 'atb-render' field:'atb_video_mp4' -%}
+{%- assign atb_video_mp4 = val -%}
+{%- include 'atb-render' field:'atb_description' -%}
+{%- assign atb_description = val -%}
+{%- include 'atb-render' field:'atb_video_url_id' -%}
+{%- assign atb_video_url_id = val -%}
+{%- include 'atb-render' field:'atb_video_url_type' -%}
+{%- assign atb_video_url_type = val -%}
+{%- assign atb_cover_image_key = atb_cover_image| split: '/files/' | last -%}{%- assign atb_cover_image = images[atb_cover_image_key] -%}{%- assign no_image = images['no_image_comparison'] -%}
+
+<section id="shopify-section-{{section_id}}" class="shopify-section video-section">
+<div id="{{ section_id }}" class="video-section__wrapper">
+  <noscript>
+    <div class="video-section__media">
+      <a href="{{ atb_video_url_id }}" class="video-section__poster media media--transparent media--landscape{% if atb_cover_image == blank %} video-section__placeholder{% endif %}">
+        {%- if atb_cover_image != blank -%}
+          {% render 'image-background', img_object: atb_cover_image %}
+        {%- else -%}
+          {{ 'collection-2' | placeholder_svg_tag: 'placeholder-svg placeholder' }}
+        {%- endif -%}
+      </a>
+    </div>
+  </noscript>
+  <deferred-media class="video-section__media deferred-media no-js-hidden {{ atb_height }}" data-media-id="{{ atb_video_url_id }}">
+    <button
+            id="Deferred-Poster-Modal-{{ atb_video_url_id }}"
+            class="video-section__poster media deferred-media__poster media--landscape"
+            type="button">
+
+      {%- if atb_cover_image != blank -%}
+        {% render 'image-background', img_object: atb_cover_image, frame_height_class: "full-height"  %}
+      {%- else -%}
+        {{ 'collection-2' | placeholder_svg_tag: 'placeholder-svg placeholder' }}
+      {%- endif -%}
+      <span class="deferred-media__poster-button motion-reduce">
+        {%- render 'icon-play-large' -%}
+      </span>
+    </button>
+    <template>
+      {%- if atb_video_mp4 == blank -%}
+        {%- if atb_video_url_type == 'youtube' -%}
+          <iframe src="https://www.youtube.com/embed/{{ atb_video_url_id }}?enablejsapi=1&autoplay=1" class="js-youtube" allow="autoplay; encrypted-media" allowfullscreen title="{{ atb_description | escape }}"></iframe>
+        {%- else -%}
+          <iframe src="https://player.vimeo.com/video/{{ atb_video_url_id }}?autoplay=1" class="js-vimeo" allow="autoplay; encrypted-media" allowfullscreen title="{{ atb_description | escape }}"></iframe>
+        {%- endif -%}
+      {%- else -%}
+        <video class="deferred-media__mp4" loop playsinline controls title="{{ atb_description | escape }}">
+          <source src="{{ atb_video_mp4 }}" type="video/mp4">
+        </video>
+      {%- endif -%}
+
+    </template>
+  </deferred-media>
+</div>
+
+
+</section>

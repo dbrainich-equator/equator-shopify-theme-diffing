@@ -1,0 +1,112 @@
+{% comment %}
+ATB-SCHEMA{
+  "name": "Text list",
+  "id": "section-text-list",
+  "banner": "",
+  "icon": "",
+  "tags": "",
+  "description": "",
+  "class": "",
+  "settings": [
+    {
+      "type": "text",
+      "id": "section_id",
+      "label": "Section ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": ""
+    },
+    {
+      "type": "text",
+      "id": "atb_heading",
+      "label": "Heading",
+      "info": ""
+    },
+    {
+      "type": "wysiwyg",
+      "id": "atb_text",
+      "label": "Text",
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "blocks",
+      "label": "Block ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": "",
+      "repeatable": "List-item"
+    },
+    {
+      "type": "text",
+      "id": "block_heading",
+      "label": "Heading",
+      "default": "Heading",
+      "repeatable": "List-item",
+      "info": ""
+    },
+    {
+      "type": "wysiwyg",
+      "id": "block_item_text",
+      "label": "Text",
+      "repeatable": "List-item",
+      "info": ""
+    }
+  ],
+  "warnings": []
+}ATB-SCHEMA
+{% endcomment %}
+
+
+{%- include 'atb-render' field:'section_id' -%}
+{%- assign section_id = val -%}
+{%- include 'atb-render' field:'atb_heading' -%}
+{%- assign atb_heading = val -%}
+{%- include 'atb-render' field:'atb_text' -%}
+{%- assign atb_text = val -%}
+{%- include 'atb-render' field:'blocks' -%}
+{%- assign blocks = val -%}
+{%- include 'atb-render' field:'block_heading' -%}
+{%- assign block_heading = val -%}
+{%- include 'atb-render' field:'block_item_text' -%}
+{%- assign block_item_text = val -%}
+{%- assign no_image = images['no_image_comparison'] -%}
+
+<section id="shopify-section-{{section_id}}" class="shopify-section ">
+{%- assign heading = atb_heading -%}
+{%- assign text = atb_text -%}
+
+
+<section class="text-list">
+  {%- if heading != blank -%}
+    <h2 class="h2">{{ heading }}</h2>
+  {%- endif -%}
+  
+  {%- if text != blank -%}
+    <div class="text-list__text">{{ text }}</div>
+  {%- endif -%}
+  
+  {%- if blocks.size > 0 -%}
+    <ul class="unstyled text-list__list">
+      {%- for block0 in blocks -%}
+        {%- assign heading = block_heading[forloop.index0] -%}
+        {%- assign item_text = block_item_text[forloop.index0] -%}
+        
+        {%- if heading != blank or item_text != blank -%}
+          <li class="text-list__item">
+            {%- if heading != blank -%}
+              <h3 class="h4 text-list__item-heading">{{ heading }}</h3>
+            {%- endif -%}
+  
+            {%- if item_text != blank -%}
+               <div class="text-list__item-text">{{ item_text }}</div>
+            {%- endif -%}
+          </li>
+        {%- endif -%}
+      {%- endfor -%}
+    </ul>
+    
+  {%- endif -%}
+</section>
+
+
+
+</section>

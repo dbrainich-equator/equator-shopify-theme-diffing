@@ -1,0 +1,224 @@
+{% comment %}
+ATB-SCHEMA{
+  "name": "Image list",
+  "max_blocks": 6,
+  "id": "section-image-list",
+  "banner": "",
+  "icon": "",
+  "tags": "",
+  "description": "",
+  "class": "",
+  "settings": [
+    {
+      "type": "text",
+      "id": "section_id",
+      "label": "Section ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": ""
+    },
+    {
+      "type": "text",
+      "id": "atb_section_heading",
+      "label": "Heading",
+      "info": ""
+    },
+    {
+      "type": "wysiwyg",
+      "id": "atb_section_text",
+      "label": "Text",
+      "info": ""
+    },
+    {
+      "type": "checkbox",
+      "id": "atb_show_result_quantity",
+      "label": "Show result quantity",
+      "default": true,
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "block_type",
+      "label": "Block Type",
+      "info": "",
+      "default": "",
+      "options": [
+        {
+          "value": "image",
+          "label": "image"
+        },
+        {
+          "value": "collection",
+          "label": "collection"
+        }
+      ],
+      "repeatable": "block"
+    },
+    {
+      "type": "text",
+      "id": "blocks",
+      "label": "Block ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": "",
+      "repeatable": "block"
+    },
+    {
+      "type": "image_picker",
+      "id": "block_image",
+      "label": "Image",
+      "repeatable": "block",
+      "info": "",
+      "conditional": "block_type:image"
+    },
+    {
+      "type": "text",
+      "id": "block_heading",
+      "label": "Text",
+      "repeatable": "block",
+      "info": "",
+      "conditional": "block_type:image"
+    },
+    {
+      "type": "text",
+      "id": "block_link",
+      "label": "Link",
+      "repeatable": "block",
+      "info": "",
+      "conditional": "block_type:image"
+    },
+    {
+      "type": "collection",
+      "id": "block_collection",
+      "label": "Collection",
+      "repeatable": "block",
+      "info": "",
+      "conditional": "block_type:collection"
+    }
+  ],
+  "warnings": [
+    "repeating image fields may not be properly handled"
+  ]
+}ATB-SCHEMA
+{% endcomment %}
+
+
+{%- include 'atb-render' field:'section_id' -%}
+{%- assign section_id = val -%}
+{%- include 'atb-render' field:'atb_section_heading' -%}
+{%- assign atb_section_heading = val -%}
+{%- include 'atb-render' field:'atb_section_text' -%}
+{%- assign atb_section_text = val -%}
+{%- include 'atb-render' field:'atb_show_result_quantity' -%}
+{%- assign atb_show_result_quantity = val -%}
+{%- include 'atb-render' field:'block_type' -%}
+{%- assign block_type = val -%}
+{%- include 'atb-render' field:'blocks' -%}
+{%- assign blocks = val -%}
+{%- include 'atb-render' field:'block_image' -%}
+{%- assign block_image = val -%}
+{%- include 'atb-render' field:'block_heading' -%}
+{%- assign block_heading = val -%}
+{%- include 'atb-render' field:'block_link' -%}
+{%- assign block_link = val -%}
+{%- include 'atb-render' field:'block_collection' -%}
+{%- assign block_collection = val -%}
+{%- if atb_show_result_quantity == blank -%}
+{%- assign atb_show_result_quantity = false -%}
+{%- else -%}
+{%- assign atb_show_result_quantity = true -%}
+{%- endif -%}
+{%- assign no_image = images['no_image_comparison'] -%}
+
+<section id="shopify-section-{{section_id}}" class="shopify-section ">
+{%- assign section_heading = atb_section_heading -%}
+{%- assign section_text = atb_section_text -%}
+{%- assign show_result_quantity = atb_show_result_quantity -%}
+
+
+<section class="image-list" data-section-id="{{ section_id }}" data-section-type="slideshow">
+  <div class="image-list__inner">
+    {%- if section_heading != blank -%}
+      <h2 class="h2 image-list__heading">{{ section_heading }}</h2>
+    {%- endif -%}
+  
+    {%- if section_text != blank -%}
+      <p class="image-list__text">{{ section_text }}</p>
+    {%- endif -%}
+    {%- if blocks.size > 0 -%}
+      <ul class="image-list__list unstyled hide-scrollbar slider--mobile-only flickity-button-circle"
+        {% if blocks.size > 2 %} data-slider="{{ section_id }}" {% endif %}
+          data-arrows="true" data-dots="hidden"
+          data-adaptive-height="false"
+          data-watch-css="true"
+          data-cell-align="left">
+        
+        {%- for block0 in blocks -%}
+{%- assign my_image_key0 = block_image[forloop.index0]| split: '/files/' | last -%}
+{%- assign my_image0 = images[my_image_key0] -%}
+          {%- case block_type[forloop.index0] -%}
+          {%- when 'image' -%}
+            {%- assign image = my_image0 -%}
+            {%- assign text = block_heading[forloop.index0] -%}
+            {%- assign link = block_link[forloop.index0] -%}
+  
+            {%- if image != blank or text != blank -%}
+              <li class="image-list__item" data-slide="{{ blocks[forloop.index0] }}">
+                {%- if link != blank -%}
+                <a href="{{ link }}">
+                  {%- endif -%}
+                  {%- if image != blank -%}
+                    <div class="image-list__image-wrapper">
+                      <div class="image-list__image image_bg lazyload"
+                           aria-label="{{ image.alt | default: text }}"
+                           data-aos="img-in"
+                           data-aos-duration="800"
+                           data-aos-easing="ease-out-quart"
+                           data-bgset="{% render 'bgset', image: image %}">&nbsp;</div>
+                    </div>
+                  {%- endif -%}
+                  {%- if text != blank -%}
+                    <p class="image-list__item-text">{{ text }}</p>
+                  {%- endif -%}
+        
+                  {%- if link != blank -%}
+                </a>
+                {%- endif -%}
+              </li>
+            {%- endif -%}
+          {%- when 'collection' -%}
+            {%- assign collection = block_collection[forloop.index0] -%}
+            
+            {%- if collection != blank -%}
+              <li class="image-list__item" data-slide="{{ blocks[forloop.index0] }}">
+                <a href="{{ collection.url }}">
+                  {%- if collection.image != blank -%}
+                    <div class="image-list__image-wrapper">
+                      <div class="image-list__image image_bg lazyload"
+                           aria-label="{{ collection.image.alt | default: collection.title }}"
+                           data-aos="img-in"
+                           data-aos-duration="800"
+                           data-aos-easing="ease-out-quart"
+                           data-bgset="{% render 'bgset', image: collection.image %}">&nbsp;</div>
+                    </div>
+                  {%- endif -%}
+                  <p class="image-list__item-text">{{ collection.title }}</p>
+                </a>
+              </li>
+            {%- endif -%}
+            
+          {% endcase %}
+        {%- endfor -%}
+      </ul>
+    {%- endif -%}
+  
+    {%- if show_result_quantity -%}
+      <div class="image-list__quantity">{{ blocks.size }} {{ blocks.size | pluralize: 'result', 'results' }}</div>
+    {%- endif -%}
+  </div>
+</section>
+
+
+
+
+
+
+</section>

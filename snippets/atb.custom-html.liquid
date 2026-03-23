@@ -1,0 +1,64 @@
+{% comment %}
+ATB-SCHEMA{
+  "name": "Custom HTML",
+  "id": "custom-html",
+  "banner": "",
+  "icon": "",
+  "tags": "",
+  "description": "",
+  "class": "",
+  "settings": [
+    {
+      "type": "text",
+      "id": "section_id",
+      "label": "Section ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": ""
+    },
+    {
+      "type": "wysiwyg",
+      "id": "atb_html",
+      "label": "Custom HTML",
+      "default": "<p>Once you write some HTML, it will render right here.</p>",
+      "info": ""
+    },
+    {
+      "type": "checkbox",
+      "id": "atb_show_padding",
+      "label": "Show padding",
+      "default": true,
+      "info": ""
+    }
+  ],
+  "warnings": []
+}ATB-SCHEMA
+{% endcomment %}
+
+
+{%- include 'atb-render' field:'section_id' -%}
+{%- assign section_id = val -%}
+{%- include 'atb-render' field:'atb_html' -%}
+{%- assign atb_html = val -%}
+{%- include 'atb-render' field:'atb_show_padding' -%}
+{%- assign atb_show_padding = val -%}
+{%- if atb_show_padding == blank -%}
+{%- assign atb_show_padding = false -%}
+{%- else -%}
+{%- assign atb_show_padding = true -%}
+{%- endif -%}
+{%- assign no_image = images['no_image_comparison'] -%}
+
+<section id="shopify-section-{{section_id}}" class="shopify-section ">
+<!-- /sections/custom-html.liquid -->
+{%- assign html = atb_html -%}
+{%- assign show_padding = atb_show_padding -%}
+
+<section class="custom-html-section {% if show_padding %}wrapper custom-html-section--padding {% endif %}" data-section-id="{{ section_id }}" data-section-type="custom-html">
+  {% comment %}
+  HTML added through the Theme Editor renders on the next line. You can also add code before/after this comment.
+  {% endcomment %}
+  {{ html }}
+</section>
+
+
+</section>

@@ -1,0 +1,83 @@
+{% comment %}
+ATB-SCHEMA{
+  "name": "Recommended products",
+  "id": "section-recommended-products",
+  "banner": "",
+  "icon": "",
+  "tags": "",
+  "description": "",
+  "class": "",
+  "settings": [
+    {
+      "type": "text",
+      "id": "section_id",
+      "label": "Section ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": ""
+    },
+    {
+      "type": "text",
+      "id": "atb_heading",
+      "label": "Heading",
+      "default": "shop the kit",
+      "info": ""
+    },
+    {
+      "type": "collection",
+      "id": "atb_default_collection",
+      "label": "Default collection",
+      "info": ""
+    },
+    {
+      "type": "product_list",
+      "id": "atb_product_list",
+      "label": "Products",
+      "limit": 6,
+      "info": ""
+    }
+  ],
+  "warnings": []
+}ATB-SCHEMA
+{% endcomment %}
+
+
+{%- include 'atb-render' field:'section_id' -%}
+{%- assign section_id = val -%}
+{%- include 'atb-render' field:'atb_heading' -%}
+{%- assign atb_heading = val -%}
+{%- include 'atb-render' field:'atb_default_collection' -%}
+{%- assign atb_default_collection = val -%}
+{%- include 'atb-render' field:'atb_product_list' -%}
+{%- assign atb_product_list = val -%}
+{%- assign no_image = images['no_image_comparison'] -%}
+
+<section id="shopify-section-{{section_id}}" class="shopify-section ">
+{%- assign related_products = collections[atb_default_collection].products -%}
+{%- assign product_list = atb_product_list -%}
+{%- assign heading = atb_heading -%}
+{%- assign current_product_id = product.id -%}
+
+{% if related_products.size > 0 %}
+  {%- assign arr_list_products = related_products -%}
+{% else %}
+  {%- assign arr_list_products = product_list -%}
+{% endif %}
+
+{%- if arr_list_products.count > 0 -%}
+  <section class="products-related" data-section-id="{{ section_id }}" data-section-type="slideshow">
+    {%- if heading != blank -%}
+      <h2 class="products-related__heading">{{ heading }}</h2>
+    {%- endif -%}
+  
+    <ul class="products-related__grid unstyled slider--mobile-only flickity-button-circle" data-slider="{{ section_id }}" data-arrows="true" data-dots="hidden" data-watch-css="true" data-cell-align="left">
+      {%- for product in arr_list_products limit: 6 -%}
+        <li class="products-related__item" data-slide="{{ product.id }}">
+          {%- render 'product-card', product: product, index: forloop.index -%}
+        </li>
+      {%- endfor -%}
+    </ul>
+  </section>
+{%- endif -%}
+
+
+</section>

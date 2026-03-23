@@ -1,0 +1,453 @@
+{% comment %}
+ATB-SCHEMA{
+  "name": "Split images",
+  "class": "header--full",
+  "id": "section-split-hero",
+  "banner": "",
+  "icon": "",
+  "tags": "",
+  "description": "",
+  "settings": [
+    {
+      "type": "text",
+      "id": "section_id",
+      "label": "Section ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_image_height",
+      "label": "Height",
+      "default": "screen-height-full",
+      "options": [
+        {
+          "value": "screen-height-full",
+          "label": "Full screen height"
+        },
+        {
+          "value": "screen-height-three-quarters",
+          "label": "3/4 of screen"
+        },
+        {
+          "value": "screen-height-two-thirds",
+          "label": "2/3 of screen"
+        },
+        {
+          "value": "screen-height-one-half",
+          "label": "1/2 of screen"
+        },
+        {
+          "value": "seven-fifty-height-hero",
+          "label": "750px"
+        },
+        {
+          "value": "sixty-fifty-height-hero",
+          "label": "650px"
+        },
+        {
+          "value": "five-fifty-height-hero ",
+          "label": "550px"
+        },
+        {
+          "value": "four-fifty-height-hero",
+          "label": "450px"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_mobile_layout",
+      "label": "Mobile layout",
+      "default": "stacked",
+      "options": [
+        {
+          "label": "Inline",
+          "value": "inline"
+        },
+        {
+          "label": "Stacked",
+          "value": "stacked"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "header",
+      "content": "Images",
+      "info": ""
+    },
+    {
+      "type": "image_picker",
+      "id": "atb_image_desktop_left",
+      "label": "Image left",
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_bg_position_left",
+      "label": "Position image left",
+      "default": "center-center",
+      "options": [
+        {
+          "label": "Top",
+          "value": "center-top"
+        },
+        {
+          "label": "Right",
+          "value": "right-center"
+        },
+        {
+          "label": "Center",
+          "value": "center-center"
+        },
+        {
+          "label": "Left",
+          "value": "left-center"
+        },
+        {
+          "label": "Bottom",
+          "value": "center-bottom"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "image_picker",
+      "id": "atb_image_desktop_right",
+      "label": "Image right",
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_bg_position_right",
+      "label": "Position image right",
+      "default": "center-center",
+      "options": [
+        {
+          "label": "Top",
+          "value": "center-top"
+        },
+        {
+          "label": "Right",
+          "value": "right-center"
+        },
+        {
+          "label": "Center",
+          "value": "center-center"
+        },
+        {
+          "label": "Left",
+          "value": "left-center"
+        },
+        {
+          "label": "Bottom",
+          "value": "center-bottom"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "header",
+      "content": "Overlay",
+      "info": ""
+    },
+    {
+      "type": "color",
+      "id": "atb_overlay_color",
+      "label": "Color",
+      "default": "#000",
+      "info": ""
+    },
+    {
+      "type": "range",
+      "id": "atb_overlay_opacity",
+      "label": "Opacity",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "%",
+      "default": 0,
+      "info": ""
+    },
+    {
+      "type": "header",
+      "content": "Text",
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "atb_title",
+      "label": "Heading",
+      "default": "Split images",
+      "info": ""
+    },
+    {
+      "type": "wysiwyg",
+      "id": "atb_description",
+      "label": "Subheading",
+      "default": "Tell your brand's story through images.",
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_flex_align",
+      "label": "Block alignment",
+      "default": "align--middle-center",
+      "options": [
+        {
+          "value": "align--top-left",
+          "label": "Top left"
+        },
+        {
+          "value": "align--top-center",
+          "label": "Top center"
+        },
+        {
+          "value": "align--top-right",
+          "label": "Top right"
+        },
+        {
+          "value": "align--middle-left",
+          "label": "Middle left"
+        },
+        {
+          "value": "align--middle-center",
+          "label": "Absolute center"
+        },
+        {
+          "value": "align--middle-right",
+          "label": "Middle right"
+        },
+        {
+          "value": "align--bottom-left",
+          "label": "Bottom left"
+        },
+        {
+          "value": "align--bottom-center",
+          "label": "Bottom center"
+        },
+        {
+          "value": "align--bottom-right",
+          "label": "Bottom right"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_text_color",
+      "label": "Text color",
+      "default": "text-light",
+      "options": [
+        {
+          "value": "text-light",
+          "label": "White"
+        },
+        {
+          "value": "text-dark",
+          "label": "Dark"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "checkbox",
+      "id": "atb_transparent",
+      "label": "Transparent background",
+      "default": true,
+      "info": ""
+    },
+    {
+      "type": "header",
+      "content": "Button",
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "atb_link_text",
+      "label": "Text",
+      "default": "View products",
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "atb_link",
+      "label": "Link",
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_button_color",
+      "label": "Color",
+      "default": "btn--white",
+      "options": [
+        {
+          "value": "btn--primary",
+          "label": "Bright accent"
+        },
+        {
+          "value": "btn--secondary",
+          "label": "Secondary accent"
+        },
+        {
+          "value": "btn--link",
+          "label": "Link color"
+        },
+        {
+          "value": "btn--neutral",
+          "label": "Text color"
+        },
+        {
+          "value": "btn--black",
+          "label": "Black"
+        },
+        {
+          "value": "btn--white",
+          "label": "White"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_button_style",
+      "label": "Style",
+      "default": "hero__btn btn btn--large btn--outline caps",
+      "options": [
+        {
+          "value": "caps--large",
+          "label": "Capitalized text"
+        },
+        {
+          "value": "hero__btn btn btn--input caps",
+          "label": "Small button"
+        },
+        {
+          "value": "hero__btn btn btn--large caps",
+          "label": "Large button"
+        },
+        {
+          "value": "hero__btn btn btn--input btn--outline caps",
+          "label": "Small outline button"
+        },
+        {
+          "value": "hero__btn btn btn--large btn--outline caps",
+          "label": "Large outline button"
+        }
+      ],
+      "info": ""
+    }
+  ],
+  "warnings": []
+}ATB-SCHEMA
+{% endcomment %}
+
+
+{%- include 'atb-render' field:'section_id' -%}
+{%- assign section_id = val -%}
+{%- include 'atb-render' field:'atb_image_height' -%}
+{%- assign atb_image_height = val -%}
+{%- include 'atb-render' field:'atb_mobile_layout' -%}
+{%- assign atb_mobile_layout = val -%}
+{%- include 'atb-render' field:'atb_image_desktop_left' -%}
+{%- assign atb_image_desktop_left = val -%}
+{%- include 'atb-render' field:'atb_bg_position_left' -%}
+{%- assign atb_bg_position_left = val -%}
+{%- include 'atb-render' field:'atb_image_desktop_right' -%}
+{%- assign atb_image_desktop_right = val -%}
+{%- include 'atb-render' field:'atb_bg_position_right' -%}
+{%- assign atb_bg_position_right = val -%}
+{%- include 'atb-render' field:'atb_overlay_color' -%}
+{%- assign atb_overlay_color = val -%}
+{%- include 'atb-render' field:'atb_overlay_opacity' -%}
+{%- assign atb_overlay_opacity = val -%}
+{%- include 'atb-render' field:'atb_title' -%}
+{%- assign atb_title = val -%}
+{%- include 'atb-render' field:'atb_description' -%}
+{%- assign atb_description = val -%}
+{%- include 'atb-render' field:'atb_flex_align' -%}
+{%- assign atb_flex_align = val -%}
+{%- include 'atb-render' field:'atb_text_color' -%}
+{%- assign atb_text_color = val -%}
+{%- include 'atb-render' field:'atb_transparent' -%}
+{%- assign atb_transparent = val -%}
+{%- include 'atb-render' field:'atb_link_text' -%}
+{%- assign atb_link_text = val -%}
+{%- include 'atb-render' field:'atb_link' -%}
+{%- assign atb_link = val -%}
+{%- include 'atb-render' field:'atb_button_color' -%}
+{%- assign atb_button_color = val -%}
+{%- include 'atb-render' field:'atb_button_style' -%}
+{%- assign atb_button_style = val -%}
+{%- if atb_transparent == blank -%}
+{%- assign atb_transparent = false -%}
+{%- else -%}
+{%- assign atb_transparent = true -%}
+{%- endif -%}
+{%- assign atb_overlay_opacity = atb_overlay_opacity | plus: 0 -%}
+{%- assign atb_image_desktop_left_key = atb_image_desktop_left| split: '/files/' | last -%}{%- assign atb_image_desktop_left = images[atb_image_desktop_left_key] -%}{%- assign atb_image_desktop_right_key = atb_image_desktop_right| split: '/files/' | last -%}{%- assign atb_image_desktop_right = images[atb_image_desktop_right_key] -%}{%- assign no_image = images['no_image_comparison'] -%}
+
+<section id="shopify-section-{{section_id}}" class="shopify-section header--full">
+<!-- /sections/split-hero.liquid -->
+
+{% comment %} Colors {% endcomment %}
+{%- unless atb_overlay_color == blank -%}
+  {%- assign overlayColor = atb_overlay_color -%}
+{%- else -%}
+  {%- assign overlayColor = 'none' -%}
+{%- endunless -%}
+{%- assign overlayOpacity = atb_overlay_opacity | prepend: '.' -%}
+{%- assign transparency_class = '' -%}
+{%- if atb_transparent -%}
+  {%- assign transparency_class = 'hero__content--transparent' -%}
+{%- endif -%}
+
+{%- assign animation_anchor = '#split-hero--' | append: section_id -%}
+
+<section id="split-hero--{{ section_id }}">
+  <div data-overlay-header class="split-hero js-overflow-container {{ atb_image_height }} {{ atb_text_color }}" data-mobile="{{ atb_mobile_layout }}">
+    <div class="split-hero__half split-hero__half--left">
+      {% render 'split-hero-image', image: atb_image_desktop_left, bg_position: atb_bg_position_left %}
+    </div>
+    <div class="split-hero__half split-hero__half--right">
+      {% render 'split-hero-image', image: atb_image_desktop_right, bg_position: atb_bg_position_right %}
+    </div>
+    <div class="split-hero__overlay" data-overlay-opacity="{{ overlayOpacity }}" style="background-color: {{ overlayColor }}; opacity: {{ overlayOpacity }};"></div>
+    <div class="hero__content__wrapper {{ atb_flex_align }} {{ transparency_class }}">
+      <div class="hero__content js-overflow-content">
+        {% unless atb_title == '' %}
+          <h1 class="hero__title"
+            data-aos="hero"
+            data-aos-anchor="{{ animation_anchor }}"
+            data-aos-order="1">
+        {{ atb_title | escape }}</h1>{% endunless %}
+        {% unless atb_description == '' %}
+          <p class="hero__description h5--body"
+            data-aos="hero"
+            data-aos-anchor="{{ animation_anchor }}"
+            data-aos-order="2">
+            {{ atb_description }}
+          </p>
+        {% endunless %}
+        {% unless atb_link_text == '' %}
+          <a class="{{ atb_button_style }} {{ atb_button_color }}"
+            href="{{ atb_link }}"
+            data-aos="hero"
+            data-aos-anchor="{{ animation_anchor }}"
+            data-aos-order="3">
+          {{ atb_link_text | escape }}
+          </a>
+        {% endunless %}
+      </div>
+
+      {% if atb_link_text == blank and atb_link != blank %}
+        <a href="{{ atb_link }}" class="hero__content__link"></a>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+
+</section>

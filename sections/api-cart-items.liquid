@@ -1,0 +1,6 @@
+<div data-api-content>
+  {%- render 'cart-line-items' cart: cart -%}
+  {%- if settings.show_cart_upsell -%}
+    {%- render 'cart-upsell' cart: cart -%}
+  {%- endif -%}
+</div>

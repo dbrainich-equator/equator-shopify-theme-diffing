@@ -1,0 +1,69 @@
+{%- assign bg_color = section.settings.bg_color -%}
+{%- assign text_color = section.settings.text_color -%}
+{%- assign linklist = section.settings.linklist -%}
+{%- assign enable_sticky = section.settings.enable_sticky -%}
+
+{%- if linklist != blank -%}
+  <style>
+  #page-nav-{{ section.id }} {
+    background-color: {{ bg_color }};
+    color: {{ text_color }};
+  }
+
+  {%- if enable_sticky -%}
+    #shopify-section-{{ section.id }}.is_sticky {
+      position: sticky;
+      top: 0;
+      z-index: 2;
+    }
+  {%- endif -%}
+  </style>
+  
+  <section class="page-nav" id="page-nav-{{ section.id }}">
+    <ul class="unstyled page-nav__list" data-aos="hero">
+      {% for link in linklists[linklist].links %}
+        <li class="page-nav__item">
+          <a href="{{ link.url }}">{{ link.title }}</a>
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+{%- endif -%}
+
+
+{% schema %}
+{
+  "name": "Navigation",
+  "class": "is_sticky",
+  "settings": [
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "Background color",
+      "default": "#F4F5F5"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text color",
+      "default": "#000"
+    },
+    {
+      "type": "link_list",
+      "id": "linklist",
+      "label": "Menu"
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_sticky",
+      "label": "Enable sticky menu"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Navigation",
+      "category": "Custom"
+    }
+  ]
+}
+{% endschema %}

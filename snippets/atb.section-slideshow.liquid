@@ -1,0 +1,559 @@
+{% comment %}
+ATB-SCHEMA{
+  "name": "Slideshow",
+  "class": "section-fullscreen",
+  "id": "section-slideshow",
+  "banner": "",
+  "icon": "",
+  "tags": "",
+  "description": "",
+  "settings": [
+    {
+      "type": "text",
+      "id": "section_id",
+      "label": "Section ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": ""
+    },
+    {
+      "type": "header",
+      "content": "Layout",
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_height",
+      "label": "Height",
+      "default": "screen-height-three-quarters",
+      "options": [
+        {
+          "value": "screen-height-full",
+          "label": "Full screen height"
+        },
+        {
+          "value": "screen-height-three-quarters",
+          "label": "3/4 of screen"
+        },
+        {
+          "value": "screen-height-two-thirds",
+          "label": "2/3 of screen"
+        },
+        {
+          "value": "screen-height-one-half",
+          "label": "1/2 of screen"
+        },
+        {
+          "value": "screen-height-one-third",
+          "label": "1/3 of screen"
+        },
+        {
+          "value": "seven-fifty-height-hero",
+          "label": "750px"
+        },
+        {
+          "value": "sixty-fifty-height-hero",
+          "label": "650px"
+        },
+        {
+          "value": "sixty-height-hero",
+          "label": "600px"
+        },
+        {
+          "value": "five-fifty-height-hero ",
+          "label": "550px"
+        },
+        {
+          "value": "four-fifty-height-hero",
+          "label": "450px"
+        },
+        {
+          "value": "image-height",
+          "label": "Image height"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_transition",
+      "label": "Transition style",
+      "default": "slide",
+      "options": [
+        {
+          "label": "Slide",
+          "value": "slide"
+        },
+        {
+          "label": "Fade",
+          "value": "fade"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "checkbox",
+      "id": "atb_arrows_style",
+      "label": "Show nagivation arrows",
+      "default": true,
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "atb_dots_style",
+      "label": "Navigation dots style",
+      "default": "hidden",
+      "options": [
+        {
+          "value": "hidden",
+          "label": "Hidden"
+        },
+        {
+          "value": "circle",
+          "label": "Circle"
+        },
+        {
+          "value": "line",
+          "label": "Line"
+        }
+      ],
+      "info": ""
+    },
+    {
+      "type": "header",
+      "content": "Autoplay",
+      "info": ""
+    },
+    {
+      "type": "checkbox",
+      "id": "atb_autoplay",
+      "label": "Auto-rotate slides",
+      "default": false,
+      "info": ""
+    },
+    {
+      "type": "range",
+      "id": "atb_autoplay_speed",
+      "min": 4,
+      "max": 15,
+      "step": 1,
+      "unit": "sec",
+      "label": "Change slides every",
+      "default": 8,
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "blocks",
+      "label": "Block ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": "",
+      "repeatable": "Slide"
+    },
+    {
+      "type": "select",
+      "id": "block_layout_slide",
+      "label": "Layout",
+      "info": "Use full width option for slide setting when you use image height option for slideshow setting.",
+      "default": "full-width",
+      "options": [
+        {
+          "value": "full-width",
+          "label": "Image full width"
+        },
+        {
+          "value": "half image-right",
+          "label": "Image right"
+        },
+        {
+          "value": "half image-left",
+          "label": "Image left"
+        }
+      ],
+      "repeatable": "Slide"
+    },
+    {
+      "type": "select",
+      "id": "block_bg_position",
+      "label": "Position",
+      "default": "center-center",
+      "options": [
+        {
+          "label": "Top",
+          "value": "center-top"
+        },
+        {
+          "label": "Right",
+          "value": "right-center"
+        },
+        {
+          "label": "Center",
+          "value": "center-center"
+        },
+        {
+          "label": "Left",
+          "value": "left-center"
+        },
+        {
+          "label": "Bottom",
+          "value": "center-bottom"
+        }
+      ],
+      "repeatable": "Slide",
+      "info": ""
+    },
+    {
+      "type": "image_picker",
+      "id": "block_image",
+      "label": "Image",
+      "info": "Match size to other slides",
+      "repeatable": "Slide"
+    },
+    {
+      "type": "image_picker",
+      "id": "block_mobile_image",
+      "label": "Mobile image",
+      "info": "Match size to other slides",
+      "repeatable": "Slide"
+    },
+    {
+      "type": "range",
+      "id": "block_overlay_opacity",
+      "label": "Opacity",
+      "info": "Increase contrast for legible text.",
+      "unit": "%",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "default": 0,
+      "repeatable": "Slide"
+    },
+    {
+      "type": "color",
+      "id": "block_overlay_color",
+      "label": "Overlay color",
+      "default": "#000",
+      "repeatable": "Slide",
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "block_title",
+      "label": "Heading",
+      "default": "Image slide",
+      "repeatable": "Slide",
+      "info": ""
+    },
+    {
+      "type": "wysiwyg",
+      "id": "block_description",
+      "label": "Subheading",
+      "default": "Tell your brand's story through images.",
+      "repeatable": "Slide",
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "block_flex_align",
+      "label": "Block alignment",
+      "default": "align--middle-center",
+      "options": [
+        {
+          "value": "align--top-left",
+          "label": "Top left"
+        },
+        {
+          "value": "align--top-center",
+          "label": "Top center"
+        },
+        {
+          "value": "align--top-right",
+          "label": "Top right"
+        },
+        {
+          "value": "align--middle-left",
+          "label": "Middle left"
+        },
+        {
+          "value": "align--middle-center",
+          "label": "Absolute center"
+        },
+        {
+          "value": "align--middle-right",
+          "label": "Middle right"
+        },
+        {
+          "value": "align--bottom-left",
+          "label": "Bottom left"
+        },
+        {
+          "value": "align--bottom-center",
+          "label": "Bottom center"
+        },
+        {
+          "value": "align--bottom-right",
+          "label": "Bottom right"
+        }
+      ],
+      "repeatable": "Slide",
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "block_text_align",
+      "label": "Text alignment",
+      "default": "inherit",
+      "options": [
+        {
+          "value": "inherit",
+          "label": "Default"
+        },
+        {
+          "value": "left",
+          "label": "Left"
+        },
+        {
+          "value": "center",
+          "label": "Center"
+        },
+        {
+          "value": "right",
+          "label": "Right"
+        }
+      ],
+      "repeatable": "Slide",
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "block_content_paddings",
+      "label": "Content paddings",
+      "default": "",
+      "options": [
+        {
+          "value": "",
+          "label": "Default"
+        },
+        {
+          "value": "hero__content--medium-paddings",
+          "label": "Medium"
+        }
+      ],
+      "repeatable": "Slide",
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "block_text_color",
+      "label": "Text color",
+      "default": "text-dark",
+      "options": [
+        {
+          "value": "text-light",
+          "label": "White"
+        },
+        {
+          "value": "text-dark",
+          "label": "Dark"
+        }
+      ],
+      "repeatable": "Slide",
+      "info": ""
+    },
+    {
+      "type": "checkbox",
+      "id": "block_transparent",
+      "label": "Transparent background",
+      "default": true,
+      "repeatable": "Slide",
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "block_link_text",
+      "label": "Text",
+      "default": "View products",
+      "info": "Leave blank to link entire image",
+      "repeatable": "Slide"
+    },
+    {
+      "type": "text",
+      "id": "block_link",
+      "label": "Link",
+      "repeatable": "Slide",
+      "info": ""
+    }
+  ],
+  "warnings": [
+    "repeating checkbox fields may not be properly handled",
+    "repeating range fields may not be properly handled",
+    "repeating image fields may not be properly handled"
+  ]
+}ATB-SCHEMA
+{% endcomment %}
+
+
+{%- include 'atb-render' field:'section_id' -%}
+{%- assign section_id = val -%}
+{%- include 'atb-render' field:'atb_height' -%}
+{%- assign atb_height = val -%}
+{%- include 'atb-render' field:'atb_transition' -%}
+{%- assign atb_transition = val -%}
+{%- include 'atb-render' field:'atb_arrows_style' -%}
+{%- assign atb_arrows_style = val -%}
+{%- include 'atb-render' field:'atb_dots_style' -%}
+{%- assign atb_dots_style = val -%}
+{%- include 'atb-render' field:'atb_autoplay' -%}
+{%- assign atb_autoplay = val -%}
+{%- include 'atb-render' field:'atb_autoplay_speed' -%}
+{%- assign atb_autoplay_speed = val -%}
+{%- include 'atb-render' field:'blocks' -%}
+{%- assign blocks = val -%}
+{%- include 'atb-render' field:'block_layout_slide' -%}
+{%- assign block_layout_slide = val -%}
+{%- include 'atb-render' field:'block_bg_position' -%}
+{%- assign block_bg_position = val -%}
+{%- include 'atb-render' field:'block_image' -%}
+{%- assign block_image = val -%}
+{%- include 'atb-render' field:'block_mobile_image' -%}
+{%- assign block_mobile_image = val -%}
+{%- include 'atb-render' field:'block_overlay_opacity' -%}
+{%- assign block_overlay_opacity = val -%}
+{%- include 'atb-render' field:'block_overlay_color' -%}
+{%- assign block_overlay_color = val -%}
+{%- include 'atb-render' field:'block_title' -%}
+{%- assign block_title = val -%}
+{%- include 'atb-render' field:'block_description' -%}
+{%- assign block_description = val -%}
+{%- include 'atb-render' field:'block_flex_align' -%}
+{%- assign block_flex_align = val -%}
+{%- include 'atb-render' field:'block_text_align' -%}
+{%- assign block_text_align = val -%}
+{%- include 'atb-render' field:'block_content_paddings' -%}
+{%- assign block_content_paddings = val -%}
+{%- include 'atb-render' field:'block_text_color' -%}
+{%- assign block_text_color = val -%}
+{%- include 'atb-render' field:'block_transparent' -%}
+{%- assign block_transparent = val -%}
+{%- include 'atb-render' field:'block_link_text' -%}
+{%- assign block_link_text = val -%}
+{%- include 'atb-render' field:'block_link' -%}
+{%- assign block_link = val -%}
+{%- if atb_arrows_style == blank -%}
+{%- assign atb_arrows_style = false -%}
+{%- else -%}
+{%- assign atb_arrows_style = true -%}
+{%- endif -%}
+{%- if atb_autoplay == blank -%}
+{%- assign atb_autoplay = false -%}
+{%- else -%}
+{%- assign atb_autoplay = true -%}
+{%- endif -%}
+{%- assign atb_autoplay_speed = atb_autoplay_speed | plus: 0 -%}
+{%- assign no_image = images['no_image_comparison'] -%}
+
+<section id="shopify-section-{{section_id}}" class="shopify-section section-fullscreen">
+<!-- /sections/section-slideshow.liquid -->
+
+{%- assign animation_anchor = '#slideshow-' | append: section_id -%}
+
+<div class="homepage-slideshow {{ atb_height }} transparent__wrapper" data-section-id="{{ section_id }}" data-section-type="slideshow" data-overlay-header>
+  {%- if blocks.size > 0 -%}
+    <div id="slideshow-{{ section_id }}" class="slideshow__slider flickity-button-circle is-selected" data-slider="{{ section_id }}"{% if atb_transition == 'fade' %} data-fade="true"{% endif %} data-autoplay="{{ atb_autoplay }}" data-speed="{{ atb_autoplay_speed | times: 1000 }}" data-dots="{{ atb_dots_style }}" data-slides-large-desktop="true" data-arrows="{{ atb_arrows_style }}" data-set-height="true" data-slider-animate="true">
+      {%- for block0 in blocks -%}
+{%- if block_transparent[forloop.index0] == blank -%}
+{%- assign my_checkbox0 = false -%}
+{%- else -%}
+{%- assign my_checkbox0 = true -%}
+{%- endif -%}
+{%- assign my_range0 = block_overlay_opacity[forloop.index0] | plus: 0 -%}
+{%- assign my_image_key1 = block_mobile_image[forloop.index0]| split: '/files/' | last -%}
+{%- assign my_image1 = images[my_image_key1] -%}
+{%- assign my_image_key0 = block_image[forloop.index0]| split: '/files/' | last -%}
+{%- assign my_image0 = images[my_image_key0] -%}
+        {%- liquid
+          assign overlay_opacity = my_range0 | times: 0.01
+          assign text_align = block_text_align[forloop.index0]
+          assign content_paddings = block_content_paddings[forloop.index0]
+
+          assign transparency_class = ''
+          assign transparency_slide_class = ''
+
+          if my_checkbox0
+            assign transparency_class = 'hero__content--transparent'
+            assign transparency_slide_class = 'slideshow__slide--transparent'
+          endif
+        -%}
+
+        <div class="slideshow__slide slideshow__slide--{{ blocks[forloop.index0] }} {{ transparency_slide_class }} wide-image {{ block_text_color[forloop.index0] }} {{ atb_height }} slide slideshow__slide--{{ block_layout_slide[forloop.index0] }}" data-color="{{ block_text_color[forloop.index0] }}" data-slide="{{ blocks[forloop.index0] }}" data-slide-index="{{ forloop.index0 }}" {{ block.shopify_attributes }}>
+          {%- if block_link_text[forloop.index0] == '' and block_link[forloop.index0] != blank -%}
+            <a href="{{ block_link[forloop.index0] }}">
+          {%- endif -%}
+
+          <div class="hero__content__wrapper {{ block_flex_align[forloop.index0] }} {{ transparency_class }}">
+            <div class="hero__content {{ content_paddings }}" style="text-align: {{ text_align }};">
+              {%- unless block_title[forloop.index0] == '' -%}
+                <h2 class="hero__title"
+                  data-aos="hero"
+                  data-anchor="{{ animation_anchor }}"
+                  data-aos-order="1">
+                  {{ block_title[forloop.index0] | escape }}
+                </h2>
+              {%- endunless -%}
+
+              {%- unless block_description[forloop.index0] == '' -%}
+                <p class="hero__description h5--body"
+                  data-aos="hero"
+                  data-anchor="{{ animation_anchor }}"
+                  data-aos-order="2">
+                  {{ block_description[forloop.index0] | newline_to_br }}
+                </p>
+              {%- endunless -%}
+
+              {%- unless block_link_text[forloop.index0] == '' -%}
+                <a class="btn btn--primary btn--large hero__btn"
+                  href="{{ block_link[forloop.index0] }}"
+                  data-aos="hero"
+                  data-anchor="{{ animation_anchor }}"
+                  data-aos-order="3">
+                  {{ block_link_text[forloop.index0] | escape }}
+                </a>
+              {%- endunless -%}
+            </div>
+          </div>
+          <div class="hero__image-wrapper">
+            <div class="image-overlay" style="background-color:{{ block_overlay_color[forloop.index0] }} !important; opacity:{{ overlay_opacity }};"></div>
+            
+            {%- assign desktop_image_modifier = '' -%}
+            {%- assign mobile_image = '' -%}
+            {%- if my_image1 != blank -%}
+              {%- assign desktop_image_modifier = 'desktop' -%}
+              
+              {%- capture mobile_image -%}
+              {%- render 'image-background', img_object: my_image1, frame_height_class: atb_height, bg_position: block_bg_position[forloop.index0], modifier: 'mobile' -%}
+              {%- endcapture -%}
+            {%- endif -%}
+            
+            {%- render 'image-background', img_object: my_image0, frame_height_class: atb_height, bg_position: block_bg_position[forloop.index0], modifier: desktop_image_modifier -%}
+            
+            {{ mobile_image }}
+          </div>
+          
+
+          {%- if block_link_text[forloop.index0] == '' and block_link[forloop.index0] != blank -%}
+            </a>
+          {%- endif -%}
+        </div>
+      {%- endfor -%}
+    </div>
+  {%- endif -%}
+
+  {%- if blocks.size == 0 -%}
+    <div class="slideshow__slide {{ atb_height }}">
+      <div class="text-center vertical-align">{{ 'home_page.onboarding.no_content' | t }}</div>
+      <div class="image-overlay" style="background-color:{{ block_overlay_color[forloop.index0] }} !important; opacity:0.25;"></div>
+    </div>
+  {%- endif -%}
+</div>
+
+
+</section>

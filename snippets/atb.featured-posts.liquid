@@ -1,0 +1,212 @@
+{% comment %}
+ATB-SCHEMA{
+  "name": "Featured blog posts",
+  "id": "featured-posts",
+  "banner": "",
+  "icon": "",
+  "tags": "",
+  "description": "",
+  "class": "",
+  "settings": [
+    {
+      "type": "text",
+      "id": "section_id",
+      "label": "Section ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": ""
+    },
+    {
+      "type": "checkbox",
+      "id": "atb_show_author",
+      "label": "Show author",
+      "default": false,
+      "info": ""
+    },
+    {
+      "type": "checkbox",
+      "id": "atb_show_date",
+      "label": "Show date",
+      "default": false,
+      "info": ""
+    },
+    {
+      "type": "checkbox",
+      "id": "atb_show_button",
+      "label": "Show 'Read more' button",
+      "default": true,
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "blocks",
+      "label": "Block ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": "",
+      "repeatable": "Featured-post"
+    },
+    {
+      "type": "article",
+      "id": "block_featured_post",
+      "label": "Featured post",
+      "repeatable": "Featured-post",
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "block_subheading",
+      "label": "Subheading",
+      "default": "Featured post",
+      "repeatable": "Featured-post",
+      "info": ""
+    },
+    {
+      "type": "image_picker",
+      "id": "block_image",
+      "label": "Image",
+      "info": "Optional: replace the article featured image.",
+      "repeatable": "Featured-post"
+    },
+    {
+      "type": "select",
+      "id": "block_bg_position",
+      "label": "Position",
+      "default": "center-center",
+      "options": [
+        {
+          "label": "Top",
+          "value": "center-top"
+        },
+        {
+          "label": "Right",
+          "value": "right-center"
+        },
+        {
+          "label": "Center",
+          "value": "center-center"
+        },
+        {
+          "label": "Left",
+          "value": "left-center"
+        },
+        {
+          "label": "Bottom",
+          "value": "center-bottom"
+        }
+      ],
+      "repeatable": "Featured-post",
+      "info": ""
+    }
+  ],
+  "warnings": [
+    "repeating image fields may not be properly handled"
+  ]
+}ATB-SCHEMA
+{% endcomment %}
+
+
+{%- include 'atb-render' field:'section_id' -%}
+{%- assign section_id = val -%}
+{%- include 'atb-render' field:'atb_show_author' -%}
+{%- assign atb_show_author = val -%}
+{%- include 'atb-render' field:'atb_show_date' -%}
+{%- assign atb_show_date = val -%}
+{%- include 'atb-render' field:'atb_show_button' -%}
+{%- assign atb_show_button = val -%}
+{%- include 'atb-render' field:'blocks' -%}
+{%- assign blocks = val -%}
+{%- include 'atb-render' field:'block_featured_post' -%}
+{%- assign block_featured_post = val -%}
+{%- include 'atb-render' field:'block_subheading' -%}
+{%- assign block_subheading = val -%}
+{%- include 'atb-render' field:'block_image' -%}
+{%- assign block_image = val -%}
+{%- include 'atb-render' field:'block_bg_position' -%}
+{%- assign block_bg_position = val -%}
+{%- if atb_show_author == blank -%}
+{%- assign atb_show_author = false -%}
+{%- else -%}
+{%- assign atb_show_author = true -%}
+{%- endif -%}
+{%- if atb_show_date == blank -%}
+{%- assign atb_show_date = false -%}
+{%- else -%}
+{%- assign atb_show_date = true -%}
+{%- endif -%}
+{%- if atb_show_button == blank -%}
+{%- assign atb_show_button = false -%}
+{%- else -%}
+{%- assign atb_show_button = true -%}
+{%- endif -%}
+{%- assign no_image = images['no_image_comparison'] -%}
+
+<section id="shopify-section-{{section_id}}" class="shopify-section ">
+{% liquid
+  assign default_title = 'home_page.sections.news_title' | t
+  assign default_content = 'home_page.onboarding.no_content' | t
+%}
+
+{% if blocks.size > 0 %}
+  <section class="blog-page" data-section-id="{{ section_id }}" data-section-type="blog-template">
+    <div class="blog-editorial" style="background-color: {{atb_section_bg}};">
+      <div class="editorial__slider editorial__slider--{{ section_id }}" data-slider="{{ section_id }}" data-dots="hidden" data-arrows="true">
+        {% for block0 in blocks %}
+{%- assign my_image_key0 = block_image[forloop.index0]| split: '/files/' | last -%}
+{%- assign my_image0 = images[my_image_key0] -%}
+          {%- assign article = articles[block_featured_post[forloop.index0]] -%}
+          <div class="editorial__slide editorial__slide--{{ blocks[forloop.index0] }}" data-slide="{{ blocks[forloop.index0] }}" data-slide-index="{{ forloop.index0 }}" {{ block.shopify_attributes }}>
+            <div class="editorial">
+              <div class="editorial__content">
+                <p class="editorial__subheading caps">{{ block_subheading[forloop.index0] }}</p>
+                <h2 class="editorial__title">
+                  <a href="{{ article.url }}" title="{{ article.title | escape }}">
+                    {{ article.title | default: default_title }}
+                  </a>
+                </h2>
+                {% if atb_show_date or atb_show_author %}
+                  <h3 class="editorial__meta">
+                    {% if atb_show_date %}
+                      {% assign published_at = article.published_at | default: 'now' | date: format: 'full_date' %}
+                      <time datetime="{{ published_at }}">{{ published_at }}</time>
+                    {% endif %}
+
+                    {% if atb_show_author %}
+                      {% assign article_author = article.author | default: 'Jane Doe' %}
+                      <span class="editorial__meta__author">{{ 'blogs.article.by_author' | t: author: article_author }} </span>
+                    {% endif %}
+                  </h3>
+                {% endif %}
+                {%- unless article != blank and article.excerpt_or_content == blank -%}
+                  <div class="editorial__excerpt">
+                    <p>{{ article.excerpt_or_content | default: default_content | strip_html | truncatewords: 30 }}</p>
+                  </div>
+                {%- endunless -%}
+                {% if atb_show_button %}
+                  <p class="article__link"><a href="{{ article.url }}" class="standard__cta caps--large">{{ 'blogs.article.read_more' | t }}</a></p>
+                {% endif %}
+
+              </div>
+              {%- if article != blank and article.image -%}
+                {%- assign img_object = article.image -%}
+              {%- else -%}
+                {%- assign img_object = 'blank.svg' | asset_url -%}
+              {%- endif -%}
+              {%- if my_image0 != no_image -%}
+                {%- assign img_object = my_image0 -%}
+              {%- endif -%}
+
+              <div class="editorial__image">
+                <div class="editorial__image-bg lazyload" style="background-position: {{ block_bg_position[forloop.index0] | replace: '-', ' ' }};" data-bgset="{% render 'bgset', image: img_object %}"></div>
+                <noscript>
+                  <div class="editorial__image-bg no-js-image" style="background-image: url( {{ img_object | img_url: '1024x' }} )"></div>
+                </noscript>
+              </div>
+            </div>
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+{% endif %}
+
+
+</section>

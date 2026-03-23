@@ -1,0 +1,265 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "product",
+      "blocks": {
+        "e88686ca-4147-415e-9b5a-9f45c7981005": {
+          "type": "title",
+          "settings": {
+            "subheading_option": "none",
+            "preheading": "{{ product.metafields.product_hero.product_preheading.value }}"
+          }
+        },
+        "junip_product_reviews_ugc_junip_product_summary_qHCJpi": {
+          "type": "shopify://apps/junip/blocks/junip-product-summary/dc14f5a8-ed15-41b1-ad08-cfba23f9789b",
+          "settings": {
+            "product": "{{product}}",
+            "alignment": ""
+          }
+        },
+        "4fc82bea-8976-48b7-8635-baec6f92e78b": {
+          "type": "product-description",
+          "settings": {}
+        },
+        "15e7b341-bf4a-428d-b4ca-427642e17288": {
+          "type": "form",
+          "settings": {
+            "info_page": "",
+            "show_quantity": true,
+            "show_payment_button": true,
+            "show_buy_now_button": false,
+            "subscriptions_enable_selectors": true,
+            "subscriptions_text": "<p>Get 20% OFF the first bag with code: FIRST20</p><p>No commitment, cancel anytime</p><p>$5 flat rate shipping</p>"
+          }
+        },
+        "liquid_KkyXrP": {
+          "type": "liquid",
+          "settings": {
+            "custom_liquid": "<div class=\"now-roasting-box\" style=\"background-color: #ffffff; padding: 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; margin-top: 10px; margin-left: 0; margin-right: 0; margin-bottom: 0;\">\n  <!-- Left Column -->\n  <div style=\"flex: 1; min-width: 200px;\">\n    <h5 style=\"font-size: 1rem; margin-bottom: 0; font-weight: normal;\">Coffee of the Season:</h5>\n    <h3 style=\"font-size: 1.5rem; font-weight: bold; margin-top: 0; margin-bottom: 0;\">\n      {{ product.metafields.custom.curated_subscription_now_roasting_title }}\n    </h3>\n    <!-- Desktop-Only Description -->\n    <p style=\"font-size: 1rem; margin-top: 10px; color: #333;\" class=\"desktop-description\">\n      {{ product.metafields.custom.curated_subscription_now_roasting_description }}\n    </p>\n  </div>\n\n  <!-- Right Column: 1:1 image container -->\n  <div style=\"flex: 0 0 120px; aspect-ratio: 1 / 1; max-width: 120px; overflow: hidden; border-radius: 4px;\">\n    <img \n      src=\"{{ product.metafields.custom.curated_subscription_now_roasting_image | img_url: '200x200' }}\" \n      alt=\"Now Roasting Image\" \n      style=\"width: 100%; height: 100%; object-fit: cover; margin-top: 0;\">\n  </div>\n</div>\n\n<!-- Mobile-Only Styles (via media query) -->\n<style>\n  @media (max-width: 767px) {\n    /* Apply flexbox for centering content */\n    .now-roasting-box {\n      display: flex;\n      flex-direction: column; /* Stack content vertically */\n      align-items: center; /* Center content horizontally */\n      justify-content: center; /* Center content vertically */\n      text-align: center; /* Center text */\n      padding: 20px;\n      margin-top: 10px; /* External margin on top only */\n      margin-left: 0;\n      margin-right: 0;\n      margin-bottom: 0; /* Removed margin on the bottom and sides */\n    }\n\n    /* Style the heading and subheading */\n    .now-roasting-box h5, \n    .now-roasting-box h3 {\n      margin: 0;\n    }\n\n    .now-roasting-box h5 {\n      font-size: 1.2rem;\n      margin-bottom: 5px;\n    }\n\n    .now-roasting-box h3 {\n      font-size: 1.4rem;\n      margin-bottom: 0; /* Ensure no space under h3 */\n    }\n\n    /* Make image responsive and centered */\n    .now-roasting-box img {\n      max-width: 100%;\n      height: auto;\n      margin-top: 0; /* Removed margin between text and image */\n      border-radius: 4px;\n    }\n\n    /* Hide the description on mobile */\n    .desktop-description {\n      display: none;\n    }\n  }\n\n  /* Desktop-Only Styles */\n  @media (min-width: 768px) {\n    /* Show the description and reduce font size on desktop */\n    .desktop-description {\n      display: block !important; /* Ensure the description is visible */\n      font-size: 0.875rem !important; /* Smaller text size on desktop */\n    }\n  }\n</style>"
+          }
+        }
+      },
+      "block_order": [
+        "e88686ca-4147-415e-9b5a-9f45c7981005",
+        "junip_product_reviews_ugc_junip_product_summary_qHCJpi",
+        "4fc82bea-8976-48b7-8635-baec6f92e78b",
+        "15e7b341-bf4a-428d-b4ca-427642e17288",
+        "liquid_KkyXrP"
+      ],
+      "settings": {
+        "product_sticky_enable": false,
+        "image_layout": "thumbnails-left",
+        "show_cart_bar": false,
+        "enable_zoom": false,
+        "enable_video_looping": false
+      }
+    },
+    "2e158891-8bb6-47c1-8f85-9219cf11288f": {
+      "type": "section-announcement",
+      "blocks": {
+        "template--14568547221586__2e158891-8bb6-47c1-8f85-9219cf11288f-1689717056375bbcea-0": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>20% OFF Your First Curated Subscription Bag</strong> | code: FIRST20</p>",
+            "target_url_enabled": false,
+            "target_url": "",
+            "target_referrer_enabled": false,
+            "target_referrer": "",
+            "target_device_enabled": false,
+            "target_device": "mobile"
+          }
+        },
+        "template--14568547221586__2e158891-8bb6-47c1-8f85-9219cf11288f-1689717056375bbcea-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>20% OFF Your First Curated Subscription Bag</strong> | code: FIRST20</p>",
+            "target_url_enabled": false,
+            "target_url": "",
+            "target_referrer_enabled": false,
+            "target_referrer": "",
+            "target_device_enabled": false,
+            "target_device": "mobile"
+          }
+        },
+        "61d0e681-e550-42b2-a420-4543ce4b70e3": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>20% OFF Your First Curated Subscription Bag</strong> | code: FIRST20</p>",
+            "target_url_enabled": false,
+            "target_url": "",
+            "target_referrer_enabled": false,
+            "target_referrer": "",
+            "target_device_enabled": false,
+            "target_device": "mobile"
+          }
+        }
+      },
+      "block_order": [
+        "template--14568547221586__2e158891-8bb6-47c1-8f85-9219cf11288f-1689717056375bbcea-0",
+        "template--14568547221586__2e158891-8bb6-47c1-8f85-9219cf11288f-1689717056375bbcea-1",
+        "61d0e681-e550-42b2-a420-4543ce4b70e3"
+      ],
+      "settings": {
+        "bg_color": "#000000",
+        "color": "#ffffff",
+        "layout": "marquee",
+        "speed": 7
+      }
+    },
+    "86b91f79-616f-4ab6-94f9-0e2b692a0061": {
+      "type": "section-hero",
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/Save-30-on-the-first-bag-PDP.jpg",
+        "mobile_image": "shopify://shop_images/Save-30-on-the-First-Subscription-Bag-PDP-m.jpg",
+        "bg_position": "center-center",
+        "height": "image-height",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "title": "",
+        "description": "",
+        "flex_align": "align--middle-center",
+        "text_color": "text-light",
+        "transparent": true,
+        "link_text": "",
+        "link": "",
+        "button_color": "btn--white",
+        "button_style": "hero__btn btn btn--large btn--outline caps"
+      }
+    },
+    "1655727412e639fc2e": {
+      "type": "product-reviews",
+      "settings": {
+        "heading": "The reviews are in"
+      }
+    },
+    "1653941899cca42c1b": {
+      "type": "section-related-products",
+      "settings": {
+        "heading": "You may also enjoy",
+        "default_collection": "best-sellers"
+      }
+    },
+    "section_image_with_text_xAgzxK": {
+      "type": "section-image-with-text",
+      "blocks": {
+        "text_XKJk9j": {
+          "type": "text",
+          "settings": {
+            "content_settings": "",
+            "preheading": "",
+            "title": "How to Brew",
+            "text": "<p>Discover and learn about the right brewing technique for you.</p>",
+            "preheading_size": "h6",
+            "heading_size": "h2",
+            "text_size": 3,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "padding": "",
+            "padding_top": "",
+            "content_vertical_position": "",
+            "text_color": "text-dark",
+            "preheading_color": "#000000",
+            "heading_color": "#000000",
+            "bg_color": "#ffffff",
+            "button_text": "Learn more",
+            "button_url": "shopify://pages/brew-guides",
+            "button_color": "btn--primary",
+            "button_style": "hero__btn btn btn--large"
+          }
+        },
+        "image_n3NhrL": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Brew-Guides-Equator-Coffees-NAV.jpg",
+            "image_with": "section-one-half",
+            "bg_position": "center-center",
+            "margin_left": 0,
+            "margin_right": 0,
+            "overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "text_under_image": false,
+            "title": "",
+            "heading_size": "h1",
+            "description": "",
+            "flex_align": "align--middle-center",
+            "text_color": "text-light",
+            "transparent": true,
+            "link_text": "",
+            "product_for_link": "",
+            "btn_text_transform": "uppercase",
+            "link": "",
+            "button_color": "btn--white",
+            "button_style": "hero__btn btn btn--large btn--outline caps"
+          }
+        }
+      },
+      "block_order": [
+        "text_XKJk9j",
+        "image_n3NhrL"
+      ],
+      "name": "Image with text",
+      "settings": {
+        "height": "image-height",
+        "padding": "none",
+        "borders": false,
+        "wrapper": false
+      }
+    },
+    "cs_flex_image_text_Lxmbe8": {
+      "type": "cs-flex-image-text",
+      "blocks": {
+        "text_JkADbx": {
+          "type": "text",
+          "settings": {
+            "text": "Drinking good coffee"
+          }
+        },
+        "image_ma64jH": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/EQ_Tiger_RED_916f6202-6346-4792-8532-ae1495615b30.png"
+          }
+        },
+        "text_qXbc8e": {
+          "type": "text",
+          "settings": {
+            "text": "leads to good things."
+          }
+        }
+      },
+      "block_order": [
+        "text_JkADbx",
+        "image_ma64jH",
+        "text_qXbc8e"
+      ],
+      "name": "CS Flex Image with Text",
+      "settings": {
+        "section_background": "",
+        "section_font_color": "#ed1c24",
+        "top_margin": 0,
+        "bottom_margin": 0,
+        "top_padding": 5,
+        "bottom_padding": 2
+      }
+    }
+  },
+  "order": [
+    "main",
+    "2e158891-8bb6-47c1-8f85-9219cf11288f",
+    "86b91f79-616f-4ab6-94f9-0e2b692a0061",
+    "1655727412e639fc2e",
+    "1653941899cca42c1b",
+    "section_image_with_text_xAgzxK",
+    "cs_flex_image_text_Lxmbe8"
+  ]
+}

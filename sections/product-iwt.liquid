@@ -1,0 +1,521 @@
+{%- if product.metafields.my_fields.enable_image_with_text_section -%}
+  {% liquid
+    assign blockList = ''
+    for block in section.blocks
+    assign blockList = blockList | append: block.type | append:','
+    endfor
+    assign blockArray = blockList | split: ","
+    
+    assign swaparoo_class = ''
+    if blockArray[0] != 'image' and  blockArray[1] == 'image' or blockArray[0] != 'video' and  blockArray[1] == 'video'
+    assign swaparoo_class = 'brick__section--reverse'
+    endif
+    
+    if section.settings.height == 'image-height'
+    assign padding_ratio = 1
+    if blockArray[0] == 'image'
+    assign padding_ratio = section.blocks[0].settings.image.aspect_ratio
+    elsif blockArray[1] == 'image'
+    assign padding_ratio = section.blocks[1].settings.image.aspect_ratio
+    endif
+    assign padding_ratio = 1 | divided_by: padding_ratio | times: 100 | append: '%'
+    endif
+    
+    assign border_class = ''
+    if section.settings.borders
+    assign border_class = 'brick--border'
+    endif
+    
+    assign margin_class = ''
+    if section.settings.padding
+    assign margin_class = 'brick--margin'
+    endif
+    
+    assign wrapper_class = ''
+    if section.settings.wrapper
+    assign wrapper_class = 'wrapper--brick'
+    endif
+    
+    assign transparent_header = false
+    assign non_image_block_types = 'text, newsletter, reviews, product, collection' | split: ','
+    unless non_image_block_types contains section.blocks[0].type and non_image_block_types contains section.blocks[1].type
+    assign transparent_header = true
+    endunless
+    
+    assign animation_anchor = '#brick-section--' | append: section.id
+  %}
+  
+  <section data-section-id="{{ section.id }}"
+           data-section-type="custom-content"
+           data-overflow-wrapper
+           {% if transparent_header %}data-overlay-header{% endif %}
+           style="--padding-ratio: {{ padding_ratio | default: '100%' }}"
+           id="brick-section--{{ section.id }}"
+           class="brick__section product-iwt brick--{{ section.blocks.size }} {{ margin_class }} {{ border_class }} {{ wrapper_class }} {{ section.settings.height }} {{ swaparoo_class }}">
+    {% for block in section.blocks %}
+      {% case block.type %}
+      {% when 'image' %}
+        {%- if block.settings.image != blank -%}
+          {% liquid
+            assign transparency_class = ''
+            if block.settings.transparent
+              assign transparency_class = 'hero__content--transparent'
+            endif
+            assign overlay_opacity = block.settings.overlay_opacity | times: 0.01
+          -%}
+          <div class="brick__block" data-overflow-frame {{ block.shopify_attributes }}>
+            <div class="brick__block__image wide-image js-overflow-container {{ block.settings.text_color }}">
+              <div class="hero__content__wrapper {{ block.settings.flex_align }} {{ transparency_class }}">
+                <div class="hero__content" data-overflow-content>
+                  {%- unless block.settings.title == '' -%}
+                    <h1 class="hero__title"
+                        data-aos="hero"
+                        data-aos-anchor="{{ animation_anchor }}"
+                        data-aos-order="1">{{ block.settings.title | escape }}</h1>
+                  {%- endunless -%}
+          
+                  {%- unless block.settings.description == '' -%}
+                    <p class="hero__description h5--body"
+                       data-aos="hero"
+                       data-aos-anchor="{{ animation_anchor }}"
+                       data-aos-order="2">
+                      {{ block.settings.description }}
+                    </p>
+                  {%- endunless -%}
+          
+                  {%- if block.settings.link_text != '' -%}
+                    <a class="{{ block.settings.button_style }} {{ block.settings.button_color }}"
+                       href="{{ block.settings.link }}"
+                       data-aos="hero"
+                       data-aos-anchor="{{ animation_anchor }}"
+                       data-aos-order="3">
+                      {{ block.settings.link_text | escape }}
+                    </a>
+                  {%- endif -%}
+                </div>
+        
+                {%- if block.settings.link != blank -%}
+                  {%- unless block.settings.link_text != blank -%}
+                    <a href="{{ block.settings.link }}" class="hero__content__link">&nbsp;</a>
+                  {%- endunless -%}
+                {%- endif -%}
+              </div>
+      
+              <div class="image-overlay" style="background-color:{{ block.settings.overlay_color }} !important; opacity:{{ overlay_opacity }};"></div>
+      
+              {%- render 'image-background', img_object: block.settings.image, frame_height_class: section.settings.height, bg_position: block.settings.bg_position -%}
+            </div>
+          </div>
+        {%- endif -%}
+      {% when 'text' %}
+        <div class="brick__block" data-prevent-transparent-header {{ block.shopify_attributes }}>
+          <div class="brick__block__text {{ block.settings.text_color }}" data-overflow-frame style="background-color: {{ block.settings.bg_color }};">
+            <div class="brick__block__text__inner">
+              <div class="text__standard {{ block.settings.align_text }}" data-overflow-content>
+                {% if block.settings.title != blank %}
+                  <h3 class="h3 standard__heading"
+                      data-aos="hero"
+                      data-aos-anchor="{{ animation_anchor }}"
+                      data-aos-order="1">
+                    {%- if block.settings.heading_icon != blank -%}
+                      {{ block.settings.heading_icon }}
+                    {%- endif -%}
+                    <span>{{ block.settings.title }}</span>
+                  </h3>
+                {% endif %}
+                {% assign font_size_class = block.settings.text_size | plus: 1 | prepend: 'font--' %}
+                {% if block.settings.subheading != blank %}
+                  <div class="h5 standard__subheading {{ font_size_class }}"
+                       data-aos="hero"
+                       data-aos-anchor="{{ animation_anchor }}"
+                       data-aos-order="2">{{ block.settings.subheading }}</div>
+                {% endif %}
+                {% if block.settings.text != blank %}
+                  
+                  <div class="standard__rte {{ font_size_class }}"
+                       data-aos="hero"
+                       data-aos-anchor="{{ animation_anchor }}"
+                       data-aos-order="3">{{ block.settings.text }}</div>
+                {% endif %}
+                
+                {% for i in (1..3) %}
+                  {%- assign icon_item_setting = "icon_item_" | append: i -%}
+                  {%- assign icon_item = block.settings[icon_item_setting] -%}
+                  {%- assign icon_label_setting = "icon_label_" | append: i -%}
+                  {%- assign icon_label = block.settings[icon_label_setting] -%}
+                  {%- assign icon_value_setting = "icon_value_" | append: i -%}
+                  {%- assign icon_value = block.settings[icon_value_setting] -%}
+                  
+                  {%- if icon_value != blank -%}
+                    <div class="product-iwt__icon-item"
+                         data-aos="hero"
+                         data-aos-anchor="{{ animation_anchor }}"
+                         data-aos-order="4">
+                      {%- if icon_item != blank -%}
+                        <div class="product-iwt__icon">
+                          <img src="{{ icon_item | img_url: 'master' }}" alt="{{ icon_item.alt | default: icon_label }}"/>
+                        </div>
+                      {%- endif -%}
+                      
+                      {%- if icon_label != blank -%}
+                        <span class="h5">{{ icon_label }}</span>
+                      {%- endif -%}
+                      
+                      <div>{{ icon_value }}</div>
+                    </div>
+                  {%- endif -%}
+                {% endfor %}
+                
+                {%- if block.settings.show_product_awards and product.metafields.my_fields.coffee_review_awards != blank -%}
+                  {%- assign coffee_review_awards = product.metafields.my_fields.coffee_review_awards.value -%}
+                  <ul class="product-iwt__awards unstyled">
+                    {%- for award in coffee_review_awards -%}
+                      {%- assign award_image_name = award | handleize | append: '.png' -%}
+                      {%- assign award_image = images[award_image_name] -%}
+                      
+                      <li class="product-iwt__awards-item">
+                        {%- if award_image != blank -%}
+                          <img src="{{ award_image | img_url: 'master' }}" alt="{{ award_image.alt | default: award }}">
+                        {%- endif -%}
+                        <div class="product-iwt__awards-label">{{ award }}</div>
+                      </li>
+                    {%- endfor -%}
+                  </ul>
+                {%- endif -%}
+              </div>
+            </div>
+          </div>
+        </div>
+      {% endcase %}
+    {% endfor %}
+    {% if section.blocks.size == 0 %}
+      {% render 'no-blocks' %}
+    {% endif %}
+  </section>
+{%- endif -%}
+
+
+{% schema %}
+{
+  "name": "Product image with text",
+  "templates": ["product"],
+  "max_blocks": 2,
+  "settings": [
+    {
+      "type": "select",
+      "id": "height",
+      "label": "Section height",
+      "default": "screen-height-one-half",
+      "options": [
+        { "value": "screen-height-full", "label": "Full screen height"},
+        { "value": "screen-height-three-quarters", "label": "3/4 of screen"},
+        { "value": "screen-height-two-thirds", "label": "2/3 of screen"},
+        { "value": "screen-height-one-half", "label": "1/2 of screen"},
+        { "value": "screen-height-one-third", "label": "1/3 of screen"},
+        { "value": "seven-fifty-height-hero", "label": "750px" },
+        { "value": "sixty-fifty-height-hero", "label": "650px" },
+        { "value": "five-fifty-height-hero", "label": "550px" },
+        { "value": "four-fifty-height-hero", "label": "450px" },
+        { "value": "image-height", "label": "Image height" }
+      ]
+    },
+    {
+      "type": "checkbox",
+      "id": "padding",
+      "label": "Add spacing",
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "borders",
+      "label": "Add borders",
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "wrapper",
+      "label": "Contain width",
+      "default": false
+    }
+  ],
+  "blocks": [
+      {
+        "type": "image",
+        "name": "Image",
+        "settings": [
+          {
+            "type": "image_picker",
+            "id": "image",
+            "label": "Image"
+          },
+          {
+            "type": "select",
+            "id": "bg_position",
+            "label": "Position",
+            "default": "center-center",
+            "options": [
+              { "label": "Top", "value": "center-top" },
+              { "label": "Right", "value": "right-center" },
+              { "label": "Center", "value": "center-center" },
+              { "label": "Left", "value": "left-center" },
+              { "label": "Bottom", "value": "center-bottom" }
+            ]
+          },
+          {
+            "type": "header",
+            "content": "Overlay"
+          },
+          {
+            "type": "range",
+            "id": "overlay_opacity",
+            "label": "Opacity",
+            "info": "Increase contrast for legible text.",
+            "min": 0,
+            "max": 100,
+            "step": 5,
+            "unit": "%",
+            "default":0
+          },
+          {
+            "type": "color",
+            "id": "overlay_color",
+            "label": "Overlay color",
+            "default": "#000"
+          },
+          {
+            "type": "header",
+            "content": "Text"
+          },
+          {
+            "type": "text",
+            "id": "title",
+            "label": "Heading",
+            "default": "Image with text"
+          },
+          {
+            "type": "textarea",
+            "id": "description",
+            "label": "Subheading",
+            "default": "Tell your brand's story through images."
+          },
+          {
+            "type": "select",
+            "id": "flex_align",
+            "label": "Block alignment",
+            "default": "align--middle-center",
+            "options": [
+              { "value": "align--top-left", "label": "Top left"},
+              { "value": "align--top-center", "label": "Top center"},
+              { "value": "align--top-right", "label": "Top right"},
+              { "value": "align--middle-left", "label": "Middle left"},
+              { "value": "align--middle-center", "label": "Absolute center"},
+              { "value": "align--middle-right", "label": "Middle right"},
+              { "value": "align--bottom-left", "label": "Bottom left"},
+              { "value": "align--bottom-center", "label": "Bottom center"},
+              { "value": "align--bottom-right", "label": "Bottom right"}
+            ]
+          },
+          {
+            "type": "select",
+            "id": "text_color",
+            "label": "Text color",
+            "default": "text-light",
+            "options": [
+              { "value": "text-light", "label": "White"},
+              { "value": "text-dark", "label": "Dark"}
+            ]
+          },
+          {
+            "type": "checkbox",
+            "id": "transparent",
+            "label": "Transparent background",
+            "default": true
+          },
+          {
+            "type": "header",
+            "content": "Button"
+          },
+          {
+            "type": "text",
+            "id": "link_text",
+            "label": "Text",
+            "default": "View products",
+            "info": "Leave blank to link entire image"
+          },
+          {
+            "type": "url",
+            "id": "link",
+            "label": "Link"
+          },
+          {
+            "type": "select",
+            "id": "button_color",
+            "label": "Color",
+            "default": "btn--white",
+            "options": [
+              {"value": "btn--primary", "label": "Bright accent"},
+              {"value": "btn--secondary", "label": "Secondary accent"},
+              {"value": "btn--link", "label": "Link color"},
+              {"value": "btn--neutral", "label": "Text color"},
+              {"value": "btn--black", "label": "Black"},
+              {"value": "btn--white", "label": "White"}
+            ]
+          },
+          {
+            "type": "select",
+            "id": "button_style",
+            "label": "Style",
+            "default": "hero__btn btn btn--large btn--outline caps",
+            "options": [
+              {"value": "caps--large", "label": "Capitalized text"},
+              {"value": "hero__btn btn btn--input caps", "label": "Small button"},
+              {"value": "hero__btn btn btn--large caps", "label": "Large button"},
+              {"value": "hero__btn btn btn--input btn--outline caps", "label": "Small outline button"},
+              {"value": "hero__btn btn btn--large btn--outline caps", "label": "Large outline button"}
+            ]
+          }
+        ]
+      },
+      {
+      "type": "text",
+      "name": "Text",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Heading",
+          "default": "Text block"
+        },
+        {
+          "type": "textarea",
+          "id": "heading_icon",
+          "label": "Heading icon"
+        },
+        {
+          "type": "richtext",
+          "id": "subheading",
+          "label": "Subheading"
+        },
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "Text",
+          "default": "<p>Use this text to share information about your brand with your customers. Describe a product, share announcements, or welcome customers to your store.</p>"
+        },
+        {
+          "type": "select",
+          "id": "align_text",
+          "label": "Text alignment",
+          "default": "text-left",
+          "options": [
+            {"value": "text-left","label": "Left"},
+            {"value": "text-center","label": "Centered"}
+          ]
+        },
+        {
+          "type":  "range",
+          "id":    "text_size",
+          "label": "Text size",
+          "min":    1,
+          "max":    5,
+          "step":   1,
+          "default":2
+        },
+        {
+          "type": "header",
+          "content": "Style"
+        },
+        {
+          "type": "select",
+          "id": "text_color",
+          "label": "Text color",
+          "default": "text-dark",
+          "options": [
+            { "value": "text-light", "label": "White"},
+            { "value": "text-dark", "label": "Dark"}
+          ]
+        },
+        {
+          "type": "color",
+          "id": "bg_color",
+          "label": "Background",
+          "default": "#ffffff"
+        },
+        {
+          "type": "header",
+          "content": "Icons list"
+        },
+        {
+          "type": "image_picker",
+          "id": "icon_item_1",
+          "label": "Icon 1"
+        },
+        {
+          "type": "text",
+          "id": "icon_label_1",
+          "label": "Label 1"
+        },
+        {
+          "type": "richtext",
+          "id": "icon_value_1",
+          "label": "Value 1"
+        },
+        {
+          "type": "image_picker",
+          "id": "icon_item_2",
+          "label": "Icon 2"
+        },
+        {
+          "type": "text",
+          "id": "icon_label_2",
+          "label": "Label 2"
+        },
+        {
+          "type": "richtext",
+          "id": "icon_value_2",
+          "label": "Value 2"
+        },
+        {
+          "type": "image_picker",
+          "id": "icon_item_3",
+          "label": "Icon 3"
+        },
+        {
+          "type": "text",
+          "id": "icon_label_3",
+          "label": "Label 3"
+        },
+        {
+          "type": "richtext",
+          "id": "icon_value_3",
+          "label": "Value 3"
+        },
+        {
+          "type": "header",
+          "content": "Product awards",
+          "info": "Metafields value"
+        },
+        {
+          "type": "checkbox",
+          "id": "show_product_awards",
+          "label": "Show"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product image with text",
+      "category": "Image",
+      "blocks": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

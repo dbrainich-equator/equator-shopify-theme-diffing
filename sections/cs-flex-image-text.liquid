@@ -1,0 +1,182 @@
+<!-- /sections/footer.liquid -->
+
+{%- style -%}
+	#shopify-section-{{ section.id }} {
+		margin-top: {{ section.settings.top_margin }}rem;
+    margin-bottom: {{ section.settings.bottom_margin }}rem;
+    padding-top: {{ section.settings.top_padding }}rem;
+    padding-bottom: {{ section.settings.bottom_padding }}rem;
+		{% if section.settings.section_background != blank %}
+			background: {{ section.settings.section_background }};
+		{% endif %}
+		h2, h3, h4, h5, h6, p, li, span, a {
+			color: {{ section.settings.section_font_color }};
+		}
+		.container {
+			padding: 0 1rem;
+			max-width: 100%;			
+			margin: 0 auto;
+		}
+		.flex {
+			display: flex;
+			gap: 1.6rem;
+			flex-wrap: wrap;
+			align-items: center;		
+			justify-content: center;
+			.title {
+				font-size: 1.6rem;
+				font-weight: 600;
+				margin: 0;
+			}
+			img {
+				max-width: 10rem;
+				width: 100%;
+				height: auto;
+				object-fit: contain;				
+			}
+		}		
+	}
+	@media screen and (max-width: 990px) {
+		#shopify-section-{{ section.id }} {
+			margin-top: calc({{ section.settings.top_margin }}rem / 1.4);
+      margin-bottom: calc({{ section.settings.bottom_margin }}rem / 1.4);
+      padding-top: calc({{ section.settings.top_padding }}rem / 1.4);
+      padding-bottom: calc({{ section.settings.bottom_padding }}rem / 1.4);			
+		}
+	}
+	@media screen and (max-width: 768px) {
+		#shopify-section-{{ section.id }} {
+			.flex {
+				gap: 0.8rem;
+				.title {
+					font-size: 14px;
+				}
+				img {
+					max-width: 3rem;
+				}
+			}
+		}
+	}
+	@media screen and (max-width: 390px) {
+		#shopify-section-{{ section.id }} {
+			.flex {
+				gap: 0.6rem;
+				.title {
+					font-size: 12px;
+				}
+				img {
+					max-width: 2.4rem;
+				}
+			}
+		}
+	}
+{%- endstyle -%}
+
+<div class="container">
+	<div class="flex">
+		{% for block in section.blocks %}
+			{% case block.type %}
+				{% when 'text' %}
+					<div class="block">
+						<p class="title">{{ block.settings.text }}</p>
+					</div>
+				{% when 'image' %}
+					<div class="block">
+						{{ block.settings.image | image_url: width: 600 | image_tag }}
+					</div>
+			{% endcase %}
+		{% endfor %}
+	</div>
+</div>
+
+{% schema %}
+{
+  "name": "CS Flex Image with Text",
+  "settings": [
+		{
+      "label": "Section background",
+      "type": "color",
+      "id": "section_background"
+    },
+		{
+      "label": "Section font color",
+      "type": "color",
+      "id": "section_font_color",
+			"default": "#fff"
+    },
+    {
+      "type": "header",
+      "content": "Margins and Paddings"
+    },
+    {
+      "type": "range",
+      "id": "top_margin",
+      "label": "Top Margin",
+      "min": 0,
+      "max": 20,
+      "unit": "rem",
+      "step": 0.5,
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "bottom_margin",
+      "label": "Bottom Margin",
+      "min": 0,
+      "max": 20,
+      "unit": "rem",
+      "step": 0.5,
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "top_padding",
+      "label": "Top Padding",
+      "min": 0,
+      "max": 20,
+      "unit": "rem",
+      "step": 0.5,
+      "default": 4
+    },
+    {
+      "type": "range",
+      "id": "bottom_padding",
+      "label": "Bottom Padding",
+      "min": 0,
+      "max": 20,
+      "unit": "rem",
+      "step": 0.5,
+      "default": 4
+    }
+  ],
+  "blocks" : [
+    {
+      "type": "text",
+      "name": "Text",
+      "settings": [
+        {
+					"type": "text",
+					"id": "text",
+					"label": "Text"
+				}
+      ]
+    },
+		{
+			"type": "image",
+			"name": "Image",
+			"settings": [
+				{
+					"type": "image_picker",
+					"id": "image",
+					"label": "Image"
+				}
+			]
+		}
+  ],
+	"presets": [
+    {
+      "name": "CS Flex Image with Text"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,323 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "1661556093e35984e5": {
+      "type": "section-hero",
+      "settings": {
+        "image": "shopify://shop_images/Equator-Coffees-Chemex-Brew-Guide.jpg",
+        "mobile_image": "shopify://shop_images/Equator-Coffees-Chemex-Brew-Guide.jpg",
+        "bg_position": "center-center",
+        "height": "screen-height-one-third",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "title": "",
+        "description": "",
+        "flex_align": "align--middle-center",
+        "text_color": "text-light",
+        "transparent": true,
+        "link_text": "",
+        "link": "",
+        "button_color": "btn--white",
+        "button_style": "hero__btn btn btn--large btn--outline caps"
+      }
+    },
+    "dea5a447-863a-4dc6-a813-bfa6b5e1a874": {
+      "type": "section-rich-text",
+      "settings": {
+        "preheading": "Welcome to Equator",
+        "title": "Free Shipping on All $40+ Orders",
+        "text": "<p>Our coffees are sourced globally, purchased ethically, roasted fresh to order, and shipped to your door.</p>",
+        "preheading_size": "h1",
+        "heading_size": "h4",
+        "text_size": 2,
+        "blocks_heading_size": 2,
+        "text_columns": 1,
+        "align_text": "text-center",
+        "button_text": "",
+        "button_url": "",
+        "button_color": "btn--neutral",
+        "button_style": "caps--large",
+        "height": "margin--medium",
+        "width": "wrapper",
+        "paddings": "60px",
+        "headings_transform": "uppercase",
+        "headings_weight": "bold",
+        "preheading_color": "#ed1c24",
+        "heading_color": "#000000",
+        "text_color": "text-dark",
+        "bg_color": "#ffffff"
+      }
+    },
+    "1657008335ad614f6d": {
+      "type": "section-recommended-products",
+      "settings": {
+        "heading": "Shop Best Sellers",
+        "default_collection": "best-sellers",
+        "product_list": [
+          "starburst-diner-mug",
+          "specialized-water-bottle",
+          "aeropress-filters",
+          "bcause-artist-series-miir-tumbler",
+          "baratza-virtuoso-grinder"
+        ]
+      }
+    },
+    "165670732012ee94a8": {
+      "type": "section-image-with-text",
+      "blocks": {
+        "1656707320590877f7-1": {
+          "type": "text",
+          "settings": {
+            "content_settings": "",
+            "preheading": "",
+            "title": "Direct from the Source",
+            "text": "<p>Try incredible coffees from award-winning farms and co-ops across the world, roasted to accentuate their natural and unique flavors.</p>",
+            "preheading_size": "h6",
+            "heading_size": "h2",
+            "text_size": 2,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "padding": "brick__block__text--center-medium",
+            "padding_top": "",
+            "content_vertical_position": "",
+            "text_color": "text-dark",
+            "preheading_color": "#000000",
+            "heading_color": "#000000",
+            "bg_color": "#f7f7f7",
+            "button_text": "explore single origins",
+            "button_url": "shopify://collections/single-origin",
+            "button_color": "btn--primary",
+            "button_style": "hero__btn btn btn--large btn--outline"
+          }
+        },
+        "1656707320590877f7-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Single_Origin_0b967327-61d8-4fa5-a6da-633ca39a6cc9.jpg",
+            "image_with": "section-one-half",
+            "bg_position": "center-center",
+            "margin_left": 0,
+            "margin_right": 0,
+            "overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "text_under_image": false,
+            "title": "",
+            "heading_size": "h1",
+            "description": "",
+            "flex_align": "align--middle-center",
+            "text_color": "text-light",
+            "transparent": true,
+            "link_text": "",
+            "product_for_link": "",
+            "btn_text_transform": "uppercase",
+            "link": "",
+            "button_color": "btn--white",
+            "button_style": "hero__btn btn btn--large btn--outline caps"
+          }
+        }
+      },
+      "block_order": [
+        "1656707320590877f7-1",
+        "1656707320590877f7-0"
+      ],
+      "settings": {
+        "height": "screen-height-two-thirds",
+        "padding": "brick--margin-bottom",
+        "borders": false,
+        "wrapper": false
+      }
+    },
+    "16618975932becf27b": {
+      "type": "section-image-with-text",
+      "blocks": {
+        "1661897593cd1f0696-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/nicola-parisi_equator-coffee_fall2019_1184_c4b095d9-c535-4190-9846-09e94e31222d.jpg",
+            "image_with": "section-one-half",
+            "bg_position": "center-center",
+            "margin_left": 0,
+            "margin_right": 0,
+            "overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "text_under_image": false,
+            "title": "",
+            "heading_size": "h1",
+            "description": "",
+            "flex_align": "align--middle-center",
+            "text_color": "text-light",
+            "transparent": true,
+            "link_text": "",
+            "product_for_link": "",
+            "btn_text_transform": "uppercase",
+            "link": "",
+            "button_color": "btn--white",
+            "button_style": "hero__btn btn btn--large btn--outline caps"
+          }
+        },
+        "1661897593cd1f0696-1": {
+          "type": "text",
+          "settings": {
+            "content_settings": "",
+            "preheading": "",
+            "title": "Crafted by us, for you",
+            "text": "<p>Every artisan blend is crafted by our expert roasters to create perfectly balanced flavor profiles, enhancing each component for a well-rounded cup.</p>",
+            "preheading_size": "h6",
+            "heading_size": "h2",
+            "text_size": 2,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "padding": "brick__block__text--center-medium",
+            "padding_top": "",
+            "content_vertical_position": "",
+            "text_color": "text-dark",
+            "preheading_color": "#000000",
+            "heading_color": "#000000",
+            "bg_color": "#ffffff",
+            "button_text": "explore blends",
+            "button_url": "shopify://collections/blends",
+            "button_color": "btn--primary",
+            "button_style": "hero__btn btn btn--large btn--outline"
+          }
+        }
+      },
+      "block_order": [
+        "1661897593cd1f0696-0",
+        "1661897593cd1f0696-1"
+      ],
+      "settings": {
+        "height": "screen-height-two-thirds",
+        "padding": "brick--margin-bottom",
+        "borders": false,
+        "wrapper": false
+      }
+    },
+    "16619745717ad3c7fb": {
+      "type": "section-image-with-text",
+      "blocks": {
+        "166197457144e35c15-1": {
+          "type": "text",
+          "settings": {
+            "content_settings": "",
+            "preheading": "",
+            "title": "Subscribe & Save",
+            "text": "<p>Your coffee, your schedule. Never run out again.<br/><br/>Pick from our best-selling coffees or  experience a rotating selection of our roasters’ favorites and save 20% on your first bag when you subscribe.<br/><br/><em>All subscriptions over $40 ship free.</em></p>",
+            "preheading_size": "h6",
+            "heading_size": "h2",
+            "text_size": 2,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "padding": "brick__block__text--center-medium",
+            "padding_top": "brick__block__text--padding-top",
+            "content_vertical_position": "",
+            "text_color": "text-dark",
+            "preheading_color": "#000000",
+            "heading_color": "#000000",
+            "bg_color": "#f7f7f7",
+            "button_text": "subscribe & save",
+            "button_url": "shopify://collections/coffee-subscriptions",
+            "button_color": "btn--primary",
+            "button_style": "hero__btn btn btn--large btn--outline"
+          }
+        },
+        "166197457144e35c15-0": {
+          "type": "image",
+          "settings": {
+            "image_with": "section-one-half",
+            "bg_position": "center-center",
+            "margin_left": 0,
+            "margin_right": 0,
+            "overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "text_under_image": false,
+            "title": "",
+            "heading_size": "h1",
+            "description": "",
+            "flex_align": "align--middle-center",
+            "text_color": "text-light",
+            "transparent": true,
+            "link_text": "",
+            "product_for_link": "",
+            "btn_text_transform": "uppercase",
+            "link": "",
+            "button_color": "btn--white",
+            "button_style": "hero__btn btn btn--large btn--outline caps"
+          }
+        }
+      },
+      "block_order": [
+        "166197457144e35c15-1",
+        "166197457144e35c15-0"
+      ],
+      "settings": {
+        "height": "screen-height-two-thirds",
+        "padding": "brick--margin-bottom",
+        "borders": false,
+        "wrapper": false
+      }
+    },
+    "18e45e51-7ddc-40f1-9910-ebc909d84e9c": {
+      "type": "section-recommended-products",
+      "settings": {
+        "heading": "New Arrivals",
+        "default_collection": "new-arrivals",
+        "product_list": []
+      }
+    },
+    "cs_flex_image_text_HkMrfk": {
+      "type": "cs-flex-image-text",
+      "blocks": {
+        "text_PwJrVG": {
+          "type": "text",
+          "settings": {
+            "text": "Drinking good coffee"
+          }
+        },
+        "image_hFk8pH": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/EQ_Tiger_RED_916f6202-6346-4792-8532-ae1495615b30.png"
+          }
+        },
+        "text_cwFhyG": {
+          "type": "text",
+          "settings": {
+            "text": "leads to good things."
+          }
+        }
+      },
+      "block_order": [
+        "text_PwJrVG",
+        "image_hFk8pH",
+        "text_cwFhyG"
+      ],
+      "name": "CS Flex Image with Text",
+      "settings": {
+        "section_background": "",
+        "section_font_color": "#ed1c24",
+        "top_margin": 0,
+        "bottom_margin": 0,
+        "top_padding": 5,
+        "bottom_padding": 2
+      }
+    }
+  },
+  "order": [
+    "1661556093e35984e5",
+    "dea5a447-863a-4dc6-a813-bfa6b5e1a874",
+    "1657008335ad614f6d",
+    "165670732012ee94a8",
+    "16618975932becf27b",
+    "16619745717ad3c7fb",
+    "18e45e51-7ddc-40f1-9910-ebc909d84e9c",
+    "cs_flex_image_text_HkMrfk"
+  ]
+}

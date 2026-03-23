@@ -1,0 +1,442 @@
+{% comment %}
+ATB-SCHEMA{
+  "name": "Tab collections",
+  "id": "section-tab-collections",
+  "banner": "",
+  "icon": "",
+  "tags": "",
+  "description": "",
+  "class": "",
+  "settings": [
+    {
+      "type": "text",
+      "id": "section_id",
+      "label": "Section ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": ""
+    },
+    {
+      "label": "Heading",
+      "id": "atb_title",
+      "type": "text",
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "blocks",
+      "label": "Block ID",
+      "info": "Enter a unique ID with only letters and numbers, no spaces",
+      "default": "",
+      "repeatable": "Collection"
+    },
+    {
+      "label": "Tab heading",
+      "id": "block_title",
+      "type": "text",
+      "repeatable": "Collection",
+      "info": ""
+    },
+    {
+      "type": "collection",
+      "id": "block_featured_collection",
+      "label": "Collection",
+      "repeatable": "Collection",
+      "info": ""
+    },
+    {
+      "type": "checkbox",
+      "id": "block_show_image",
+      "label": "Show image",
+      "default": false,
+      "repeatable": "Collection",
+      "info": ""
+    },
+    {
+      "type": "image_picker",
+      "id": "block_image",
+      "label": "Image",
+      "repeatable": "Collection",
+      "info": ""
+    },
+    {
+      "type": "range",
+      "id": "block_overlay_opacity",
+      "label": "Opacity",
+      "info": "Increase contrast for legible text.",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "%",
+      "default": 0,
+      "repeatable": "Collection"
+    },
+    {
+      "type": "color",
+      "id": "block_overlay_color",
+      "label": "Overlay color",
+      "default": "#000",
+      "repeatable": "Collection",
+      "info": ""
+    },
+    {
+      "type": "wysiwyg",
+      "id": "block_description",
+      "label": "Description",
+      "repeatable": "Collection",
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "block_text_color",
+      "label": "Text color",
+      "default": "text-light",
+      "options": [
+        {
+          "value": "text-light",
+          "label": "White"
+        },
+        {
+          "value": "text-dark",
+          "label": "Dark"
+        }
+      ],
+      "repeatable": "Collection",
+      "info": ""
+    },
+    {
+      "type": "text",
+      "id": "block_link_text",
+      "label": "Text",
+      "default": "View products",
+      "info": "Leave blank to link entire image",
+      "repeatable": "Collection"
+    },
+    {
+      "type": "text",
+      "id": "block_link",
+      "label": "Link",
+      "repeatable": "Collection",
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "block_button_color",
+      "label": "Color",
+      "default": "btn--white",
+      "options": [
+        {
+          "value": "btn--primary",
+          "label": "Bright accent"
+        },
+        {
+          "value": "btn--secondary",
+          "label": "Secondary accent"
+        },
+        {
+          "value": "btn--link",
+          "label": "Link color"
+        },
+        {
+          "value": "btn--neutral",
+          "label": "Text color"
+        },
+        {
+          "value": "btn--black",
+          "label": "Black"
+        },
+        {
+          "value": "btn--white",
+          "label": "White"
+        }
+      ],
+      "repeatable": "Collection",
+      "info": ""
+    },
+    {
+      "type": "select",
+      "id": "block_button_style",
+      "label": "Style",
+      "default": "hero__btn btn btn--large btn--outline caps",
+      "options": [
+        {
+          "value": "caps--large",
+          "label": "Capitalized text"
+        },
+        {
+          "value": "hero__btn btn btn--input caps",
+          "label": "Small button"
+        },
+        {
+          "value": "hero__btn btn btn--large caps",
+          "label": "Large button"
+        },
+        {
+          "value": "hero__btn btn btn--input btn--outline caps",
+          "label": "Small outline button"
+        },
+        {
+          "value": "hero__btn btn btn--large btn--outline caps",
+          "label": "Large outline button"
+        }
+      ],
+      "repeatable": "Collection",
+      "info": ""
+    }
+  ],
+  "warnings": [
+    "repeating checkbox fields may not be properly handled",
+    "repeating range fields may not be properly handled",
+    "repeating image fields may not be properly handled"
+  ]
+}ATB-SCHEMA
+{% endcomment %}
+
+
+{%- include 'atb-render' field:'section_id' -%}
+{%- assign section_id = val -%}
+{%- include 'atb-render' field:'atb_title' -%}
+{%- assign atb_title = val -%}
+{%- include 'atb-render' field:'blocks' -%}
+{%- assign blocks = val -%}
+{%- include 'atb-render' field:'block_title' -%}
+{%- assign block_title = val -%}
+{%- include 'atb-render' field:'block_featured_collection' -%}
+{%- assign block_featured_collection = val -%}
+{%- include 'atb-render' field:'block_show_image' -%}
+{%- assign block_show_image = val -%}
+{%- include 'atb-render' field:'block_image' -%}
+{%- assign block_image = val -%}
+{%- include 'atb-render' field:'block_overlay_opacity' -%}
+{%- assign block_overlay_opacity = val -%}
+{%- include 'atb-render' field:'block_overlay_color' -%}
+{%- assign block_overlay_color = val -%}
+{%- include 'atb-render' field:'block_description' -%}
+{%- assign block_description = val -%}
+{%- include 'atb-render' field:'block_text_color' -%}
+{%- assign block_text_color = val -%}
+{%- include 'atb-render' field:'block_link_text' -%}
+{%- assign block_link_text = val -%}
+{%- include 'atb-render' field:'block_link' -%}
+{%- assign block_link = val -%}
+{%- include 'atb-render' field:'block_button_color' -%}
+{%- assign block_button_color = val -%}
+{%- include 'atb-render' field:'block_button_style' -%}
+{%- assign block_button_style = val -%}
+{%- assign no_image = images['no_image_comparison'] -%}
+
+<section id="shopify-section-{{section_id}}" class="shopify-section ">
+<!-- /sections/section-tab-collection.liquid -->
+{%- liquid
+  assign mobile_slider = "product-grid--mobile-slider"
+  assign layout_grid = 'product-grid--slider flickity-button-circle'
+  assign layout_grid_attributes = 'data-slider="' | append: section_id | append: '" data-infinite="false" data-cell-align="left" data-watch-css="true" data-group-cells="true"'
+
+  capture onboarding_products_one
+    for i in (1..6)
+      capture index
+        cycle 1,2,3,4,5,6
+      endcapture
+      assign layout_slide_attributes = 'data-slide="' | append: forloop.index0 | append: '" data-slide-index="' | append: forloop.index0 | append: '"'
+      render 'onboarding-product-grid-item', additional_attributes: layout_slide_attributes, index: index, placeholder_root: 'product-', grid_strings: 'one-quarter small--one-whole'
+    endfor
+  endcapture
+
+  capture onboarding_products_two
+    for i in (1..6)
+      capture index
+        cycle 6,5,4,3,2,1
+      endcapture
+      assign layout_slide_attributes = 'data-slide="' | append: forloop.index0 | append: '" data-slide-index="' | append: forloop.index0 | append: '"'
+      render 'onboarding-product-grid-item', additional_attributes: layout_slide_attributes, index: index, placeholder_root: 'product-', grid_strings: 'one-quarter small--one-whole'
+    endfor
+  endcapture
+-%}
+
+<section class="index-tab-collections layout--slider"
+  data-section-id="{{ section_id }}"
+  data-section-type="product-grid">
+
+  {%- if atb_title != blank -%}
+    <h2 class="grid__heading text-center"
+      data-aos="hero"
+      data-aos-anchor="{{ animation_anchor }}"
+      data-aos-order="1">{{ atb_title }}</h2>
+  {%- endif -%}
+
+  {%- if blocks.size > 0 -%}
+    {%- assign current_idx = 0 -%}
+
+    {%- if blocks.size > 2 -%}
+      {%- assign current_idx = 1 -%}
+    {%- endif -%}
+
+    <div class="tabs-collections" data-tabs-holder data-start-index="{{ current_idx }}">
+      {%- assign tabs_navigation = '' -%}
+      {%- assign tabs = '' -%}
+
+      {%- for block0 in blocks -%}
+{%- if block_show_image[forloop.index0] == blank -%}
+{%- assign my_checkbox0 = false -%}
+{%- else -%}
+{%- assign my_checkbox0 = true -%}
+{%- endif -%}
+{%- assign my_range0 = block_overlay_opacity[forloop.index0] | plus: 0 -%}
+{%- assign my_image_key0 = block_image[forloop.index0]| split: '/files/' | last -%}
+{%- assign my_image0 = images[my_image_key0] -%}
+        {%- assign featured_collection = collections[block_featured_collection[forloop.index0]] -%}
+        {%- assign featured_collection_title = block_title[forloop.index0] | default: featured_collection.title | default: 'Collection' -%}
+
+        {%- capture tabs_navigation -%}
+          {{ tabs_navigation }}
+
+          <li class="tab-link tab-link-{{ forloop.index0 }}"
+            data-focus-element
+            data-tab="{{ forloop.index0 }}"
+            data-block-id="{{ blocks[forloop.index0] }}"
+            tabindex="0"
+            data-aos="hero"
+            data-aos-order="1"
+            {{ block.shopify_attributes }}>
+            <span
+              data-aos="hero"
+              data-aos-anchor="{{ animation_anchor }}"
+              data-aos-order="1">{{ featured_collection_title }}</span>
+          </li>
+        {%- endcapture -%}
+
+        {%- capture tabs -%}
+          {{ tabs }}
+
+          <div class="tab-content tab-content-{{ forloop.index0 }}">
+            <div class="grid-container">
+              {%- assign grid_strings = 'one-quarter small--one-whole' -%}
+
+              {%- capture featured_image -%}
+                {%- if my_checkbox0 -%}
+                  {%- liquid
+                    assign grid_strings = ''
+                    assign overlay_opacity = my_range0 | times: 0.01
+                    assign link = block_link[forloop.index0] | default: featured_collection.url
+                    assign link_text = block_link_text[forloop.index0]
+                    if my_image0 != blank
+                      assign img_object = my_image0
+                    else
+                      assign img_object = 'blank.svg' | asset_url
+                    endif
+                  -%}
+
+                  {%- capture image_attributes -%}
+                    class="grid__heading-holder grid__heading-holder--end {{ block_text_color[forloop.index0] }} lazyload"
+                    aria-label="{{ my_image0.alt | strip_html | escape }}"
+                    role="img"
+                    data-aos="img-in"
+                    data-aos-delay="{{ animation_delay | times: 150 }}"
+                    data-aos-duration="{{ animation_delay | times: 100 | plus: 800 }}"
+                    data-aos-anchor="{{ animation_anchor }}"
+                    data-aos-easing="ease-out-quart"
+                    data-bgset="{% render 'bgset', image: img_object %}"
+                  {%- endcapture -%}
+
+                  {%- if link_text == blank and link != blank -%}
+                    <a href="{{ link }}" {{ image_attributes }}>
+                  {%- else -%}
+                    <div {{ image_attributes }}>
+                  {%- endif -%}
+
+                    <div class="image-overlay" style="background-color:{{ block_overlay_color[forloop.index0] }}; opacity:{{ overlay_opacity }};"></div>
+
+                    {%- if featured_collection.products.size > 0 -%}
+                      <span class="grid__counter"
+                        data-aos="hero"
+                        data-aos-anchor="{{ animation_anchor }}"
+                        data-aos-order="2">{{ 'general.products_with_count' | t: count: featured_collection.products.size }}</span>
+                    {%- endif -%}
+
+                    {%- if block_description[forloop.index0] != blank -%}
+                      <div class="grid__description"
+                        data-aos="hero"
+                        data-aos-anchor="{{ animation_anchor }}"
+                        data-aos-order="2">
+                        {{ block_description[forloop.index0] }}
+                      </div>
+                    {%- endif -%}
+
+                    {%- if link_text != blank -%}
+                      <div class="grid__btn-wrapper">
+                        <a class="{{ block_button_style[forloop.index0] }} {{ block_button_color[forloop.index0] }}"
+                          href="{{ link | default: '#' }}"
+                          data-aos="hero"
+                          data-aos-anchor="{{ animation_anchor }}"
+                          data-aos-order="3">
+                          {{ link_text | escape }}
+                        </a>
+                      </div>
+                    {%- endif -%}
+
+                  {%- if link_text == blank and link != blank -%}
+                    </a>
+                  {%- else -%}
+                    </div>
+                  {%- endif -%}
+                {%- endif -%}
+              {%- endcapture -%}
+
+              <div class="product-grid-outer">
+                <div class="product-grid{% if my_checkbox0 %} product-grid--slider-alt{% endif %} {{ mobile_slider }} {{ layout_grid }}{% unless settings.product_grid_outline %} product-grid--borderless{% endunless %}" data-arrows="true" data-arrow-position-middle {{ layout_grid_attributes }}>
+                  {% if my_checkbox0 %}
+                    <div class="product-item">
+                      {{ featured_image }}
+                    </div>
+                  {% endif %}
+
+                  {% if featured_collection.products.size > 0 %}
+                    {% for product in featured_collection.products limit: 50 %}
+                      {%- assign layout_slide_attributes = 'data-slide="' | append: forloop.index0 | append: '" data-slide-index="' | append: forloop.index0 | append: '"' -%}
+                      {% render 'product-card', product: product, animation_delay: forloop.index0, additional_attributes: layout_slide_attributes, index: forloop.index, grid_strings: grid_strings %}
+                    {% endfor %}
+                  {% else %}
+                    {% assign tab_index = forloop.index | modulo: 2 %}
+                    {% if tab_index == 0 %}
+                      {{ onboarding_products_one | replace: 'one-quarter small--one-whole', grid_strings }}
+                    {% else %}
+                      {{ onboarding_products_two | replace: 'one-quarter small--one-whole', grid_strings }}
+                    {% endif %}
+                  {% endif %}
+                </div>
+              </div>
+            </div>
+          </div>
+        {%- endcapture -%}
+      {%- endfor -%}
+
+      {%- if tabs_navigation != '' and blocks.size > 1 -%}
+        <div class="tabs__head tabs-collections__head"
+          data-aos="hero"
+          data-aos-anchor="{{ animation_anchor }}"
+          data-aos-order="1">
+          <ul class="tabs tabs--center" data-scrollbar data-scrollbar-slider>
+            {{ tabs_navigation }}
+          </ul>
+
+          <button type="button" class="tabs__arrow tabs__arrow--prev tabs-collections__arrow tabs-collections__arrow--prev is-hidden" data-scrollbar-arrow-prev>
+            <span class="visually-hidden">{{ 'products.general.see_all' | t }}</span>
+          </button>
+
+          <button type="button" class="tabs__arrow tabs__arrow--next tabs-collections__arrow tabs-collections__arrow--next is-hidden" data-scrollbar-arrow-next>
+            <span class="visually-hidden">{{ 'products.general.see_all' | t }}</span>
+          </button>
+        </div>
+      {%- endif -%}
+
+      {{ tabs }}
+    </div>
+  {%- else -%}
+    <div class="grid-container text-center">
+      {% render 'no-blocks' %}
+    </div>
+  {%- endif -%}
+
+</section>
+
+
+</section>
