@@ -1,1 +1,659 @@
-{"sections":{"165581737770beb50f":{"type":"section-slideshow","blocks":{"image_RHnxfe":{"type":"image","settings":{"layout_slide":"full-width","bg_position":"center-center","image":"shopify:\/\/shop_images\/20250410-Spring-Flash-Deals-LAUNCH-Homepage-Header.jpg","mobile_image":"shopify:\/\/shop_images\/20250410-Spring-Flash-Deals-LAUNCH-Homepage-Header-m.jpg","overlay_opacity":0,"overlay_color":"#000","title":"","description":"","flex_align":"align--middle-center","text_align":"inherit","content_paddings":"","text_color":"text-dark","transparent":true,"link_text":"","link":"shopify:\/\/collections\/spring-flash-deals"}},"image_9wgpGD":{"type":"image","settings":{"layout_slide":"full-width","bg_position":"center-center","image":"shopify:\/\/shop_images\/Super-Bloom-Blend-Homepage-Header.jpg","mobile_image":"shopify:\/\/shop_images\/Super-Bloom-Blend-Homepage-Header-m.jpg","overlay_opacity":0,"overlay_color":"#000000","title":"","description":"","flex_align":"align--middle-center","text_align":"inherit","content_paddings":"","text_color":"text-dark","transparent":true,"link_text":"","link":"shopify:\/\/pages\/super-bloom"}},"image_rF3hgh":{"type":"image","settings":{"layout_slide":"full-width","bg_position":"center-center","image":"shopify:\/\/shop_images\/20250404-Thailand-Mae-Suai-Natural-LAUNCH.jpg","mobile_image":"shopify:\/\/shop_images\/20250404-Thailand-Mae-Suai-Natural-LAUNCH-m.jpg","overlay_opacity":0,"overlay_color":"#000000","title":"","description":"","flex_align":"align--middle-center","text_align":"inherit","content_paddings":"","text_color":"text-dark","transparent":true,"link_text":"","link":"shopify:\/\/products\/thailand-mae-suai-natural"}},"77048db4-d953-4f17-82b5-2d3a477ca4a5":{"type":"image","settings":{"layout_slide":"full-width","bg_position":"center-center","image":"shopify:\/\/shop_images\/Subscribe-Save-Homepage-Header.jpg","mobile_image":"shopify:\/\/shop_images\/Subscribe-Save-Homepage-Header-m.jpg","overlay_opacity":0,"overlay_color":"#000000","title":"","description":"","flex_align":"align--middle-center","text_align":"inherit","content_paddings":"","text_color":"text-dark","transparent":true,"link_text":"","link":"shopify:\/\/pages\/equator-subscriptions"}},"image_bykwLf":{"type":"image","disabled":true,"settings":{"layout_slide":"full-width","bg_position":"center-center","image":"shopify:\/\/shop_images\/Anniversary-Blend-Coffee-Review-Homepage-Header.jpg","mobile_image":"shopify:\/\/shop_images\/Anniversary-Blend-Coffee-Review-Homepage-Header-m.jpg","overlay_opacity":0,"overlay_color":"#000000","title":"","description":"","flex_align":"align--middle-center","text_align":"inherit","content_paddings":"","text_color":"text-dark","transparent":true,"link_text":"","link":"shopify:\/\/pages\/anniversary-collection"}},"image_FYeKfL":{"type":"image","disabled":true,"settings":{"layout_slide":"full-width","bg_position":"center-center","image":"shopify:\/\/shop_images\/20250319-Java-Mount-Ijen-Orange-Bourbon-Anaerobic-Natural-LAUNCH.jpg","mobile_image":"shopify:\/\/shop_images\/20250319-Java-Mount-Ijen-Orange-Bourbon-Anaerobic-Natural-LAUNCH-m.jpg","overlay_opacity":0,"overlay_color":"#000000","title":"","description":"","flex_align":"align--middle-center","text_align":"inherit","content_paddings":"","text_color":"text-dark","transparent":true,"link_text":"","link":"shopify:\/\/products\/java-mount-ijen-orange-bourbon"}}},"block_order":["image_RHnxfe","image_9wgpGD","image_rF3hgh","77048db4-d953-4f17-82b5-2d3a477ca4a5","image_bykwLf","image_FYeKfL"],"settings":{"height":"image-height","transition":"slide","arrows_style":true,"dots_style":"circle","autoplay":true,"autoplay_speed":5}},"section_announcement_ky63JU":{"type":"section-announcement","blocks":{"text_hda6J9":{"type":"text","settings":{"text":"<p>Order by Today for Delivery by December 24th<\/p>","target_url_enabled":false,"target_url":"","target_referrer_enabled":false,"target_referrer":"","target_device_enabled":false,"target_device":"mobile"}},"text_9GkDgA":{"type":"text","settings":{"text":"<p>Free Shipping on any 2+ Items* with code: EQHOLIDAY<\/p>","target_url_enabled":false,"target_url":"","target_referrer_enabled":false,"target_referrer":"","target_device_enabled":false,"target_device":"mobile"}},"text_ywrchC":{"type":"text","disabled":true,"settings":{"text":"<p>Ending Today: $99+ Orders Get a Free 12oz. bag of ROC Blend<\/p>","target_url_enabled":false,"target_url":"","target_referrer_enabled":false,"target_referrer":"","target_device_enabled":false,"target_device":"mobile"}},"text_bjJcqC":{"type":"text","disabled":true,"settings":{"text":"<p>Ending Today: $149+ Orders Get a Free 20oz. MiiR Bottle<\/p>","target_url_enabled":false,"target_url":"","target_referrer_enabled":false,"target_referrer":"","target_device_enabled":false,"target_device":"mobile"}}},"block_order":["text_hda6J9","text_9GkDgA","text_ywrchC","text_bjJcqC"],"disabled":true,"settings":{"bg_color":"#000000","color":"#ffffff","layout":"marquee","speed":7}},"section_rich_text_GDy6dD":{"type":"section-rich-text","blocks":{"text_ixprEc":{"type":"text","settings":{"title":"","text":""}}},"block_order":["text_ixprEc"],"settings":{"preheading":"","title":"","text":"","preheading_size":"h6","heading_size":"h4","text_size":2,"blocks_heading_size":2,"text_columns":1,"align_text":"text-left","button_text":"","button_url":"","button_color":"btn--neutral","button_style":"caps--large","height":"margin--medium","width":"wrapper","paddings":"30px","headings_transform":"uppercase","headings_weight":"bold","preheading_color":"#000000","heading_color":"#000000","text_color":"text-dark","bg_color":"#ffffff"}},"17144177471423cc80":{"type":"apps","blocks":{"aidaptive_ai_personalization_app_block_Ffegwd":{"type":"shopify:\/\/apps\/aidaptive-ai-personalization\/blocks\/app-block\/41cdcafe-c6aa-4419-8687-05049922b86e","settings":{"heading":"OUR ROASTERS RECOMMEND","headingTag":"h2","headingClasses":"products-related__heading","productCount":4,"columnsDesktop":4,"columnsMobile":"2","productSpacing":0,"showCarouselButtons":false,"productItemClasses":"product_item product-item--borderless","productDetailsAlignment":"start","labelClasses":"product__grid__title h5","priceClasses":"product_price","showVendor":false,"forceZeroCents":true,"showCurrencyCode":false,"showAltImage":true,"showRatings":true,"showCustomLabel":false,"tagFilter":"","swatchBoxClasses":"disabled","swatchImageType":"option-icon","hoverBehavior":"RESET","swatchSize":0,"swatchSizeMobile":0,"hideUnavailableSwatches":false}}},"block_order":["aidaptive_ai_personalization_app_block_Ffegwd"],"settings":{"include_margins":false}},"165580146058ba0b55":{"type":"section-image-list","blocks":{"30d4bb26-1631-4c43-b466-c7bca1d58bb3":{"type":"image","settings":{"image":"shopify:\/\/shop_images\/Shop-Best-Sellers-Equator-Coffees.jpg","heading":"Best Sellers","link":"shopify:\/\/collections\/best-sellers"}},"072875d7-971f-4a77-a028-42bf80bc680b":{"type":"image","settings":{"image":"shopify:\/\/shop_images\/Shop-New-Arrivals-Equator-Coffees.jpg","heading":"New Arrivals","link":"shopify:\/\/collections\/new-arrivals"}},"632abb8b-0f3b-40d7-a03a-eaf32e30780f":{"type":"image","settings":{"image":"shopify:\/\/shop_images\/Shop-Single-Origin-Coffee-Equator-Coffees.jpg","heading":"Single Origins","link":"shopify:\/\/collections\/single-origin"}},"649d8f51-3590-4678-9f2d-c1b8ecc72647":{"type":"image","settings":{"image":"shopify:\/\/shop_images\/Fair-Trade-Organic-Category-Equator-Coffees.jpg","heading":"Fair Trade Organic","link":"shopify:\/\/collections\/fair-trade-certified"}},"929db727-fd32-45e0-8d18-3e765bd99d7f":{"type":"image","settings":{"image":"shopify:\/\/shop_images\/Seasonal-Blend-Category-Equator-Coffees-12oz.jpg","heading":"Seasonal blend","link":"shopify:\/\/pages\/super-bloom"}},"48ad100f-5256-4805-9a4d-2c8765203b71":{"type":"image","settings":{"image":"shopify:\/\/shop_images\/Shop-Coffee-Gifts-and-Gear-Equator-Coffees.jpg","heading":"Gifts & Gear","link":"shopify:\/\/collections\/gear"}}},"block_order":["30d4bb26-1631-4c43-b466-c7bca1d58bb3","072875d7-971f-4a77-a028-42bf80bc680b","632abb8b-0f3b-40d7-a03a-eaf32e30780f","649d8f51-3590-4678-9f2d-c1b8ecc72647","929db727-fd32-45e0-8d18-3e765bd99d7f","48ad100f-5256-4805-9a4d-2c8765203b71"],"settings":{"section_heading":"Shop by category","section_text":"","show_result_quantity":false}},"section_collection_GCXtBg":{"type":"section-collection","settings":{"heading":"New Arrivals","description":"","text_alignment":"center","link_text":"","link_url":"","button_color":"btn--black","button_style":"hero__btn btn btn--input btn--outline caps","featured_collection":"new-arrivals","grid":4,"rows":1,"layout_mobile":"carousel"}},"dac2eddf-00b7-42bd-a832-829b244f43ce":{"type":"section-h1-header","settings":{"preheading":"Roasted Fresh to Order","title":"Equator Coffees","text":"<p>Equator Coffees is a coffee roaster, cafe operator, and coffee farm owner. Founded in 1995, Equator is known for our 20+ year commitment to sustainably harvested coffee. Order our coffee online to experience Equator's dedication to coffee excellence from the comfort of home.<\/p>","preheading_size":"h6","heading_size":"h1","text_size":2,"blocks_heading_size":2,"text_columns":1,"align_text":"text-center","button_text":"","button_url":"","button_color":"btn--neutral","button_style":"caps--large","height":"margin--medium","width":"wrapper","toppadding":"60px","bottompadding":"60px","headings_transform":"uppercase","headings_weight":"bold","preheading_color":"#000000","heading_color":"#ed1c24","text_color":"text-dark","bg_color":"#f4f5f5"}},"section_hero_m3aFzp":{"type":"section-hero","settings":{"image":"shopify:\/\/shop_images\/Equator-Coffees-Sustainably-Sourced-Home-Page.jpg","mobile_image":"shopify:\/\/shop_images\/Equator-Coffees-Sustainably-Sourced-Home-Page.jpg","bg_position":"center-center","height":"image-height","overlay_opacity":0,"overlay_color":"#000000","title":"","description":"","flex_align":"align--middle-center","text_color":"text-light","transparent":true,"link_text":"","link":"","button_color":"btn--white","button_style":"hero__btn btn btn--large btn--outline caps"}},"16920604158c9e471a":{"type":"apps","blocks":{"92f5397f-cc57-4f4c-80c7-a0f4c0f3e0df":{"type":"shopify:\/\/apps\/junip\/blocks\/junip-reviews\/dc14f5a8-ed15-41b1-ad08-cfba23f9789b","settings":{"layout":"list","reviewsType":"product_reviews","showSummary":true,"reviewsCount":1,"containerClass":""}}},"block_order":["92f5397f-cc57-4f4c-80c7-a0f4c0f3e0df"],"settings":{"include_margins":false}},"image-with-text":{"type":"section-custom-content","blocks":{"image":{"type":"image","settings":{"image":"shopify:\/\/shop_images\/Coffee-Subscription-Unboxing-Equator-Coffees.jpg","bg_position":"center-center","overlay_opacity":0,"overlay_color":"#000000","title":"","description":"","flex_align":"align--middle-left","text_color":"text-light","transparent":true,"link_text":"","link":"shopify:\/\/pages\/equator-subscriptions","button_color":"btn--white","button_style":"hero__btn btn btn--large btn--outline caps"}},"text":{"type":"text","settings":{"subheading":"YOUR COFFEE. YOUR SCHEDULE.","title":"EQUATOR COFFEE SUBSCRIPTIONS","text":"<p>Expertly roasted coffees, delivered on your schedule. Subscribe to your favorite Equator coffee and <strong>start saving 10% on every bag.<\/strong><\/p>","text_size":2,"text_columns":1,"align_text":"text-left","text_color":"text-dark","bg_color":"#f4f5f5","button_text":"SUBSCRIBE TO A COFFEE","button_url":"shopify:\/\/pages\/equator-subscriptions","button_color":"btn--primary","button_style":"hero__btn btn btn--large"}}},"block_order":["image","text"],"settings":{"height":"screen-height-two-thirds","padding":false,"padding_bottom":false,"borders":false,"wrapper":false}},"1655800055b85d971d":{"type":"section-logo-list","blocks":{"1655800055625e91c2-2":{"type":"logo-item","settings":{"logo":"shopify:\/\/shop_images\/Forbes_logo.png","logo_width":70,"link":""}},"064dcdb1-b216-4bff-9f7f-2789d7ad5505":{"type":"logo-item","settings":{"logo":"shopify:\/\/shop_images\/CNN_underscored.png","logo_width":60,"link":""}},"logo_item_JKKPW9":{"type":"logo-item","settings":{"logo":"shopify:\/\/shop_images\/Rolling-Stone-Logo-Black.png","logo_width":100,"link":""}},"ad6f7e3b-8907-4604-a068-7a41c38d8a50":{"type":"logo-item","disabled":true,"settings":{"logo":"shopify:\/\/shop_images\/vice-logo-transparent_e07dcb6d-22cc-4d38-ba60-61ca511d94fd.png","logo_width":100,"link":""}},"75dfa59e-1c78-476c-a916-286d27193d5f":{"type":"logo-item","settings":{"logo":"shopify:\/\/shop_images\/Bon_Appetit_logo.png","logo_width":100,"link":""}},"60222892-060a-4dde-992f-5b84c326c81b":{"type":"logo-item","settings":{"logo":"shopify:\/\/shop_images\/CNET-Logo.png","logo_width":100,"link":""}},"1655800055625e91c2-0":{"type":"logo-item","disabled":true,"settings":{"logo":"shopify:\/\/shop_images\/Thrillist_Logo.png","logo_width":70,"link":""}},"8469f2c6-d85a-418a-bd3c-0f360c8bc99f":{"type":"logo-item","disabled":true,"settings":{"logo":"shopify:\/\/shop_images\/image_273_e8c1a9e4-705f-4ed3-85d8-0e11a8eaa1cf.png","logo_width":110,"link":""}}},"block_order":["1655800055625e91c2-2","064dcdb1-b216-4bff-9f7f-2789d7ad5505","logo_item_JKKPW9","ad6f7e3b-8907-4604-a068-7a41c38d8a50","75dfa59e-1c78-476c-a916-286d27193d5f","60222892-060a-4dde-992f-5b84c326c81b","1655800055625e91c2-0","8469f2c6-d85a-418a-bd3c-0f360c8bc99f"],"disabled":true,"settings":{"title":"“Best coffee subscription of the year”","bg_color":"#f4f5f5","heading_color":"#ed1c24","padding":"brick--padding"}},"custom_html_teLhW3":{"type":"custom-html","settings":{"html":"","show_padding":true}},"1655879512ac5b05c8":{"type":"video","settings":{"height":"video-height","cover_image":"shopify:\/\/shop_images\/Thumbnail-Sacacli_1.jpg","video_mp4":"","video_url":"https:\/\/youtu.be\/za49nqj6r5A","description":""}},"custom_html_JFnmcX":{"type":"custom-html","settings":{"html":"","show_padding":true}},"2k1G8P1EohYAd9VxhZDH1K":{"type":"sl-benefit-bar","blocks":{"0859508e-8894-4a16-ae91-94a1e52c8acb-1":{"type":"benefit_linktext","settings":{"text":"Free shipping","message_icon":"truck"}},"0859508e-8894-4a16-ae91-94a1e52c8acb-2":{"type":"benefit_linktext","settings":{"text":"24\/7 support","message_icon":"phone"}},"0859508e-8894-4a16-ae91-94a1e52c8acb-3":{"type":"benefit_linktext","settings":{"text":"Easy returns","message_icon":"usd-circle"}}},"block_order":["0859508e-8894-4a16-ae91-94a1e52c8acb-1","0859508e-8894-4a16-ae91-94a1e52c8acb-2","0859508e-8894-4a16-ae91-94a1e52c8acb-3"],"settings":{}}},"order":["2k1G8P1EohYAd9VxhZDH1K","165581737770beb50f","section_announcement_ky63JU","section_rich_text_GDy6dD","17144177471423cc80","165580146058ba0b55","section_collection_GCXtBg","dac2eddf-00b7-42bd-a832-829b244f43ce","section_hero_m3aFzp","16920604158c9e471a","image-with-text","1655800055b85d971d","custom_html_teLhW3","1655879512ac5b05c8","custom_html_JFnmcX"]}
+{
+  "sections": {
+    "165581737770beb50f": {
+      "type": "section-slideshow",
+      "blocks": {
+        "image_RHnxfe": {
+          "type": "image",
+          "settings": {
+            "layout_slide": "full-width",
+            "bg_position": "center-center",
+            "image": "shopify:\/\/shop_images\/20250410-Spring-Flash-Deals-LAUNCH-Homepage-Header.jpg",
+            "mobile_image": "shopify:\/\/shop_images\/20250410-Spring-Flash-Deals-LAUNCH-Homepage-Header-m.jpg",
+            "overlay_opacity": 0,
+            "overlay_color": "#000",
+            "title": "",
+            "description": "",
+            "flex_align": "align--middle-center",
+            "text_align": "inherit",
+            "content_paddings": "",
+            "text_color": "text-dark",
+            "transparent": true,
+            "link_text": "",
+            "link": "shopify:\/\/collections\/spring-flash-deals"
+          }
+        },
+        "image_9wgpGD": {
+          "type": "image",
+          "settings": {
+            "layout_slide": "full-width",
+            "bg_position": "center-center",
+            "image": "shopify:\/\/shop_images\/Super-Bloom-Blend-Homepage-Header.jpg",
+            "mobile_image": "shopify:\/\/shop_images\/Super-Bloom-Blend-Homepage-Header-m.jpg",
+            "overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "title": "",
+            "description": "",
+            "flex_align": "align--middle-center",
+            "text_align": "inherit",
+            "content_paddings": "",
+            "text_color": "text-dark",
+            "transparent": true,
+            "link_text": "",
+            "link": "shopify:\/\/pages\/super-bloom"
+          }
+        },
+        "image_rF3hgh": {
+          "type": "image",
+          "settings": {
+            "layout_slide": "full-width",
+            "bg_position": "center-center",
+            "image": "shopify:\/\/shop_images\/20250404-Thailand-Mae-Suai-Natural-LAUNCH.jpg",
+            "mobile_image": "shopify:\/\/shop_images\/20250404-Thailand-Mae-Suai-Natural-LAUNCH-m.jpg",
+            "overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "title": "",
+            "description": "",
+            "flex_align": "align--middle-center",
+            "text_align": "inherit",
+            "content_paddings": "",
+            "text_color": "text-dark",
+            "transparent": true,
+            "link_text": "",
+            "link": "shopify:\/\/products\/thailand-mae-suai-natural"
+          }
+        },
+        "77048db4-d953-4f17-82b5-2d3a477ca4a5": {
+          "type": "image",
+          "settings": {
+            "layout_slide": "full-width",
+            "bg_position": "center-center",
+            "image": "shopify:\/\/shop_images\/Subscribe-Save-Homepage-Header.jpg",
+            "mobile_image": "shopify:\/\/shop_images\/Subscribe-Save-Homepage-Header-m.jpg",
+            "overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "title": "",
+            "description": "",
+            "flex_align": "align--middle-center",
+            "text_align": "inherit",
+            "content_paddings": "",
+            "text_color": "text-dark",
+            "transparent": true,
+            "link_text": "",
+            "link": "shopify:\/\/pages\/equator-subscriptions"
+          }
+        },
+        "image_bykwLf": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "layout_slide": "full-width",
+            "bg_position": "center-center",
+            "image": "shopify:\/\/shop_images\/Anniversary-Blend-Coffee-Review-Homepage-Header.jpg",
+            "mobile_image": "shopify:\/\/shop_images\/Anniversary-Blend-Coffee-Review-Homepage-Header-m.jpg",
+            "overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "title": "",
+            "description": "",
+            "flex_align": "align--middle-center",
+            "text_align": "inherit",
+            "content_paddings": "",
+            "text_color": "text-dark",
+            "transparent": true,
+            "link_text": "",
+            "link": "shopify:\/\/pages\/anniversary-collection"
+          }
+        },
+        "image_FYeKfL": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "layout_slide": "full-width",
+            "bg_position": "center-center",
+            "image": "shopify:\/\/shop_images\/20250319-Java-Mount-Ijen-Orange-Bourbon-Anaerobic-Natural-LAUNCH.jpg",
+            "mobile_image": "shopify:\/\/shop_images\/20250319-Java-Mount-Ijen-Orange-Bourbon-Anaerobic-Natural-LAUNCH-m.jpg",
+            "overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "title": "",
+            "description": "",
+            "flex_align": "align--middle-center",
+            "text_align": "inherit",
+            "content_paddings": "",
+            "text_color": "text-dark",
+            "transparent": true,
+            "link_text": "",
+            "link": "shopify:\/\/products\/java-mount-ijen-orange-bourbon"
+          }
+        }
+      },
+      "block_order": [
+        "image_RHnxfe",
+        "image_9wgpGD",
+        "image_rF3hgh",
+        "77048db4-d953-4f17-82b5-2d3a477ca4a5",
+        "image_bykwLf",
+        "image_FYeKfL"
+      ],
+      "settings": {
+        "height": "image-height",
+        "transition": "slide",
+        "arrows_style": true,
+        "dots_style": "circle",
+        "autoplay": true,
+        "autoplay_speed": 5
+      }
+    },
+    "section_announcement_ky63JU": {
+      "type": "section-announcement",
+      "blocks": {
+        "text_hda6J9": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Order by Today for Delivery by December 24th<\/p>",
+            "target_url_enabled": false,
+            "target_url": "",
+            "target_referrer_enabled": false,
+            "target_referrer": "",
+            "target_device_enabled": false,
+            "target_device": "mobile"
+          }
+        },
+        "text_9GkDgA": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Free Shipping on any 2+ Items* with code: EQHOLIDAY<\/p>",
+            "target_url_enabled": false,
+            "target_url": "",
+            "target_referrer_enabled": false,
+            "target_referrer": "",
+            "target_device_enabled": false,
+            "target_device": "mobile"
+          }
+        },
+        "text_ywrchC": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Ending Today: $99+ Orders Get a Free 12oz. bag of ROC Blend<\/p>",
+            "target_url_enabled": false,
+            "target_url": "",
+            "target_referrer_enabled": false,
+            "target_referrer": "",
+            "target_device_enabled": false,
+            "target_device": "mobile"
+          }
+        },
+        "text_bjJcqC": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Ending Today: $149+ Orders Get a Free 20oz. MiiR Bottle<\/p>",
+            "target_url_enabled": false,
+            "target_url": "",
+            "target_referrer_enabled": false,
+            "target_referrer": "",
+            "target_device_enabled": false,
+            "target_device": "mobile"
+          }
+        }
+      },
+      "block_order": [
+        "text_hda6J9",
+        "text_9GkDgA",
+        "text_ywrchC",
+        "text_bjJcqC"
+      ],
+      "disabled": true,
+      "settings": {
+        "bg_color": "#000000",
+        "color": "#ffffff",
+        "layout": "marquee",
+        "speed": 7
+      }
+    },
+    "section_rich_text_GDy6dD": {
+      "type": "section-rich-text",
+      "blocks": {
+        "text_ixprEc": {
+          "type": "text",
+          "settings": {
+            "title": "",
+            "text": ""
+          }
+        }
+      },
+      "block_order": [
+        "text_ixprEc"
+      ],
+      "settings": {
+        "preheading": "",
+        "title": "",
+        "text": "",
+        "preheading_size": "h6",
+        "heading_size": "h4",
+        "text_size": 2,
+        "blocks_heading_size": 2,
+        "text_columns": 1,
+        "align_text": "text-left",
+        "button_text": "",
+        "button_url": "",
+        "button_color": "btn--neutral",
+        "button_style": "caps--large",
+        "height": "margin--medium",
+        "width": "wrapper",
+        "paddings": "30px",
+        "headings_transform": "uppercase",
+        "headings_weight": "bold",
+        "preheading_color": "#000000",
+        "heading_color": "#000000",
+        "text_color": "text-dark",
+        "bg_color": "#ffffff"
+      }
+    },
+    "17144177471423cc80": {
+      "type": "apps",
+      "blocks": {
+        "aidaptive_ai_personalization_app_block_Ffegwd": {
+          "type": "shopify:\/\/apps\/aidaptive-ai-personalization\/blocks\/app-block\/41cdcafe-c6aa-4419-8687-05049922b86e",
+          "settings": {
+            "heading": "OUR ROASTERS RECOMMEND",
+            "headingTag": "h2",
+            "headingClasses": "products-related__heading",
+            "productCount": 4,
+            "columnsDesktop": 4,
+            "columnsMobile": "2",
+            "productSpacing": 0,
+            "showCarouselButtons": false,
+            "productItemClasses": "product_item product-item--borderless",
+            "productDetailsAlignment": "start",
+            "labelClasses": "product__grid__title h5",
+            "priceClasses": "product_price",
+            "showVendor": false,
+            "forceZeroCents": true,
+            "showCurrencyCode": false,
+            "showAltImage": true,
+            "showRatings": true,
+            "showCustomLabel": false,
+            "tagFilter": "",
+            "swatchBoxClasses": "disabled",
+            "swatchImageType": "option-icon",
+            "hoverBehavior": "RESET",
+            "swatchSize": 0,
+            "swatchSizeMobile": 0,
+            "hideUnavailableSwatches": false
+          }
+        }
+      },
+      "block_order": [
+        "aidaptive_ai_personalization_app_block_Ffegwd"
+      ],
+      "settings": {
+        "include_margins": false
+      }
+    },
+    "165580146058ba0b55": {
+      "type": "section-image-list",
+      "blocks": {
+        "30d4bb26-1631-4c43-b466-c7bca1d58bb3": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Shop-Best-Sellers-Equator-Coffees.jpg",
+            "heading": "Best Sellers",
+            "link": "shopify:\/\/collections\/best-sellers"
+          }
+        },
+        "072875d7-971f-4a77-a028-42bf80bc680b": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Shop-New-Arrivals-Equator-Coffees.jpg",
+            "heading": "New Arrivals",
+            "link": "shopify:\/\/collections\/new-arrivals"
+          }
+        },
+        "632abb8b-0f3b-40d7-a03a-eaf32e30780f": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Shop-Single-Origin-Coffee-Equator-Coffees.jpg",
+            "heading": "Single Origins",
+            "link": "shopify:\/\/collections\/single-origin"
+          }
+        },
+        "649d8f51-3590-4678-9f2d-c1b8ecc72647": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Fair-Trade-Organic-Category-Equator-Coffees.jpg",
+            "heading": "Fair Trade Organic",
+            "link": "shopify:\/\/collections\/fair-trade-certified"
+          }
+        },
+        "929db727-fd32-45e0-8d18-3e765bd99d7f": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Seasonal-Blend-Category-Equator-Coffees-12oz.jpg",
+            "heading": "Seasonal blend",
+            "link": "shopify:\/\/pages\/super-bloom"
+          }
+        },
+        "48ad100f-5256-4805-9a4d-2c8765203b71": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Shop-Coffee-Gifts-and-Gear-Equator-Coffees.jpg",
+            "heading": "Gifts & Gear",
+            "link": "shopify:\/\/collections\/gear"
+          }
+        }
+      },
+      "block_order": [
+        "30d4bb26-1631-4c43-b466-c7bca1d58bb3",
+        "072875d7-971f-4a77-a028-42bf80bc680b",
+        "632abb8b-0f3b-40d7-a03a-eaf32e30780f",
+        "649d8f51-3590-4678-9f2d-c1b8ecc72647",
+        "929db727-fd32-45e0-8d18-3e765bd99d7f",
+        "48ad100f-5256-4805-9a4d-2c8765203b71"
+      ],
+      "settings": {
+        "section_heading": "Shop by category",
+        "section_text": "",
+        "show_result_quantity": false
+      }
+    },
+    "section_collection_GCXtBg": {
+      "type": "section-collection",
+      "settings": {
+        "heading": "New Arrivals",
+        "description": "",
+        "text_alignment": "center",
+        "link_text": "",
+        "link_url": "",
+        "button_color": "btn--black",
+        "button_style": "hero__btn btn btn--input btn--outline caps",
+        "featured_collection": "new-arrivals",
+        "grid": 4,
+        "rows": 1,
+        "layout_mobile": "carousel"
+      }
+    },
+    "dac2eddf-00b7-42bd-a832-829b244f43ce": {
+      "type": "section-h1-header",
+      "settings": {
+        "preheading": "Roasted Fresh to Order",
+        "title": "Equator Coffees",
+        "text": "<p>Equator Coffees is a coffee roaster, cafe operator, and coffee farm owner. Founded in 1995, Equator is known for our 20+ year commitment to sustainably harvested coffee. Order our coffee online to experience Equator's dedication to coffee excellence from the comfort of home.<\/p>",
+        "preheading_size": "h6",
+        "heading_size": "h1",
+        "text_size": 2,
+        "blocks_heading_size": 2,
+        "text_columns": 1,
+        "align_text": "text-center",
+        "button_text": "",
+        "button_url": "",
+        "button_color": "btn--neutral",
+        "button_style": "caps--large",
+        "height": "margin--medium",
+        "width": "wrapper",
+        "toppadding": "60px",
+        "bottompadding": "60px",
+        "headings_transform": "uppercase",
+        "headings_weight": "bold",
+        "preheading_color": "#000000",
+        "heading_color": "#ed1c24",
+        "text_color": "text-dark",
+        "bg_color": "#f4f5f5"
+      }
+    },
+    "section_hero_m3aFzp": {
+      "type": "section-hero",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Equator-Coffees-Sustainably-Sourced-Home-Page.jpg",
+        "mobile_image": "shopify:\/\/shop_images\/Equator-Coffees-Sustainably-Sourced-Home-Page.jpg",
+        "bg_position": "center-center",
+        "height": "image-height",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "title": "",
+        "description": "",
+        "flex_align": "align--middle-center",
+        "text_color": "text-light",
+        "transparent": true,
+        "link_text": "",
+        "link": "",
+        "button_color": "btn--white",
+        "button_style": "hero__btn btn btn--large btn--outline caps"
+      }
+    },
+    "16920604158c9e471a": {
+      "type": "apps",
+      "blocks": {
+        "92f5397f-cc57-4f4c-80c7-a0f4c0f3e0df": {
+          "type": "shopify:\/\/apps\/junip\/blocks\/junip-reviews\/dc14f5a8-ed15-41b1-ad08-cfba23f9789b",
+          "settings": {
+            "layout": "list",
+            "reviewsType": "product_reviews",
+            "showSummary": true,
+            "reviewsCount": 1,
+            "containerClass": ""
+          }
+        }
+      },
+      "block_order": [
+        "92f5397f-cc57-4f4c-80c7-a0f4c0f3e0df"
+      ],
+      "settings": {
+        "include_margins": false
+      }
+    },
+    "image-with-text": {
+      "type": "section-custom-content",
+      "blocks": {
+        "image": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Coffee-Subscription-Unboxing-Equator-Coffees.jpg",
+            "bg_position": "center-center",
+            "overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "title": "",
+            "description": "",
+            "flex_align": "align--middle-left",
+            "text_color": "text-light",
+            "transparent": true,
+            "link_text": "",
+            "link": "shopify:\/\/pages\/equator-subscriptions",
+            "button_color": "btn--white",
+            "button_style": "hero__btn btn btn--large btn--outline caps"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "subheading": "YOUR COFFEE. YOUR SCHEDULE.",
+            "title": "EQUATOR COFFEE SUBSCRIPTIONS",
+            "text": "<p>Expertly roasted coffees, delivered on your schedule. Subscribe to your favorite Equator coffee and <strong>start saving 10% on every bag.<\/strong><\/p>",
+            "text_size": 2,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "text_color": "text-dark",
+            "bg_color": "#f4f5f5",
+            "button_text": "SUBSCRIBE TO A COFFEE",
+            "button_url": "shopify:\/\/pages\/equator-subscriptions",
+            "button_color": "btn--primary",
+            "button_style": "hero__btn btn btn--large"
+          }
+        }
+      },
+      "block_order": [
+        "image",
+        "text"
+      ],
+      "settings": {
+        "height": "screen-height-two-thirds",
+        "padding": false,
+        "padding_bottom": false,
+        "borders": false,
+        "wrapper": false
+      }
+    },
+    "1655800055b85d971d": {
+      "type": "section-logo-list",
+      "blocks": {
+        "1655800055625e91c2-2": {
+          "type": "logo-item",
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/Forbes_logo.png",
+            "logo_width": 70,
+            "link": ""
+          }
+        },
+        "064dcdb1-b216-4bff-9f7f-2789d7ad5505": {
+          "type": "logo-item",
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/CNN_underscored.png",
+            "logo_width": 60,
+            "link": ""
+          }
+        },
+        "logo_item_JKKPW9": {
+          "type": "logo-item",
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/Rolling-Stone-Logo-Black.png",
+            "logo_width": 100,
+            "link": ""
+          }
+        },
+        "ad6f7e3b-8907-4604-a068-7a41c38d8a50": {
+          "type": "logo-item",
+          "disabled": true,
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/vice-logo-transparent_e07dcb6d-22cc-4d38-ba60-61ca511d94fd.png",
+            "logo_width": 100,
+            "link": ""
+          }
+        },
+        "75dfa59e-1c78-476c-a916-286d27193d5f": {
+          "type": "logo-item",
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/Bon_Appetit_logo.png",
+            "logo_width": 100,
+            "link": ""
+          }
+        },
+        "60222892-060a-4dde-992f-5b84c326c81b": {
+          "type": "logo-item",
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/CNET-Logo.png",
+            "logo_width": 100,
+            "link": ""
+          }
+        },
+        "1655800055625e91c2-0": {
+          "type": "logo-item",
+          "disabled": true,
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/Thrillist_Logo.png",
+            "logo_width": 70,
+            "link": ""
+          }
+        },
+        "8469f2c6-d85a-418a-bd3c-0f360c8bc99f": {
+          "type": "logo-item",
+          "disabled": true,
+          "settings": {
+            "logo": "shopify:\/\/shop_images\/image_273_e8c1a9e4-705f-4ed3-85d8-0e11a8eaa1cf.png",
+            "logo_width": 110,
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "1655800055625e91c2-2",
+        "064dcdb1-b216-4bff-9f7f-2789d7ad5505",
+        "logo_item_JKKPW9",
+        "ad6f7e3b-8907-4604-a068-7a41c38d8a50",
+        "75dfa59e-1c78-476c-a916-286d27193d5f",
+        "60222892-060a-4dde-992f-5b84c326c81b",
+        "1655800055625e91c2-0",
+        "8469f2c6-d85a-418a-bd3c-0f360c8bc99f"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "“Best coffee subscription of the year”",
+        "bg_color": "#f4f5f5",
+        "heading_color": "#ed1c24",
+        "padding": "brick--padding"
+      }
+    },
+    "custom_html_teLhW3": {
+      "type": "custom-html",
+      "settings": {
+        "html": "",
+        "show_padding": true
+      }
+    },
+    "1655879512ac5b05c8": {
+      "type": "video",
+      "settings": {
+        "height": "video-height",
+        "cover_image": "shopify:\/\/shop_images\/Thumbnail-Sacacli_1.jpg",
+        "video_mp4": "",
+        "video_url": "https:\/\/youtu.be\/za49nqj6r5A",
+        "description": ""
+      }
+    },
+    "custom_html_JFnmcX": {
+      "type": "custom-html",
+      "settings": {
+        "html": "",
+        "show_padding": true
+      }
+    },
+    "2k1G8P1EohYAd9VxhZDH1K": {
+      "type": "sl-benefit-bar",
+      "blocks": {
+        "0859508e-8894-4a16-ae91-94a1e52c8acb-1": {
+          "type": "benefit_linktext",
+          "settings": {
+            "text": "Free shipping",
+            "message_icon": "truck"
+          }
+        },
+        "0859508e-8894-4a16-ae91-94a1e52c8acb-2": {
+          "type": "benefit_linktext",
+          "settings": {
+            "text": "24\/7 support",
+            "message_icon": "phone"
+          }
+        },
+        "0859508e-8894-4a16-ae91-94a1e52c8acb-3": {
+          "type": "benefit_linktext",
+          "settings": {
+            "text": "Easy returns",
+            "message_icon": "usd-circle"
+          }
+        }
+      },
+      "block_order": [
+        "0859508e-8894-4a16-ae91-94a1e52c8acb-1",
+        "0859508e-8894-4a16-ae91-94a1e52c8acb-2",
+        "0859508e-8894-4a16-ae91-94a1e52c8acb-3"
+      ],
+      "settings": {}
+    }
+  },
+  "order": [
+    "2k1G8P1EohYAd9VxhZDH1K",
+    "165581737770beb50f",
+    "section_announcement_ky63JU",
+    "section_rich_text_GDy6dD",
+    "17144177471423cc80",
+    "165580146058ba0b55",
+    "section_collection_GCXtBg",
+    "dac2eddf-00b7-42bd-a832-829b244f43ce",
+    "section_hero_m3aFzp",
+    "16920604158c9e471a",
+    "image-with-text",
+    "1655800055b85d971d",
+    "custom_html_teLhW3",
+    "1655879512ac5b05c8",
+    "custom_html_JFnmcX"
+  ]
+}

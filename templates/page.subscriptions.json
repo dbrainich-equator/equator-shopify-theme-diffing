@@ -1,12 +1,3 @@
-/*
- * ------------------------------------------------------------
- * IMPORTANT: The contents of this file are auto-generated.
- *
- * This file may be updated by the Shopify admin theme editor
- * or related systems. Please exercise caution as any changes
- * made to this file may be overwritten.
- * ------------------------------------------------------------
- */
 {
   "sections": {
     "main": {
@@ -28,8 +19,8 @@
       "type": "section-hero",
       "disabled": true,
       "settings": {
-        "image": "shopify://shop_images/1.1_SUBSCRIBE_HEADER_1_c3762f26-f31f-4d1b-8fde-aa68dc6951cb.jpg",
-        "mobile_image": "shopify://shop_images/Subscribe_Header-Mobile_1_5756bb37-3944-4e0b-b55e-a4ef42f2799c.jpg",
+        "image": "shopify:\/\/shop_images\/1.1_SUBSCRIBE_HEADER_1_c3762f26-f31f-4d1b-8fde-aa68dc6951cb.jpg",
+        "mobile_image": "shopify:\/\/shop_images\/Subscribe_Header-Mobile_1_5756bb37-3944-4e0b-b55e-a4ef42f2799c.jpg",
         "bg_position": "center-center",
         "height": "image-height",
         "overlay_opacity": 0,
@@ -40,7 +31,7 @@
         "text_color": "text-light",
         "transparent": true,
         "link_text": "",
-        "link": "https://www.equatorcoffees.com/pages/equator-subscriptions#subscribe-today",
+        "link": "https:\/\/www.equatorcoffees.com\/pages\/equator-subscriptions#subscribe-today",
         "button_color": "btn--white",
         "button_style": "hero__btn btn btn--large btn--outline caps"
       }
@@ -49,7 +40,7 @@
       "type": "section-liquid",
       "disabled": true,
       "settings": {
-        "custom_liquid": "<style>\nvideo {\n    width: 100%;\n    height: auto;\n    display: block;\n    margin: 0 auto;\n}\n</style>\n<a href=\"#subscribe-today\" style=\"display: block;\">\n    <video muted autoplay playsinline loop>\n        <source src=\"https://cdn.shopify.com/videos/c/o/v/47583052d67b4dcca964a00a45c2987e.mp4\" type=\"video/mp4\">\n        <source src=\"/media/cc0-videos/websensepro.mp4\" type=\"video/mp4\">\n    </video>\n</a>",
+        "custom_liquid": "<style>\nvideo {\n    width: 100%;\n    height: auto;\n    display: block;\n    margin: 0 auto;\n}\n<\/style>\n<a href=\"#subscribe-today\" style=\"display: block;\">\n    <video muted autoplay playsinline loop>\n        <source src=\"https:\/\/cdn.shopify.com\/videos\/c\/o\/v\/47583052d67b4dcca964a00a45c2987e.mp4\" type=\"video\/mp4\">\n        <source src=\"\/media\/cc0-videos\/websensepro.mp4\" type=\"video\/mp4\">\n    <\/video>\n<\/a>",
         "heading": "",
         "text": "",
         "add_spacing": false
@@ -61,7 +52,7 @@
         "template--14568097972306__1ff3a0e7-98aa-4973-bde3-9a520bf16941-1689636795ab45dbaa-0": {
           "type": "text",
           "settings": {
-            "text": "<p><strong>20% OFF Your First Curated Subscription Bag</strong> | code: FIRST30</p>",
+            "text": "<p><strong>30% OFF Your First Curated Subscription Bag<\/strong> | code: FIRST30<\/p>",
             "target_url_enabled": false,
             "target_url": "",
             "target_referrer_enabled": false,
@@ -73,7 +64,7 @@
         "template--14568097972306__1ff3a0e7-98aa-4973-bde3-9a520bf16941-1689636795ab45dbaa-1": {
           "type": "text",
           "settings": {
-            "text": "<p><strong>20% OFF Your First Curated Subscription Bag</strong> | code: FIRST30</p>",
+            "text": "<p><strong>30% OFF Your First Curated Subscription Bag<\/strong> | code: FIRST30<\/p>",
             "target_url_enabled": false,
             "target_url": "",
             "target_referrer_enabled": false,
@@ -85,7 +76,7 @@
         "template--14568097972306__1ff3a0e7-98aa-4973-bde3-9a520bf16941-1689636795ab45dbaa-3": {
           "type": "text",
           "settings": {
-            "text": "<p><strong>20% OFF Your First Curated Subscription Bag</strong> | code: FIRST30</p>",
+            "text": "<p><strong>30% OFF Your First Curated Subscription Bag<\/strong> | code: FIRST30<\/p>",
             "target_url_enabled": false,
             "target_url": "",
             "target_referrer_enabled": false,
@@ -114,7 +105,7 @@
           "type": "logo-item",
           "disabled": true,
           "settings": {
-            "logo": "shopify://shop_images/Forbes_logo.png",
+            "logo": "shopify:\/\/shop_images\/Forbes_logo.png",
             "logo_width": 100,
             "link": ""
           }
@@ -122,7 +113,7 @@
         "template--14568097972306__a0720cbc-3590-4110-ac9b-711b8dad17c3-168963381550ad88d9-1": {
           "type": "logo-item",
           "settings": {
-            "logo": "shopify://shop_images/CNN_underscored.png",
+            "logo": "shopify:\/\/shop_images\/CNN_underscored.png",
             "logo_width": 80,
             "link": ""
           }
@@ -130,7 +121,7 @@
         "logo_item_wJJRxx": {
           "type": "logo-item",
           "settings": {
-            "logo": "shopify://shop_images/Rolling-Stone-Logo-Black.png",
+            "logo": "shopify:\/\/shop_images\/Rolling-Stone-Logo-Black.png",
             "logo_width": 110,
             "link": ""
           }
@@ -138,7 +129,7 @@
         "79c3633c-423d-4f7e-b2f5-1d43e34d1703": {
           "type": "logo-item",
           "settings": {
-            "logo": "shopify://shop_images/Bon_Appetit_logo.png",
+            "logo": "shopify:\/\/shop_images\/Bon_Appetit_logo.png",
             "logo_width": 100,
             "link": ""
           }
@@ -146,7 +137,7 @@
         "8faf2010-38ea-480a-979f-48cd18e73b13": {
           "type": "logo-item",
           "settings": {
-            "logo": "shopify://shop_images/CNET-Logo.png",
+            "logo": "shopify:\/\/shop_images\/CNET-Logo.png",
             "logo_width": 100,
             "link": ""
           }
@@ -171,7 +162,7 @@
       "settings": {
         "preheading": "How it Works",
         "title": "Curated Coffee Subscriptions",
-        "text": "<p>Start exploring a world of high-quality and sustainably-sourced coffees, curated by our expert roasters and delivered right to your door. Your first order will get roasted fresh to order and shipped as soon as you sign up.</p><p>Existing coffee subscribers can <a href=\"https://www.equatorcoffees.com/tools/recurring/get-subscription-access\" title=\"Manage my Subscription | Equator Coffees\">manage their subscriptions here</a>.</p>",
+        "text": "<p>Start exploring a world of high-quality and sustainably-sourced coffees, curated by our expert roasters and delivered right to your door. Your first order will get roasted fresh to order and shipped as soon as you sign up.<\/p><p>Existing coffee subscribers can <a href=\"https:\/\/www.equatorcoffees.com\/tools\/recurring\/get-subscription-access\" title=\"Manage my Subscription | Equator Coffees\">manage their subscriptions here<\/a>.<\/p>",
         "preheading_size": "h3",
         "heading_size": "h3",
         "text_size": 2,
@@ -254,7 +245,7 @@
     "89ffe57d-e1ae-4542-ad6e-7ffabc25fc61": {
       "type": "custom-html",
       "settings": {
-        "html": "<span id=\"subscribe-today\"></span>",
+        "html": "<span id=\"subscribe-today\"><\/span>",
         "show_padding": false
       }
     },
@@ -263,7 +254,7 @@
       "name": "Desktop Carousel",
       "settings": {
         "heading": "Popular Coffee Subscriptions",
-        "description": "<p>Subscribe & save 10% on every bag on your favorite coffee:</p>",
+        "description": "<p>Subscribe & save 10% on every bag on your favorite coffee:<\/p>",
         "text_alignment": "center",
         "link_text": "",
         "link_url": "",
@@ -278,7 +269,7 @@
       "disabled": true,
       "settings": {
         "heading": "Choose Your Preference",
-        "description": "<p>select a curated coffee box below</p>",
+        "description": "<p>select a curated coffee box below<\/p>",
         "text_alignment": "center",
         "link_text": "",
         "link_url": "",
@@ -347,7 +338,7 @@
       "type": "apps",
       "blocks": {
         "junip_product_reviews_ugc_junip_review_carousel_GYD373": {
-          "type": "shopify://apps/junip/blocks/junip-review-carousel/dc14f5a8-ed15-41b1-ad08-cfba23f9789b",
+          "type": "shopify:\/\/apps\/junip\/blocks\/junip-review-carousel\/dc14f5a8-ed15-41b1-ad08-cfba23f9789b",
           "settings": {
             "reviewsType": "product_reviews",
             "sortOrder": "mostRecent",
@@ -386,8 +377,8 @@
     "300e5cd7-dc54-425a-8be1-7855834a94fb": {
       "type": "section-hero",
       "settings": {
-        "image": "shopify://shop_images/1.1_SUBSCRIBE_TO_INDIVIDUAL_COFFEES_1_76cebdd5-b5b4-4706-8d39-4eece9c95d7a.jpg",
-        "mobile_image": "shopify://shop_images/1.8_FAVORITE-COFFEE-Mobile_1_5954fe8a-a946-4083-8321-0139ffec56b7.jpg",
+        "image": "shopify:\/\/shop_images\/1.1_SUBSCRIBE_TO_INDIVIDUAL_COFFEES_1_76cebdd5-b5b4-4706-8d39-4eece9c95d7a.jpg",
+        "mobile_image": "shopify:\/\/shop_images\/1.8_FAVORITE-COFFEE-Mobile_1_5954fe8a-a946-4083-8321-0139ffec56b7.jpg",
         "bg_position": "center-center",
         "height": "image-height",
         "overlay_opacity": 0,
@@ -398,7 +389,7 @@
         "text_color": "text-light",
         "transparent": true,
         "link_text": "",
-        "link": "shopify://collections/coffee-subscriptions",
+        "link": "shopify:\/\/collections\/coffee-subscriptions",
         "button_color": "btn--white",
         "button_style": "hero__btn btn btn--large btn--outline caps"
       }
@@ -407,10 +398,10 @@
       "type": "section-collection",
       "settings": {
         "heading": "Bestselling Subscriptions",
-        "description": "<p>Subscribe & save 10% on every bag:</p>",
+        "description": "<p>Subscribe & save 10% on every bag:<\/p>",
         "text_alignment": "center",
         "link_text": "Shop All Coffee Subscriptions",
-        "link_url": "shopify://collections/coffee-subscriptions",
+        "link_url": "shopify:\/\/collections\/coffee-subscriptions",
         "button_color": "btn--primary",
         "button_style": "hero__btn btn btn--input caps",
         "featured_collection": "coffee-subscriptions",
@@ -432,49 +423,49 @@
           "type": "question",
           "settings": {
             "title": "How do curated coffee subscriptions work?",
-            "content": "<p>For curated subscriptions, our expert coffee roasters curate a rotating selection of coffees within each category for you to recieve. These subscriptions are a phenomenal way to add variety into your coffee routine and explore a range of flavors, producers, and roasts within the Equator Coffees family. <br/><br/>Just select the Curated Subscription of your choice (ie. <a href=\"/products/curated-blend-subscription\" title=\"Curated Blend Subscription\">Curated Blend Subscription</a>), select your quantity and frequency, and get 20% off on your first bag with the code <em>FIRST20 </em>at checkout.<br/><br/> As soon as you order, our roasters will make their selection and begin roasting your coffee to be delivered fresh to your door.<br/><br/>When you subscribe, you're also eligible to receive VIP perks like early coffee access and exclusive discounts.</p>"
+            "content": "<p>For curated subscriptions, our expert coffee roasters curate a rotating selection of coffees within each category for you to recieve. These subscriptions are a phenomenal way to add variety into your coffee routine and explore a range of flavors, producers, and roasts within the Equator Coffees family. <br\/><br\/>Just select the Curated Subscription of your choice (ie. <a href=\"\/products\/curated-blend-subscription\" title=\"Curated Blend Subscription\">Curated Blend Subscription<\/a>), select your quantity and frequency, and get 30% off on your first bag with the code <em>FIRST30 <\/em>at checkout.<br\/><br\/> As soon as you order, our roasters will make their selection and begin roasting your coffee to be delivered fresh to your door.<br\/><br\/>When you subscribe, you're also eligible to receive VIP perks like early coffee access and exclusive discounts.<\/p>"
           }
         },
         "template--14317395345490__4421aa34-10c5-4eb4-9eeb-3cbbcc07e6fb-1669919860ae197d28-3": {
           "type": "question",
           "settings": {
             "title": "How much does a curated coffee subscription cost?",
-            "content": "<p>Equator subscriptions are billed per shipment and can be cancelled at any time.<br/><br/>Our curated subscriptions start as low as $16.50. Changing your preferred quantity and frequency will change the overall cost, but changing your preferred grind level is always complimentary.<br/><br/>We offer an ongoing promotion of 20% off the first bag when you start your first curated subscription (with code <em>FIRST20</em>). We think you'll love the experience and will stick with us! <br/><br/>Subscribers also receive discounted shipping on every subscription shipment, and free shipping on all orders over $40.</p>"
+            "content": "<p>Equator subscriptions are billed per shipment and can be cancelled at any time.<br\/><br\/>Our curated subscriptions start as low as $16.50. Changing your preferred quantity and frequency will change the overall cost, but changing your preferred grind level is always complimentary.<br\/><br\/>We offer an ongoing promotion of 30% off the first bag when you start your first curated subscription (with code <em>FIRST30<\/em>). We think you'll love the experience and will stick with us! <br\/><br\/>Subscribers also receive discounted shipping on every subscription shipment, and free shipping on all orders over $40.<\/p>"
           }
         },
         "09474ef6-03e1-437a-816e-f0a8825f61d6": {
           "type": "question",
           "settings": {
             "title": "Are your coffee subscriptions customizable?",
-            "content": "<p>Just about everything about your coffee subscription with us is customizable:<br/><br/>- <strong>Coffee: </strong>choose your preferred coffee category: <a href=\"/products/curated-blend-subscription\" title=\"Curated Blend Subscription\">Roaster Blends</a>, <a href=\"/products/curated-espresso-subscription\" title=\"Curated Espresso Subscription\">Espresso</a>, <a href=\"/products/curated-single-origin-subscription\" title=\"Curated Single Origin Subscription\">Single-Origin</a>, or <a href=\"/products/curated-fair-trade-organic-subscription\" title=\"Curated Fair Trade Organic Subscription\">100% Fair Trade Organic</a>.<br/><br/>- <strong>Frequency: </strong>choose your preferred frequency level: as often as once per week and as infrequently as every 8 weeks.<br/><br/>- <strong>Grind:</strong> select your preferred grind within five levels: Whole Bean, Coarse (French Press), Regular (Drip/Pour Over), Fine, or Espresso<br/><br/>- <strong>Size: </strong>choose between a 12oz bag or 2lb bag. 2lb bag customers save up to an extra 15% per oz!</p>"
+            "content": "<p>Just about everything about your coffee subscription with us is customizable:<br\/><br\/>- <strong>Coffee: <\/strong>choose your preferred coffee category: <a href=\"\/products\/curated-blend-subscription\" title=\"Curated Blend Subscription\">Roaster Blends<\/a>, <a href=\"\/products\/curated-espresso-subscription\" title=\"Curated Espresso Subscription\">Espresso<\/a>, <a href=\"\/products\/curated-single-origin-subscription\" title=\"Curated Single Origin Subscription\">Single-Origin<\/a>, or <a href=\"\/products\/curated-fair-trade-organic-subscription\" title=\"Curated Fair Trade Organic Subscription\">100% Fair Trade Organic<\/a>.<br\/><br\/>- <strong>Frequency: <\/strong>choose your preferred frequency level: as often as once per week and as infrequently as every 8 weeks.<br\/><br\/>- <strong>Grind:<\/strong> select your preferred grind within five levels: Whole Bean, Coarse (French Press), Regular (Drip\/Pour Over), Fine, or Espresso<br\/><br\/>- <strong>Size: <\/strong>choose between a 12oz bag or 2lb bag. 2lb bag customers save up to an extra 15% per oz!<\/p>"
           }
         },
         "b10c5fa5-9d49-42fb-ac0a-2f3a5e85ecd3": {
           "type": "question",
           "settings": {
             "title": "How fresh will my coffee be?",
-            "content": "<p>If you prefer your coffee to be freshly-roasted, then an Equator coffee subscription is perfect for you.<br/><br/>Every single coffee shipment is roasted fresh to order here at our roastery in San Rafael, CA and delivered right to your door.</p>"
+            "content": "<p>If you prefer your coffee to be freshly-roasted, then an Equator coffee subscription is perfect for you.<br\/><br\/>Every single coffee shipment is roasted fresh to order here at our roastery in San Rafael, CA and delivered right to your door.<\/p>"
           }
         },
         "9df0d98f-7cad-4dc8-85e3-50642e5f6916": {
           "type": "question",
           "settings": {
             "title": "Can I subscribe to a specific coffee?",
-            "content": "<p>Already have some favorite coffees at Equator? You're in luck!<br/><br/>You also have the option to subscribe to many of our year-round coffees directly — when you do, you'll save 10% on every bag.<br/><br/>Our full collection of subscription-eligible coffees <a href=\"/collections/subscription-coffees\" title=\"Subscribe & Save\">can be found here</a>.<br/><br/>To subscribe to your favorite coffee, just click on a specific coffee and select <em>Subscribe & Save. </em>You will receive 10% off every bag, discounted shipping, and can set the quantity and frequency to your preference.<br/><br/>When you subscribe, you're also eligible to receive VIP perks like early coffee access and exclusive discounts.</p>"
+            "content": "<p>Already have some favorite coffees at Equator? You're in luck!<br\/><br\/>You also have the option to subscribe to many of our year-round coffees directly — when you do, you'll save 10% on every bag.<br\/><br\/>Our full collection of subscription-eligible coffees <a href=\"\/collections\/subscription-coffees\" title=\"Subscribe & Save\">can be found here<\/a>.<br\/><br\/>To subscribe to your favorite coffee, just click on a specific coffee and select <em>Subscribe & Save. <\/em>You will receive 10% off every bag, discounted shipping, and can set the quantity and frequency to your preference.<br\/><br\/>When you subscribe, you're also eligible to receive VIP perks like early coffee access and exclusive discounts.<\/p>"
           }
         },
         "c5c007be-5690-4299-b4e1-dc9c6e0de3a4": {
           "type": "question",
           "settings": {
             "title": "How do I manage my subscription?",
-            "content": "<p>You can manage your existing coffee subscription here on our website by clicking on the profile icon on the upper right-hand of your screen— and selecting <a href=\"https://www.equatorcoffees.com/account/login?return_url=%2Faccount\" title=\"Log In to Equator Coffees\"><em>Manage my Subscription</em></a>. Here you will have the option to update your shipping info, billing info, adjust product quantities, pause your subscription, add one-time products to your next shipment to try, or make a cancellation.<br/><br/>For any issues accessing your subscriber portal, or issues making updates to your information, please contact our support team at: <a href=\"mailto:info@equatorcoffees.com\" target=\"_blank\">info@equatorcoffees.com</a>.</p>"
+            "content": "<p>You can manage your existing coffee subscription here on our website by clicking on the profile icon on the upper right-hand of your screen— and selecting <a href=\"https:\/\/www.equatorcoffees.com\/account\/login?return_url=%2Faccount\" title=\"Log In to Equator Coffees\"><em>Manage my Subscription<\/em><\/a>. Here you will have the option to update your shipping info, billing info, adjust product quantities, pause your subscription, add one-time products to your next shipment to try, or make a cancellation.<br\/><br\/>For any issues accessing your subscriber portal, or issues making updates to your information, please contact our support team at: <a href=\"mailto:info@equatorcoffees.com\" target=\"_blank\">info@equatorcoffees.com<\/a>.<\/p>"
           }
         },
         "e16ade9d-89fd-4c91-b714-642e3f0ae563": {
           "type": "question",
           "settings": {
             "title": "Can I gift a coffee subscription?",
-            "content": "<p>Yes, you can! Our Gift a Subscription offering <a href=\"/products/gift-a-coffee-subscription\" title=\"Gift a Coffee Subscription\">can be found here</a> and is a great way to introduce your friends and family to a variety of our coffees.<br/><br/>Each gift subscription includes a rotating monthly selection of our most popular and widely beloved coffees of the season for 3 months, curated by our expert roasters.<br/><br/>Unlike our other subscriptions, Gift a Subscription is a one-time charge only with no recurring fee or shipping charges. At the end of the 3 months, the subscription comes to an end and will not auto-renew.</p>"
+            "content": "<p>Yes, you can! Our Gift a Subscription offering <a href=\"\/products\/gift-a-coffee-subscription\" title=\"Gift a Coffee Subscription\">can be found here<\/a> and is a great way to introduce your friends and family to a variety of our coffees.<br\/><br\/>Each gift subscription includes a rotating monthly selection of our most popular and widely beloved coffees of the season for 3 months, curated by our expert roasters.<br\/><br\/>Unlike our other subscriptions, Gift a Subscription is a one-time charge only with no recurring fee or shipping charges. At the end of the 3 months, the subscription comes to an end and will not auto-renew.<\/p>"
           }
         }
       },

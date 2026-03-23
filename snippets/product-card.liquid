@@ -176,19 +176,37 @@
   {%- endcapture -%}
 
   <div class="product-item__image{% if double_img %} double__image{% endif %}" data-product-image>
-    <a class="product-link" href="{{ product_url }}" aria-label="{{ product.title | strip_html | escape }}" data-grid-link>
-      {% if product.media.size > 0 %}
-        <div class="product-item__bg lazyload"
-          data-grid-slide
-          data-aos="img-in"
-          data-aos-delay="{{ aos_image_delay }}"
-          data-aos-duration="{{ aos_image_duration }}"
-          data-aos-anchor="{{ animation_anchor }}"
-          data-aos-easing="ease-out-quart"
-          data-bgset="{% render 'bgset', image: product.featured_media.preview_image %}">&nbsp;</div>
-        {% if double_img %}
-          <div class="product-item__bg__under lazyload" data-bgset="{% render 'bgset', image: hover_image %}">&nbsp;</div>
-        {% endif %}
+    <a class="product-link" href="{{ product_url }}" aria-label="{{ product.title | strip_html | escape }}" data-grid-link>      
+			{% if product.media.size > 0 %}
+				{{
+					product.featured_media.preview_image
+					| image_url: width: 900
+					| image_tag:
+						class: 'product-item__bg',
+						widths: '180,360,540,720,900',
+						sizes: '(min-width: 768px) 33vw, 50vw',
+						loading: 'lazy',
+						data-grid-slide: true,
+						data-aos: 'img-in',
+						data-aos-delay: aos_image_delay,
+						data-aos-duration: aos_image_duration,
+						data-aos-anchor: animation_anchor,
+						data-aos-easing: 'ease-out-quart',
+						alt: product.title
+				}}
+
+				{% if double_img %}
+					{{
+						hover_image
+						| image_url: width: 900
+						| image_tag:
+							class: 'product-item__bg__under',
+							widths: '180,360,540,720,900',
+							sizes: '(min-width: 768px) 33vw, 50vw',
+							loading: 'lazy',
+							alt: product.title
+					}}
+				{% endif %}
       {% else %}
         {%- comment -%} Show "No image" if product has no media {%- endcomment -%}
         {%- assign image_url_pattern = product.featured_image | img_url: '540x' | replace: '_540x.', '_{width}x.' -%}

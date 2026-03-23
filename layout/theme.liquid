@@ -25,8 +25,8 @@
     </script>
     <!-- End Google Tag Manager -->
 
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0">
+    <meta charset="UTF-8">    
+		<meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="{{ settings.accent_secondary }}">
     <link rel="canonical" href="{{ canonical_url }}">
 
@@ -35,15 +35,13 @@
       window.JarvisMLOptions = { currencies: { USD: { showZeroCents: true } } };
     </script>
     <script async src="https://cdn.jarvisml.com/jarvisml-sdk.min.js?vertical=shopify"></script>
-    {{ 'aidaptive-styles.css' | asset_url | stylesheet_tag }}
+    {{ 'aidaptive-styles.css' | asset_url | stylesheet_tag: preload: true }}
 
     <!-- ======================= Broadcast Theme V3.1.0 ========================= -->
 
     <link rel="preconnect" href="https://cdn.shopify.com" crossorigin>
     <link rel="preconnect" href="https://fonts.shopify.com" crossorigin>
-    <link rel="preconnect" href="https://monorail-edge.shopifysvc.com" crossorigin>
-
-    <link rel="preload" href="{{ 'lazysizes.js' | asset_url }}" as="script">
+    
     <link rel="preload" href="{{ 'vendor.js' | asset_url }}" as="script">
     <link rel="preload" href="{{ 'theme.dev.js' | asset_url }}" as="script">
     <link rel="preload" href="{{ 'theme.dev.css' | asset_url }}" as="style">
@@ -81,7 +79,7 @@
 
     <!-- CSS ================================================================== -->
 
-    {{ 'font-settings.css' | asset_url | stylesheet_tag }}
+    {{ 'font-settings.css' | asset_url | stylesheet_tag: preload: true }}
 
     {% render 'css-variables' %}
 
@@ -397,14 +395,14 @@
     {% endif %}
 
     <!-- Theme Javascript ============================================================== -->
-    <script src="{{ 'lazysizes.js' | asset_url }}" async="async"></script>
+    <script src="{{ 'lazysizes.js' | asset_url }}" async></script>
     <script src="{{ 'vendor.js' | asset_url }}" defer="defer"></script>
     <script src="{{ 'theme.dev.js' | asset_url }}" defer="defer"></script>
 
     <!-- Shopify app scripts =========================================================== -->
 
     <!-- UserWay Accessibility============================================================== -->
-    <script src="https://cdn.userway.org/widget.js" data-account="8RFwT4uD14"></script>
+    {% comment %} <script src="https://cdn.userway.org/widget.js" data-account="8RFwT4uD14" defer></script> {% endcomment %}
 
     {{ content_for_header }}
   </head>
@@ -461,5 +459,21 @@
      <!-- Lane fallback -->
 <img src="https://app.getonlane.com/api/pixel?merchant=add20ea3-75b6-42b8-8281-90c7a1e89c8a&page={{ canonical_url }}" height="1" width="1" style="display:none;" alt="" referrerpolicy="no-referrer-when-downgrade" />
 
+		<script>
+			function loadUserWay() {
+				if (window.userwayLoaded) return;
+				window.userwayLoaded = true;
+
+				var s = document.createElement('script');
+				s.src = "https://cdn.userway.org/widget.js";
+				s.setAttribute("data-account", "8RFwT4uD14");
+				s.defer = true;
+				document.body.appendChild(s);
+			}
+
+			['scroll','click','mousemove','touchstart'].forEach(function(event) {
+				window.addEventListener(event, loadUserWay, { once: true });
+			});
+		</script>
   </body>
 </html>

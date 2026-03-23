@@ -49,8 +49,8 @@
   {% if expands %} 
     aria-haspopup="true" 
     aria-expanded="false"
-    data-hover-disclosure-toggle="dropdown-{{ key }}"
-    aria-controls="dropdown-{{ key }}"
+    data-hover-disclosure-toggle="dropdown-{{ link.title | strip_html | escape | handleize }}"
+    aria-controls="dropdown-{{ link.title | strip_html | escape | handleize }}"
   {% endif %}>
   <a href="{{ link.url }}" data-top-link class="navlink navlink--toplevel">
     <span class="navtext">{{ link.title | strip_html | escape }}</span>
@@ -58,7 +58,7 @@
   {% if expands %}
     <div class="header__dropdown"
       data-hover-disclosure
-      id="dropdown-{{ key }}">
+      id="dropdown-{{ link.title | strip_html | escape | handleize }}">
       <div class="header__dropdown__wrapper">
         <div class="header__dropdown__inner {% if wide_image %}wide-image{% endif %}">
           {%- if grandparent -%}

@@ -1,1 +1,251 @@
-{"sections":{"main":{"type":"main-page","disabled":true,"settings":{"subheading":"","show_title":true,"show_content":true,"text_size":2,"align_text":"text-center","height":"margin--small","width":"wrapper","text_color":"text-dark","bg_color":"#f7f7f7"}},"section_hero_7P9Ytc":{"type":"section-hero","settings":{"image":"shopify:\/\/shop_images\/Classes-Equator-Coffees.jpg","mobile_image":"shopify:\/\/shop_images\/Classes-Equator-Coffees-m.jpg","bg_position":"center-center","height":"image-height","overlay_opacity":50,"overlay_color":"#000000","title":"","description":"","flex_align":"align--middle-center","text_color":"text-light","transparent":true,"link_text":"","link":"","button_color":"btn--white","button_style":"hero__btn btn btn--large btn--outline caps"}},"section_h1_header_qbzAW7":{"type":"section-h1-header","settings":{"preheading":"Now Available in Marin County","title":"Specialty Coffee Classes","text":"<p>Discover the art and science of coffee with hands-on classes with Equator Coffees. Whether you’re a curious beginner or a passionate home brewer, our expert-led sessions will deepen your understanding of coffee and help you refine your skills. With small class sizes and interactive learning, you’ll gain the confidence to brew, taste, and enjoy coffee in a new way. Ready to learn? <\/p>","preheading_size":"h6","heading_size":"h1","text_size":2,"blocks_heading_size":2,"text_columns":1,"align_text":"text-center","button_text":"See All Our Classes","button_url":"https:\/\/www.eventbrite.com\/cc\/coffee-classes-4177433","button_color":"btn--primary","button_style":"hero__btn btn btn--input caps","height":"margin--medium","width":"wrapper","toppadding":"60px","bottompadding":"60px","headings_transform":"uppercase","headings_weight":"bold","preheading_color":"#000000","heading_color":"#ed1c24","text_color":"text-dark","bg_color":"#ffffff"}},"team-0":{"type":"section-columns","blocks":{"78c488be-7389-444b-9ef3-ee1165bc9d5b":{"type":"text_block","disabled":true,"settings":{"image":"shopify:\/\/shop_images\/Class-Intro-to-Coffee-and-Roastery-Tour-Equator-Coffees.jpg","bg_position":"center-center","title":"Intro to Coffee + Roastery Tour","title_uppercase":false,"text":"<h6><em>@ Equator Coffees Roastery (San Rafael, CA)<\/em><\/h6><p>Join us for an immersive introduction to the world of specialty coffee and a tour of the Equator Coffees roastery.<\/p><p><em>Next Class: September 19th (10am-12pm)<\/em><\/p><p><\/p>","button_text":"SIgn Up Now","button_url":"https:\/\/www.eventbrite.com\/e\/intro-to-coffee-roastery-tour-tickets-1406544535569","button_color":"btn--primary","button_style":"hero__btn btn btn--large caps","enable_video":false,"video_link":"https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"}},"person-2":{"type":"text_block","disabled":true,"settings":{"image":"shopify:\/\/shop_images\/Class-Better-Brewing-at-Home-Equator-Coffees.jpg","bg_position":"center-center","title":"Brewing for a Crowd","title_uppercase":false,"text":"<h6><em>@ Equator Coffees Training Lab (San Anselmo, CA)<\/em><\/h6><p>Explore the fundamentals of brewing exceptional pour over coffee at home and build your palate in the process.<\/p><p><em>Next Class: November 15th (11am-1pm)<\/em><\/p><p><\/p>","button_text":"Sign Up Now","button_url":"https:\/\/www.eventbrite.com\/e\/brewing-for-a-crowd-tickets-1406546350999","button_color":"btn--primary","button_style":"hero__btn btn btn--large caps","enable_video":false,"video_link":"https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"}},"person-1":{"type":"text_block","settings":{"image":"shopify:\/\/shop_images\/Class-Espresso-and-Milk-101-Equator-Coffees.jpg","bg_position":"center-center","title":"Espresso & Milk 101","title_uppercase":false,"text":"<h6><em>@ Equator Coffees Training Lab (San Anselmo, CA)<\/em><\/h6><p>Learn to craft cafe-quality espresso at home, whether you're getting to know your new machine or fine-tuning your technique<\/p><p><em>Next Class: March 14th (11am-1pm)<\/em><\/p><p><\/p>","button_text":"JOIN THE WAITLIST","button_url":"https:\/\/www.eventbrite.com\/e\/espresso-milk-101-tickets-1980666197916?aff=oddtdtcreator","button_color":"btn--primary","button_style":"hero__btn btn btn--large btn--outline caps","enable_video":false,"video_link":"https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"}},"76458b9d-6e73-491b-accd-10a55398020a":{"type":"text_block","settings":{"image":"shopify:\/\/shop_images\/Class-Latte-Art-Equator-Coffees.jpg","bg_position":"center-center","title":"Latte Art","title_uppercase":false,"text":"<h6><em>@ Equator Coffees Training Lab (San Anselmo, CA)<\/em><\/h6><p>Take your home barista skills to the next level with this hands-on latte art class led by professional baristas<\/p><p><em>Next Class: March 21st (11am-1pm)<\/em><\/p><p><\/p>","button_text":"JOIN THE WAITLIST","button_url":"https:\/\/www.eventbrite.com\/e\/latte-art-tickets-1982402996728?aff=oddtdtcreator","button_color":"btn--primary","button_style":"hero__btn btn btn--large btn--outline caps","enable_video":false,"video_link":"https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"}}},"block_order":["78c488be-7389-444b-9ef3-ee1165bc9d5b","person-2","person-1","76458b9d-6e73-491b-accd-10a55398020a"],"settings":{"title":"Upcoming Classes","bg_color":"#ffffff","align_text":"text-left","width":"wrapper--full","equalize_height":true,"photo_aspect_ratio":1.1,"enable_image":true}},"166068182456ed14ac":{"type":"section-blog","disabled":true,"settings":{"blog_name":"careers","title":"","grid":3,"rows":5,"aspect_ratio":0.5,"show_tags":false,"show_author":false,"show_date":false,"show_button":false,"show_comments":false}},"section_slideshow_NTnd6t":{"type":"section-slideshow","blocks":{"image_4D6tcy":{"type":"image","settings":{"layout_slide":"full-width","bg_position":"center-center","image":"shopify:\/\/shop_images\/Proud-Since-1995-Equator-Coffees.jpg","overlay_opacity":0,"overlay_color":"#000000","title":"LGBTQ+ since '95 and proud of it","description":"","flex_align":"align--middle-center","text_align":"inherit","content_paddings":"","text_color":"text-light","transparent":true,"link_text":"View products","link":""}}},"block_order":["image_4D6tcy"],"name":"Slideshow","settings":{"height":"screen-height-two-thirds","transition":"slide","arrows_style":true,"dots_style":"hidden","autoplay":false,"autoplay_speed":8}},"cs_flex_image_text_RKTCWP":{"type":"cs-flex-image-text","blocks":{"text_EtBjVx":{"type":"text","settings":{"text":"Drinking good coffee"}},"image_Kr3wei":{"type":"image","settings":{"image":"shopify:\/\/shop_images\/EQ_Tiger_RED_916f6202-6346-4792-8532-ae1495615b30.png"}},"text_YnRzfw":{"type":"text","settings":{"text":"leads to good things."}}},"block_order":["text_EtBjVx","image_Kr3wei","text_YnRzfw"],"name":"CS Flex Image with Text","settings":{"section_background":"","section_font_color":"#ed1c24","top_margin":0,"bottom_margin":0,"top_padding":5,"bottom_padding":2}}},"order":["main","section_hero_7P9Ytc","section_h1_header_qbzAW7","team-0","166068182456ed14ac","section_slideshow_NTnd6t","cs_flex_image_text_RKTCWP"]}
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "subheading": "",
+        "show_title": true,
+        "show_content": true,
+        "text_size": 2,
+        "align_text": "text-center",
+        "height": "margin--small",
+        "width": "wrapper",
+        "text_color": "text-dark",
+        "bg_color": "#f7f7f7"
+      }
+    },
+    "section_hero_7P9Ytc": {
+      "type": "section-hero",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Classes-Equator-Coffees.jpg",
+        "mobile_image": "shopify:\/\/shop_images\/Classes-Equator-Coffees-m.jpg",
+        "bg_position": "center-center",
+        "height": "image-height",
+        "overlay_opacity": 50,
+        "overlay_color": "#000000",
+        "title": "",
+        "description": "",
+        "flex_align": "align--middle-center",
+        "text_color": "text-light",
+        "transparent": true,
+        "link_text": "",
+        "link": "",
+        "button_color": "btn--white",
+        "button_style": "hero__btn btn btn--large btn--outline caps"
+      }
+    },
+    "section_h1_header_qbzAW7": {
+      "type": "section-h1-header",
+      "settings": {
+        "preheading": "Now Available in Marin County",
+        "title": "Specialty Coffee Classes",
+        "text": "<p>Discover the art and science of coffee with hands-on classes with Equator Coffees. Whether you’re a curious beginner or a passionate home brewer, our expert-led sessions will deepen your understanding of coffee and help you refine your skills. With small class sizes and interactive learning, you’ll gain the confidence to brew, taste, and enjoy coffee in a new way. Ready to learn? <\/p>",
+        "preheading_size": "h6",
+        "heading_size": "h1",
+        "text_size": 2,
+        "blocks_heading_size": 2,
+        "text_columns": 1,
+        "align_text": "text-center",
+        "button_text": "See All Our Classes",
+        "button_url": "https:\/\/www.eventbrite.com\/cc\/coffee-classes-4177433",
+        "button_color": "btn--primary",
+        "button_style": "hero__btn btn btn--input caps",
+        "height": "margin--medium",
+        "width": "wrapper",
+        "toppadding": "60px",
+        "bottompadding": "60px",
+        "headings_transform": "uppercase",
+        "headings_weight": "bold",
+        "preheading_color": "#000000",
+        "heading_color": "#ed1c24",
+        "text_color": "text-dark",
+        "bg_color": "#ffffff"
+      }
+    },
+    "team-0": {
+      "type": "section-columns",
+      "blocks": {
+        "78c488be-7389-444b-9ef3-ee1165bc9d5b": {
+          "type": "text_block",
+          "disabled": true,
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Class-Intro-to-Coffee-and-Roastery-Tour-Equator-Coffees.jpg",
+            "bg_position": "center-center",
+            "title": "Intro to Coffee + Roastery Tour",
+            "title_uppercase": false,
+            "text": "<h6><em>@ Equator Coffees Roastery (San Rafael, CA)<\/em><\/h6><p>Join us for an immersive introduction to the world of specialty coffee and a tour of the Equator Coffees roastery.<\/p><p><em>Next Class: September 19th (10am-12pm)<\/em><\/p><p><\/p>",
+            "button_text": "SIgn Up Now",
+            "button_url": "https:\/\/www.eventbrite.com\/e\/intro-to-coffee-roastery-tour-tickets-1406544535569",
+            "button_color": "btn--primary",
+            "button_style": "hero__btn btn btn--large caps",
+            "enable_video": false,
+            "video_link": "https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"
+          }
+        },
+        "person-2": {
+          "type": "text_block",
+          "disabled": true,
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Class-Better-Brewing-at-Home-Equator-Coffees.jpg",
+            "bg_position": "center-center",
+            "title": "Brewing for a Crowd",
+            "title_uppercase": false,
+            "text": "<h6><em>@ Equator Coffees Training Lab (San Anselmo, CA)<\/em><\/h6><p>Explore the fundamentals of brewing exceptional pour over coffee at home and build your palate in the process.<\/p><p><em>Next Class: November 15th (11am-1pm)<\/em><\/p><p><\/p>",
+            "button_text": "Sign Up Now",
+            "button_url": "https:\/\/www.eventbrite.com\/e\/brewing-for-a-crowd-tickets-1406546350999",
+            "button_color": "btn--primary",
+            "button_style": "hero__btn btn btn--large caps",
+            "enable_video": false,
+            "video_link": "https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"
+          }
+        },
+        "person-1": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Class-Espresso-and-Milk-101-Equator-Coffees.jpg",
+            "bg_position": "center-center",
+            "title": "Espresso & Milk 101",
+            "title_uppercase": false,
+            "text": "<h6><em>@ Equator Coffees Training Lab (San Anselmo, CA)<\/em><\/h6><p>Learn to craft cafe-quality espresso at home, whether you're getting to know your new machine or fine-tuning your technique<\/p><p><em>Next Class: March 14th (11am-1pm)<\/em><\/p><p><\/p>",
+            "button_text": "JOIN THE WAITLIST",
+            "button_url": "https:\/\/www.eventbrite.com\/e\/espresso-milk-101-tickets-1980666197916?aff=oddtdtcreator",
+            "button_color": "btn--primary",
+            "button_style": "hero__btn btn btn--large btn--outline caps",
+            "enable_video": false,
+            "video_link": "https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"
+          }
+        },
+        "76458b9d-6e73-491b-accd-10a55398020a": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Class-Latte-Art-Equator-Coffees.jpg",
+            "bg_position": "center-center",
+            "title": "Latte Art",
+            "title_uppercase": false,
+            "text": "<h6><em>@ Equator Coffees Training Lab (San Anselmo, CA)<\/em><\/h6><p>Take your home barista skills to the next level with this hands-on latte art class led by professional baristas<\/p><p><em>Next Class: March 21st (11am-1pm)<\/em><\/p><p><\/p>",
+            "button_text": "JOIN THE WAITLIST",
+            "button_url": "https:\/\/www.eventbrite.com\/e\/latte-art-tickets-1982402996728?aff=oddtdtcreator",
+            "button_color": "btn--primary",
+            "button_style": "hero__btn btn btn--large btn--outline caps",
+            "enable_video": false,
+            "video_link": "https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"
+          }
+        }
+      },
+      "block_order": [
+        "78c488be-7389-444b-9ef3-ee1165bc9d5b",
+        "person-2",
+        "person-1",
+        "76458b9d-6e73-491b-accd-10a55398020a"
+      ],
+      "settings": {
+        "title": "Upcoming Classes",
+        "bg_color": "#ffffff",
+        "align_text": "text-left",
+        "width": "wrapper--full",
+        "equalize_height": true,
+        "photo_aspect_ratio": 1.1,
+        "enable_image": true
+      }
+    },
+    "166068182456ed14ac": {
+      "type": "section-blog",
+      "disabled": true,
+      "settings": {
+        "blog_name": "careers",
+        "title": "",
+        "grid": 3,
+        "rows": 5,
+        "aspect_ratio": 0.5,
+        "show_tags": false,
+        "show_author": false,
+        "show_date": false,
+        "show_button": false,
+        "show_comments": false
+      }
+    },
+    "section_slideshow_NTnd6t": {
+      "type": "section-slideshow",
+      "blocks": {
+        "image_4D6tcy": {
+          "type": "image",
+          "settings": {
+            "layout_slide": "full-width",
+            "bg_position": "center-center",
+            "image": "shopify:\/\/shop_images\/Proud-Since-1995-Equator-Coffees.jpg",
+            "overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "title": "LGBTQ+ since '95 and proud of it",
+            "description": "",
+            "flex_align": "align--middle-center",
+            "text_align": "inherit",
+            "content_paddings": "",
+            "text_color": "text-light",
+            "transparent": true,
+            "link_text": "View products",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_4D6tcy"
+      ],
+      "name": "Slideshow",
+      "settings": {
+        "height": "screen-height-two-thirds",
+        "transition": "slide",
+        "arrows_style": true,
+        "dots_style": "hidden",
+        "autoplay": false,
+        "autoplay_speed": 8
+      }
+    },
+    "cs_flex_image_text_RKTCWP": {
+      "type": "cs-flex-image-text",
+      "blocks": {
+        "text_EtBjVx": {
+          "type": "text",
+          "settings": {
+            "text": "Drinking good coffee"
+          }
+        },
+        "image_Kr3wei": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/EQ_Tiger_RED_916f6202-6346-4792-8532-ae1495615b30.png"
+          }
+        },
+        "text_YnRzfw": {
+          "type": "text",
+          "settings": {
+            "text": "leads to good things."
+          }
+        }
+      },
+      "block_order": [
+        "text_EtBjVx",
+        "image_Kr3wei",
+        "text_YnRzfw"
+      ],
+      "name": "CS Flex Image with Text",
+      "settings": {
+        "section_background": "",
+        "section_font_color": "#ed1c24",
+        "top_margin": 0,
+        "bottom_margin": 0,
+        "top_padding": 5,
+        "bottom_padding": 2
+      }
+    }
+  },
+  "order": [
+    "main",
+    "section_hero_7P9Ytc",
+    "section_h1_header_qbzAW7",
+    "team-0",
+    "166068182456ed14ac",
+    "section_slideshow_NTnd6t",
+    "cs_flex_image_text_RKTCWP"
+  ]
+}

@@ -1,1 +1,277 @@
-{"sections":{"hero":{"type":"collection-image-with-title","settings":{"show_title":true,"show_description":true,"text_color":"text-light","flex_align":"align--middle-center","transparent":false,"show_image":true,"banner_layout":"overlay","height":"two-fifty-height-hero","overlay_opacity":50,"overlay_color":"#000000"}},"section_hero_JeXAbD":{"type":"section-hero","disabled":true,"settings":{"bg_position":"center-center","height":"image-height","overlay_opacity":0,"overlay_color":"#000000","title":"Organic Tea","description":"Free Shipping on All $40+ Orders","flex_align":"align--middle-center","text_color":"text-dark","transparent":true,"link_text":"","link":"","button_color":"btn--white","button_style":"hero__btn btn btn--large btn--outline caps"}},"1657265233c9f3aaba":{"type":"subcollections","blocks":{"162066f7-6e98-49dd-af2d-eb7dc2eedbf6":{"type":"collection","settings":{"collection":"loose-leaf-tea"}},"7b28f7ed-fe1a-4663-8daa-14099b1d0f9a":{"type":"collection","settings":{"collection":"sachet-tea"}}},"block_order":["162066f7-6e98-49dd-af2d-eb7dc2eedbf6","7b28f7ed-fe1a-4663-8daa-14099b1d0f9a"],"settings":{"section_heading":"{{ collection.metafields.custom.subcollections_heading.value }}","bg_color":"#f4f5f5","section_text":"<p>{{ collection.metafields.custom.subcollection_text | metafield_tag }}<\/p>"}},"main":{"type":"collection","blocks":{"f45a361c-1ace-4e97-ba2f-a2e483821d2e":{"type":"featured_image","disabled":true,"settings":{"featured_image_index":"8","featured_image_bg_position":"center-center","featured_heading":"{{ collection.metafields.custom.banner_heading_1.value }}","featured_text":"<p>{{ collection.metafields.custom.banner_text_1 | metafield_tag }}<\/p>","featured_button_text":"","featured_button_link":"https:\/\/www.equatorcoffees.com\/pages\/holiday-blend-collection?utm_source=site&utm_medium=collection_block","featured_color_text":"#ffffff","featured_color_overlay":"#222222","featured_overlay_opacity":10}},"3003df6b-a819-4bcd-ac79-e02f85fbd907":{"type":"featured_image","disabled":true,"settings":{"featured_image_index":"{{ collection.metafields.custom.banner_position_2.value }}","featured_image":"{{ collection.metafields.custom.banner_image_2.value }}","featured_image_bg_position":"center-center","featured_heading":"{{ collection.metafields.custom.banner_heading_2.value }}","featured_text":"<p>{{ collection.metafields.custom.banner_text_2 | metafield_tag }}<\/p>","featured_button_text":"","featured_button_link":"{{ collection.metafields.custom.banner_link_2.value }}","featured_color_text":"#ffffff","featured_color_overlay":"#222222","featured_overlay_opacity":0}}},"block_order":["f45a361c-1ace-4e97-ba2f-a2e483821d2e","3003df6b-a819-4bcd-ac79-e02f85fbd907"],"settings":{"enable_sort":true,"enable_filters":false,"show_result_quantity":true,"filter_layout":"slide-out","grid":3,"grid_mobile":"1","product_limit":50}},"1657118902e04ad8f5":{"type":"section-custom-content","blocks":{"16571189028610e9a7-1":{"type":"text","disabled":true,"settings":{"subheading":"","title":"Ever wonder how to brew coffee?","text":"<p>Make the best coffee you've ever tasted, no matter how you brew it. We've got all the hot tips.<\/p>","text_size":2,"text_columns":1,"align_text":"text-left","text_color":"text-dark","bg_color":"#ffffff","button_text":"read our brew guides","button_url":"shopify:\/\/blogs\/guides","button_color":"btn--primary","button_style":"hero__btn btn btn--large"}},"16571189028610e9a7-0":{"type":"image","settings":{"image":"shopify:\/\/shop_images\/nicola-parisi_equator-coffee_fall2019_0092-Edit_labeled-EQ-Blend_RangeMe.jpg","bg_position":"center-center","overlay_opacity":0,"overlay_color":"#000000","title":"","description":"","flex_align":"align--middle-center","text_color":"text-light","transparent":true,"link_text":"","link":"","button_color":"btn--white","button_style":"hero__btn btn btn--large btn--outline caps"}}},"block_order":["16571189028610e9a7-1","16571189028610e9a7-0"],"disabled":true,"settings":{"height":"four-height-hero","padding":false,"padding_bottom":false,"borders":false,"wrapper":false}},"section_image_with_text_jTewhJ":{"type":"section-image-with-text","blocks":{"text_ac3JWe":{"type":"text","settings":{"content_settings":"","preheading":"About Our Tea Partner","title":"Silk Road Teas","text":"<p>Silk Road Teas specializes in sourcing rare and artisan teas – single origin varieties of white, green, oolong, black and Pu-erh as well as a wide selection of tisanes and Certified Organic options. Purchased early in the spring harvest season, the teas they source are full-leaf with pronounced flavors. Silk Road customers know they consistently enjoy the finest teas of the season.<br\/><br\/>Each harvest season, this team travels in the tea-rich provinces of China, visiting farms, out-of-the-way markets and specialty tea companies to find organic and conventional teas that offer customers a distinctive taste experience. You will taste the difference!<\/p>","preheading_size":"h3","heading_size":"h3","text_size":2,"text_columns":1,"align_text":"text-left","padding":"","padding_top":"","content_vertical_position":"","text_color":"text-dark","preheading_color":"#ed1c24","heading_color":"#000000","bg_color":"#ffffff","button_text":"","button_url":"","button_color":"btn--neutral","button_style":"hero__btn btn btn--large btn--outline"}},"image_rdYqBX":{"type":"image","settings":{"image":"shopify:\/\/shop_images\/tea-campaign-page.jpg","image_with":"section-one-half","bg_position":"center-center","margin_left":0,"margin_right":0,"overlay_opacity":0,"overlay_color":"#000000","text_under_image":false,"title":"","heading_size":"h1","description":"","flex_align":"align--middle-center","text_color":"text-light","transparent":true,"link_text":"","product_for_link":"","btn_text_transform":"uppercase","link":"","button_color":"btn--white","button_style":"hero__btn btn btn--large btn--outline caps"}}},"block_order":["text_ac3JWe","image_rdYqBX"],"settings":{"height":"image-height","padding":"none","borders":false,"wrapper":false}},"cs_flex_image_text_fMW7dN":{"type":"cs-flex-image-text","blocks":{"text_U3B3mN":{"type":"text","settings":{"text":"Drinking good coffee"}},"image_YmAN76":{"type":"image","settings":{"image":"shopify:\/\/shop_images\/EQ_Tiger_RED_916f6202-6346-4792-8532-ae1495615b30.png"}},"text_HEh8Cq":{"type":"text","settings":{"text":"leads to good things."}}},"block_order":["text_U3B3mN","image_YmAN76","text_HEh8Cq"],"name":"CS Flex Image with Text","settings":{"section_background":"","section_font_color":"#ed1c24","top_margin":0,"bottom_margin":0,"top_padding":5,"bottom_padding":2}}},"order":["hero","section_hero_JeXAbD","1657265233c9f3aaba","main","1657118902e04ad8f5","section_image_with_text_jTewhJ","cs_flex_image_text_fMW7dN"]}
+{
+  "sections": {
+    "hero": {
+      "type": "collection-image-with-title",
+      "settings": {
+        "show_title": true,
+        "show_description": true,
+        "text_color": "text-light",
+        "flex_align": "align--middle-center",
+        "transparent": false,
+        "show_image": true,
+        "banner_layout": "overlay",
+        "height": "two-fifty-height-hero",
+        "overlay_opacity": 50,
+        "overlay_color": "#000000"
+      }
+    },
+    "section_hero_JeXAbD": {
+      "type": "section-hero",
+      "disabled": true,
+      "settings": {
+        "bg_position": "center-center",
+        "height": "image-height",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "title": "Organic Tea",
+        "description": "Free Shipping on All $40+ Orders",
+        "flex_align": "align--middle-center",
+        "text_color": "text-dark",
+        "transparent": true,
+        "link_text": "",
+        "link": "",
+        "button_color": "btn--white",
+        "button_style": "hero__btn btn btn--large btn--outline caps"
+      }
+    },
+    "1657265233c9f3aaba": {
+      "type": "subcollections",
+      "blocks": {
+        "162066f7-6e98-49dd-af2d-eb7dc2eedbf6": {
+          "type": "collection",
+          "settings": {
+            "collection": "loose-leaf-tea"
+          }
+        },
+        "7b28f7ed-fe1a-4663-8daa-14099b1d0f9a": {
+          "type": "collection",
+          "settings": {
+            "collection": "sachet-tea"
+          }
+        }
+      },
+      "block_order": [
+        "162066f7-6e98-49dd-af2d-eb7dc2eedbf6",
+        "7b28f7ed-fe1a-4663-8daa-14099b1d0f9a"
+      ],
+      "settings": {
+        "section_heading": "{{ collection.metafields.custom.subcollections_heading.value }}",
+        "bg_color": "#f4f5f5",
+        "section_text": "<p>{{ collection.metafields.custom.subcollection_text | metafield_tag }}<\/p>"
+      }
+    },
+    "main": {
+      "type": "collection",
+      "blocks": {
+        "f45a361c-1ace-4e97-ba2f-a2e483821d2e": {
+          "type": "featured_image",
+          "disabled": true,
+          "settings": {
+            "featured_image_index": "8",
+            "featured_image_bg_position": "center-center",
+            "featured_heading": "{{ collection.metafields.custom.banner_heading_1.value }}",
+            "featured_text": "<p>{{ collection.metafields.custom.banner_text_1 | metafield_tag }}<\/p>",
+            "featured_button_text": "",
+            "featured_button_link": "https:\/\/www.equatorcoffees.com\/pages\/holiday-blend-collection?utm_source=site&utm_medium=collection_block",
+            "featured_color_text": "#ffffff",
+            "featured_color_overlay": "#222222",
+            "featured_overlay_opacity": 10
+          }
+        },
+        "3003df6b-a819-4bcd-ac79-e02f85fbd907": {
+          "type": "featured_image",
+          "disabled": true,
+          "settings": {
+            "featured_image_index": "{{ collection.metafields.custom.banner_position_2.value }}",
+            "featured_image": "{{ collection.metafields.custom.banner_image_2.value }}",
+            "featured_image_bg_position": "center-center",
+            "featured_heading": "{{ collection.metafields.custom.banner_heading_2.value }}",
+            "featured_text": "<p>{{ collection.metafields.custom.banner_text_2 | metafield_tag }}<\/p>",
+            "featured_button_text": "",
+            "featured_button_link": "{{ collection.metafields.custom.banner_link_2.value }}",
+            "featured_color_text": "#ffffff",
+            "featured_color_overlay": "#222222",
+            "featured_overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "f45a361c-1ace-4e97-ba2f-a2e483821d2e",
+        "3003df6b-a819-4bcd-ac79-e02f85fbd907"
+      ],
+      "settings": {
+        "enable_sort": true,
+        "enable_filters": false,
+        "show_result_quantity": true,
+        "filter_layout": "slide-out",
+        "grid": 3,
+        "grid_mobile": "1",
+        "product_limit": 50
+      }
+    },
+    "1657118902e04ad8f5": {
+      "type": "section-custom-content",
+      "blocks": {
+        "16571189028610e9a7-1": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "subheading": "",
+            "title": "Ever wonder how to brew coffee?",
+            "text": "<p>Make the best coffee you've ever tasted, no matter how you brew it. We've got all the hot tips.<\/p>",
+            "text_size": 2,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "text_color": "text-dark",
+            "bg_color": "#ffffff",
+            "button_text": "read our brew guides",
+            "button_url": "shopify:\/\/blogs\/guides",
+            "button_color": "btn--primary",
+            "button_style": "hero__btn btn btn--large"
+          }
+        },
+        "16571189028610e9a7-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/nicola-parisi_equator-coffee_fall2019_0092-Edit_labeled-EQ-Blend_RangeMe.jpg",
+            "bg_position": "center-center",
+            "overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "title": "",
+            "description": "",
+            "flex_align": "align--middle-center",
+            "text_color": "text-light",
+            "transparent": true,
+            "link_text": "",
+            "link": "",
+            "button_color": "btn--white",
+            "button_style": "hero__btn btn btn--large btn--outline caps"
+          }
+        }
+      },
+      "block_order": [
+        "16571189028610e9a7-1",
+        "16571189028610e9a7-0"
+      ],
+      "disabled": true,
+      "settings": {
+        "height": "four-height-hero",
+        "padding": false,
+        "padding_bottom": false,
+        "borders": false,
+        "wrapper": false
+      }
+    },
+    "section_image_with_text_jTewhJ": {
+      "type": "section-image-with-text",
+      "blocks": {
+        "text_ac3JWe": {
+          "type": "text",
+          "settings": {
+            "content_settings": "",
+            "preheading": "About Our Tea Partner",
+            "title": "Silk Road Teas",
+            "text": "<p>Silk Road Teas specializes in sourcing rare and artisan teas – single origin varieties of white, green, oolong, black and Pu-erh as well as a wide selection of tisanes and Certified Organic options. Purchased early in the spring harvest season, the teas they source are full-leaf with pronounced flavors. Silk Road customers know they consistently enjoy the finest teas of the season.<br\/><br\/>Each harvest season, this team travels in the tea-rich provinces of China, visiting farms, out-of-the-way markets and specialty tea companies to find organic and conventional teas that offer customers a distinctive taste experience. You will taste the difference!<\/p>",
+            "preheading_size": "h3",
+            "heading_size": "h3",
+            "text_size": 2,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "padding": "",
+            "padding_top": "",
+            "content_vertical_position": "",
+            "text_color": "text-dark",
+            "preheading_color": "#ed1c24",
+            "heading_color": "#000000",
+            "bg_color": "#ffffff",
+            "button_text": "",
+            "button_url": "",
+            "button_color": "btn--neutral",
+            "button_style": "hero__btn btn btn--large btn--outline"
+          }
+        },
+        "image_rdYqBX": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/tea-campaign-page.jpg",
+            "image_with": "section-one-half",
+            "bg_position": "center-center",
+            "margin_left": 0,
+            "margin_right": 0,
+            "overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "text_under_image": false,
+            "title": "",
+            "heading_size": "h1",
+            "description": "",
+            "flex_align": "align--middle-center",
+            "text_color": "text-light",
+            "transparent": true,
+            "link_text": "",
+            "product_for_link": "",
+            "btn_text_transform": "uppercase",
+            "link": "",
+            "button_color": "btn--white",
+            "button_style": "hero__btn btn btn--large btn--outline caps"
+          }
+        }
+      },
+      "block_order": [
+        "text_ac3JWe",
+        "image_rdYqBX"
+      ],
+      "settings": {
+        "height": "image-height",
+        "padding": "none",
+        "borders": false,
+        "wrapper": false
+      }
+    },
+    "cs_flex_image_text_fMW7dN": {
+      "type": "cs-flex-image-text",
+      "blocks": {
+        "text_U3B3mN": {
+          "type": "text",
+          "settings": {
+            "text": "Drinking good coffee"
+          }
+        },
+        "image_YmAN76": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/EQ_Tiger_RED_916f6202-6346-4792-8532-ae1495615b30.png"
+          }
+        },
+        "text_HEh8Cq": {
+          "type": "text",
+          "settings": {
+            "text": "leads to good things."
+          }
+        }
+      },
+      "block_order": [
+        "text_U3B3mN",
+        "image_YmAN76",
+        "text_HEh8Cq"
+      ],
+      "name": "CS Flex Image with Text",
+      "settings": {
+        "section_background": "",
+        "section_font_color": "#ed1c24",
+        "top_margin": 0,
+        "bottom_margin": 0,
+        "top_padding": 5,
+        "bottom_padding": 2
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "section_hero_JeXAbD",
+    "1657265233c9f3aaba",
+    "main",
+    "1657118902e04ad8f5",
+    "section_image_with_text_jTewhJ",
+    "cs_flex_image_text_fMW7dN"
+  ]
+}

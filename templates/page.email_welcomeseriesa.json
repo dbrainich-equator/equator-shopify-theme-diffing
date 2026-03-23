@@ -1,19 +1,10 @@
-/*
- * ------------------------------------------------------------
- * IMPORTANT: The contents of this file are auto-generated.
- *
- * This file may be updated by the Shopify admin theme editor
- * or related systems. Please exercise caution as any changes
- * made to this file may be overwritten.
- * ------------------------------------------------------------
- */
 {
   "sections": {
     "1661556093e35984e5": {
       "type": "section-hero",
       "settings": {
-        "image": "shopify://shop_images/Equator-Coffees-Chemex-Brew-Guide.jpg",
-        "mobile_image": "shopify://shop_images/Equator-Coffees-Chemex-Brew-Guide.jpg",
+        "image": "shopify:\/\/shop_images\/Equator-Coffees-Chemex-Brew-Guide.jpg",
+        "mobile_image": "shopify:\/\/shop_images\/Equator-Coffees-Chemex-Brew-Guide.jpg",
         "bg_position": "center-center",
         "height": "screen-height-one-third",
         "overlay_opacity": 0,
@@ -34,7 +25,7 @@
       "settings": {
         "preheading": "Welcome to Equator",
         "title": "Free Shipping on All $40+ Orders",
-        "text": "<p>Our coffees are sourced globally, purchased ethically, roasted fresh to order, and shipped to your door.</p>",
+        "text": "<p>Our coffees are sourced globally, purchased ethically, roasted fresh to order, and shipped to your door.<\/p>",
         "preheading_size": "h1",
         "heading_size": "h4",
         "text_size": 2,
@@ -79,7 +70,7 @@
             "content_settings": "",
             "preheading": "",
             "title": "Direct from the Source",
-            "text": "<p>Try incredible coffees from award-winning farms and co-ops across the world, roasted to accentuate their natural and unique flavors.</p>",
+            "text": "<p>Try incredible coffees from award-winning farms and co-ops across the world, roasted to accentuate their natural and unique flavors.<\/p>",
             "preheading_size": "h6",
             "heading_size": "h2",
             "text_size": 2,
@@ -93,7 +84,7 @@
             "heading_color": "#000000",
             "bg_color": "#f7f7f7",
             "button_text": "explore single origins",
-            "button_url": "shopify://collections/single-origin",
+            "button_url": "shopify:\/\/collections\/single-origin",
             "button_color": "btn--primary",
             "button_style": "hero__btn btn btn--large btn--outline"
           }
@@ -101,7 +92,7 @@
         "1656707320590877f7-0": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Single_Origin_0b967327-61d8-4fa5-a6da-633ca39a6cc9.jpg",
+            "image": "shopify:\/\/shop_images\/Single_Origin_0b967327-61d8-4fa5-a6da-633ca39a6cc9.jpg",
             "image_with": "section-one-half",
             "bg_position": "center-center",
             "margin_left": 0,
@@ -141,7 +132,7 @@
         "1661897593cd1f0696-0": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/nicola-parisi_equator-coffee_fall2019_1184_c4b095d9-c535-4190-9846-09e94e31222d.jpg",
+            "image": "shopify:\/\/shop_images\/nicola-parisi_equator-coffee_fall2019_1184_c4b095d9-c535-4190-9846-09e94e31222d.jpg",
             "image_with": "section-one-half",
             "bg_position": "center-center",
             "margin_left": 0,
@@ -169,7 +160,7 @@
             "content_settings": "",
             "preheading": "",
             "title": "Crafted by us, for you",
-            "text": "<p>Every artisan blend is crafted by our expert roasters to create perfectly balanced flavor profiles, enhancing each component for a well-rounded cup.</p>",
+            "text": "<p>Every artisan blend is crafted by our expert roasters to create perfectly balanced flavor profiles, enhancing each component for a well-rounded cup.<\/p>",
             "preheading_size": "h6",
             "heading_size": "h2",
             "text_size": 2,
@@ -183,7 +174,7 @@
             "heading_color": "#000000",
             "bg_color": "#ffffff",
             "button_text": "explore blends",
-            "button_url": "shopify://collections/blends",
+            "button_url": "shopify:\/\/collections\/blends",
             "button_color": "btn--primary",
             "button_style": "hero__btn btn btn--large btn--outline"
           }
@@ -209,7 +200,7 @@
             "content_settings": "",
             "preheading": "",
             "title": "Subscribe & Save",
-            "text": "<p>Your coffee, your schedule. Never run out again.<br/><br/>Pick from our best-selling coffees or  experience a rotating selection of our roasters’ favorites and save 20% on your first bag when you subscribe.<br/><br/><em>All subscriptions over $40 ship free.</em></p>",
+            "text": "<p>Your coffee, your schedule. Never run out again.<br\/><br\/>Pick from our best-selling coffees or  experience a rotating selection of our roasters’ favorites and save 30% on your first bag when you subscribe.<br\/><br\/><em>All subscriptions over $40 ship free.<\/em><\/p>",
             "preheading_size": "h6",
             "heading_size": "h2",
             "text_size": 2,
@@ -223,7 +214,7 @@
             "heading_color": "#000000",
             "bg_color": "#f7f7f7",
             "button_text": "subscribe & save",
-            "button_url": "shopify://collections/coffee-subscriptions",
+            "button_url": "shopify:\/\/collections\/coffee-subscriptions",
             "button_color": "btn--primary",
             "button_style": "hero__btn btn btn--large btn--outline"
           }
@@ -284,7 +275,7 @@
         "image_hFk8pH": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/EQ_Tiger_RED_916f6202-6346-4792-8532-ae1495615b30.png"
+            "image": "shopify:\/\/shop_images\/EQ_Tiger_RED_916f6202-6346-4792-8532-ae1495615b30.png"
           }
         },
         "text_cwFhyG": {

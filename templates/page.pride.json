@@ -1,1 +1,389 @@
-{"sections":{"c5ebfad3-5769-4c8b-b0e2-e41fa5b662d8":{"type":"section-slideshow","blocks":{"a8c8fcd3-3ee6-4f66-8352-30ad4ba6b491":{"type":"image","settings":{"layout_slide":"full-width","bg_position":"center-center","image":"shopify:\/\/shop_images\/Equator-Coffees-Pride-Collection-Header_1.jpg","mobile_image":"shopify:\/\/shop_images\/Equator-Coffees-Pride-Collection-Header-m_1.jpg","overlay_opacity":0,"overlay_color":"#000000","title":"","description":"","flex_align":"align--middle-center","text_align":"inherit","content_paddings":"","text_color":"text-dark","transparent":true,"link_text":"","link":""}}},"block_order":["a8c8fcd3-3ee6-4f66-8352-30ad4ba6b491"],"settings":{"height":"image-height","transition":"slide","arrows_style":false,"dots_style":"hidden","autoplay":true,"autoplay_speed":4}},"129eedec-c876-4287-8f19-7954baa2a07f":{"type":"section-h1-header","settings":{"preheading":"Supporting the LGBTQ+ Community","title":"The Pride Collection","text":"<p>Proudly LGBTQ+ founded and led, we at Equator strongly believe that coffee can be a force for good in both our global and local community. <\/p><p>Featuring our <strong>limited edition Pride Tiger T-Shirts<\/strong>, our Pride Collection below includes our Super Bloom Blend, with incredible artwork by queer illustrator Jun Ioneda, and signature chef blend coffees with givebacks to the LA LGBT Center and the LYRIC Center for LGBTQ+ Youth.<\/p>","preheading_size":"h6","heading_size":"h2","text_size":2,"blocks_heading_size":2,"text_columns":1,"align_text":"text-center","button_text":"","button_url":"","button_color":"btn--neutral","button_style":"caps--large","height":"margin--medium","width":"wrapper","toppadding":"60px","bottompadding":"60px","headings_transform":"uppercase","headings_weight":"bold","preheading_color":"#000000","heading_color":"#ed1c24","text_color":"text-dark","bg_color":"#ffffff"}},"979c28b1-3e85-49ff-9871-1da1930e0fb0":{"type":"section-collection","settings":{"heading":"","description":"","text_alignment":"center","link_text":"","link_url":"","button_color":"btn--black","button_style":"caps--large","featured_collection":"pride","grid":4,"rows":2,"layout_mobile":"carousel"}},"33e261dd-4ff8-48af-b37a-556918e767fb":{"type":"featured-posts","blocks":{"featured_post_Y36C98":{"type":"featured_post","settings":{"featured_post":"journal\/our-fundraiser-for-immigrants-rights","subheading":"Featured post","bg_position":"center-center"}},"featured_post_rHMyf4":{"type":"featured_post","settings":{"featured_post":"journal\/what-does-queer-joy-mean-to-you","subheading":"Featured post","bg_position":"center-center"}},"featured_post_g84Pgq":{"type":"featured_post","settings":{"featured_post":"journal\/q-a-with-maureen-executive-vp","subheading":"Featured post","bg_position":"center-center"}}},"block_order":["featured_post_Y36C98","featured_post_rHMyf4","featured_post_g84Pgq"],"settings":{"show_author":false,"show_date":true,"show_button":true}},"4a475f4d-5880-4977-8d79-1e3ee88d9e1b":{"type":"section-custom-content","blocks":{"c4572b47-794b-4c55-a062-27f9386b7095":{"type":"product","settings":{"title":"","product":"pride-tiger-scoop-tee","text_color":"text-dark","bg_color":"#ffffff"}},"template--14504092368978__4a475f4d-5880-4977-8d79-1e3ee88d9e1b-167770162271ef3c2e-1":{"type":"text","settings":{"subheading":"Shop with a Giveback","title":"Pride Tiger Tee","text":"<p>To commemorate Pride this year, we’re offering a limited-edition Pride Tiger T-Shirt in both scoop & crew neck, and <strong>donating 5% of every sale directly to Rainbow Railroad<\/strong>. <\/p><p>Available while limited supplies last.<\/p>","text_size":2,"text_columns":1,"align_text":"text-left","text_color":"text-dark","bg_color":"#ffffff","button_text":"ORDER NOW","button_url":"shopify:\/\/products\/pride-tiger-scoop-tee","button_color":"btn--primary","button_style":"hero__btn btn btn--large btn--outline"}}},"block_order":["c4572b47-794b-4c55-a062-27f9386b7095","template--14504092368978__4a475f4d-5880-4977-8d79-1e3ee88d9e1b-167770162271ef3c2e-1"],"settings":{"height":"screen-height-one-half","padding":false,"padding_bottom":false,"borders":false,"wrapper":false}},"5c027e0a-8942-4eb2-932b-5ca537ffe530":{"type":"section-custom-content","blocks":{"59528a71-d46c-4a5b-a14e-da15d2dfe792":{"type":"image","settings":{"image":"shopify:\/\/shop_images\/Chefs_Crenn_8342595e-57fe-43d8-a125-8e44aaeb77d8.jpg","bg_position":"center-center","overlay_opacity":0,"overlay_color":"#000000","title":"","description":"","flex_align":"align--middle-center","text_color":"text-light","transparent":true,"link_text":"","link":"","button_color":"btn--white","button_style":"hero__btn btn btn--large btn--outline caps"}},"template--14504092368978__5c027e0a-8942-4eb2-932b-5ca537ffe530-167770162271ef3c2e-1":{"type":"text","settings":{"subheading":"","title":"CHEF DOMINIQUE CRENN","text":"<p>Three-star Chef Dominique Crenn is a culinary trailblazer and force to be reckoned with. Inspired by her, our Atelier Crenn Blend & Boutique Crenn Espresso coffees nourish the soul and contribute to the well-being of others.<br\/><br\/>We're proud to support <a href=\"https:\/\/lyric.org\/\"><strong>LYRIC<\/strong><\/a><strong>, <\/strong>a San Francisco-based organization that builds community and inspire positive social change with LGBTQQ+ youth, with a donation from each sale.<\/p>","text_size":2,"text_columns":1,"align_text":"text-left","text_color":"text-dark","bg_color":"#ffffff","button_text":"ORDER NOW","button_url":"shopify:\/\/collections\/chef-dominique-crenn","button_color":"btn--primary","button_style":"hero__btn btn btn--large btn--outline"}}},"block_order":["59528a71-d46c-4a5b-a14e-da15d2dfe792","template--14504092368978__5c027e0a-8942-4eb2-932b-5ca537ffe530-167770162271ef3c2e-1"],"disabled":true,"settings":{"height":"screen-height-two-thirds","padding":true,"padding_bottom":false,"borders":false,"wrapper":false}},"6ff3e437-e481-4658-8524-ad28cb30da22":{"type":"section-hero","disabled":true,"settings":{"image":"shopify:\/\/shop_images\/Snow_Leopard_Design_without_logo_SVG.png","bg_position":"center-center","height":"four-fifty-height-hero","overlay_opacity":50,"overlay_color":"#ffffff","title":"","description":"","flex_align":"align--middle-center","text_color":"text-dark","transparent":true,"link_text":"","link":"","button_color":"btn--white","button_style":"hero__btn btn btn--large btn--outline caps"}},"b0bf49b2-3a6d-49b2-bb4c-37a50993dc38":{"type":"section-custom-content","blocks":{"template--14545874059346__b0bf49b2-3a6d-49b2-bb4c-37a50993dc38-1685486834e01a87d3-1":{"type":"text","settings":{"subheading":"","title":"CHEFS MARY SUE & SUSAN","text":"<p>Iconic culinary duo Susan Feniger and Mary Sue Milliken are best known for their Modern Mexican concept, <a href=\"https:\/\/www.bordergrill.com\/\" target=\"_blank\" title=\"https:\/\/www.bordergrill.com\/\">Border Grill <\/a>restaurants, food trucks, and catering, which they've run together for more than 35 years, and <a href=\"https:\/\/www.socalo.com\/\" target=\"_blank\" title=\"https:\/\/www.socalo.com\/\">Socalo<\/a>, their new California canteen in Santa Monica.<br\/><br\/>We partnered with Mary Sue and Susan on a single-origin coffee grown by members of the Las Rosas Women's Coffee Project in La Plata, Colombia.<br\/><br\/>For each bag sold, we donate $1 to the <a href=\"https:\/\/lalgbtcenter.org\/\" target=\"_blank\" title=\"https:\/\/lalgbtcenter.org\"><strong>Los Angeles LGBT Center <\/strong><\/a>and $1 to <a href=\"https:\/\/www.regardingherfood.com\/\" target=\"_blank\" title=\"https:\/\/www.regardingherfood.com\/\"><strong>Regarding Her (RE:Her)<\/strong><\/a>.<\/p>","text_size":2,"text_columns":1,"align_text":"text-left","text_color":"text-dark","bg_color":"#ffffff","button_text":"ORDER NOW","button_url":"shopify:\/\/products\/colombia-las-rosas","button_color":"btn--primary","button_style":"hero__btn btn btn--large btn--outline"}},"template--14545874059346__b0bf49b2-3a6d-49b2-bb4c-37a50993dc38-1685486834e01a87d3-0":{"type":"image","settings":{"bg_position":"center-center","overlay_opacity":0,"overlay_color":"#000000","title":"","description":"","flex_align":"align--middle-center","text_color":"text-light","transparent":true,"link_text":"","link":"","button_color":"btn--white","button_style":"hero__btn btn btn--large btn--outline caps"}}},"block_order":["template--14545874059346__b0bf49b2-3a6d-49b2-bb4c-37a50993dc38-1685486834e01a87d3-1","template--14545874059346__b0bf49b2-3a6d-49b2-bb4c-37a50993dc38-1685486834e01a87d3-0"],"disabled":true,"settings":{"height":"screen-height-one-half","padding":true,"padding_bottom":false,"borders":false,"wrapper":false}},"690c40f5-6168-4a39-8b7c-21c1915fd856":{"type":"section-custom-content","blocks":{"template--14545874059346__690c40f5-6168-4a39-8b7c-21c1915fd856-1685579662d0fab260-0":{"type":"image","settings":{"image":"shopify:\/\/shop_images\/Tour-d-Equator.jpg","bg_position":"center-center","overlay_opacity":0,"overlay_color":"#000000","title":"","description":"","flex_align":"align--middle-center","text_color":"text-light","transparent":true,"link_text":"","link":"","button_color":"btn--white","button_style":"hero__btn btn btn--large btn--outline caps"}},"template--14545874059346__690c40f5-6168-4a39-8b7c-21c1915fd856-1685579662d0fab260-1":{"type":"text","settings":{"subheading":"Sign Up Today","title":"Tour d'Equator Pride Ride","text":"<p>Join us for a \"Pride Ride\" through Marin—we'll start at Equator Coffees at Proof Lab where we're celebrating the 10-year anniversary of our first cafe. Then, we'll ride to the top of Mt. Tam where we will share a celebratory toast, and finish at Equator Sausalito.<br\/><br\/>Register now to reserve your spot for (free!) paninis and drinks at Equator Sausalito at the end of the ride<strong>. <\/strong>For those who are able, we've included an optional donation component upon check-out that will go to support the critical work of <a href=\"https:\/\/www.lgbtasylumproject.org\/\" target=\"_blank\"><strong>The LGBT Asylum Project<\/strong><\/a><\/p>","text_size":2,"text_columns":1,"align_text":"text-left","text_color":"text-dark","bg_color":"#ffffff","button_text":"RSVP TODAY","button_url":"https:\/\/www.eventbrite.com\/e\/tour-dequator-pride-ride-2023-tickets-625477077777","button_color":"btn--primary","button_style":"hero__btn btn btn--large btn--outline"}}},"block_order":["template--14545874059346__690c40f5-6168-4a39-8b7c-21c1915fd856-1685579662d0fab260-0","template--14545874059346__690c40f5-6168-4a39-8b7c-21c1915fd856-1685579662d0fab260-1"],"disabled":true,"settings":{"height":"screen-height-one-half","padding":true,"padding_bottom":true,"borders":false,"wrapper":false}},"cs_flex_image_text_iaqcMW":{"type":"cs-flex-image-text","blocks":{"text_ekAay6":{"type":"text","settings":{"text":"Drinking good coffee"}},"image_Xitk9T":{"type":"image","settings":{"image":"shopify:\/\/shop_images\/EQ_Tiger_RED_916f6202-6346-4792-8532-ae1495615b30.png"}},"text_qRF98B":{"type":"text","settings":{"text":"leads to good things."}}},"block_order":["text_ekAay6","image_Xitk9T","text_qRF98B"],"name":"CS Flex Image with Text","settings":{"section_background":"","section_font_color":"#ed1c24","top_margin":0,"bottom_margin":0,"top_padding":5,"bottom_padding":2}}},"order":["c5ebfad3-5769-4c8b-b0e2-e41fa5b662d8","129eedec-c876-4287-8f19-7954baa2a07f","979c28b1-3e85-49ff-9871-1da1930e0fb0","33e261dd-4ff8-48af-b37a-556918e767fb","4a475f4d-5880-4977-8d79-1e3ee88d9e1b","5c027e0a-8942-4eb2-932b-5ca537ffe530","6ff3e437-e481-4658-8524-ad28cb30da22","b0bf49b2-3a6d-49b2-bb4c-37a50993dc38","690c40f5-6168-4a39-8b7c-21c1915fd856","cs_flex_image_text_iaqcMW"]}
+{
+  "sections": {
+    "c5ebfad3-5769-4c8b-b0e2-e41fa5b662d8": {
+      "type": "section-slideshow",
+      "blocks": {
+        "a8c8fcd3-3ee6-4f66-8352-30ad4ba6b491": {
+          "type": "image",
+          "settings": {
+            "layout_slide": "full-width",
+            "bg_position": "center-center",
+            "image": "shopify:\/\/shop_images\/Equator-Coffees-Pride-Collection-Header_1.jpg",
+            "mobile_image": "shopify:\/\/shop_images\/Equator-Coffees-Pride-Collection-Header-m_1.jpg",
+            "overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "title": "",
+            "description": "",
+            "flex_align": "align--middle-center",
+            "text_align": "inherit",
+            "content_paddings": "",
+            "text_color": "text-dark",
+            "transparent": true,
+            "link_text": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "a8c8fcd3-3ee6-4f66-8352-30ad4ba6b491"
+      ],
+      "settings": {
+        "height": "image-height",
+        "transition": "slide",
+        "arrows_style": false,
+        "dots_style": "hidden",
+        "autoplay": true,
+        "autoplay_speed": 4
+      }
+    },
+    "129eedec-c876-4287-8f19-7954baa2a07f": {
+      "type": "section-h1-header",
+      "settings": {
+        "preheading": "Supporting the LGBTQ+ Community",
+        "title": "The Pride Collection",
+        "text": "<p>Proudly LGBTQ+ founded and led, we at Equator strongly believe that coffee can be a force for good in both our global and local community. <\/p><p>Featuring our <strong>limited edition Pride Tiger T-Shirts<\/strong>, our Pride Collection below includes our Super Bloom Blend, with incredible artwork by queer illustrator Jun Ioneda, and signature chef blend coffees with givebacks to the LA LGBT Center and the LYRIC Center for LGBTQ+ Youth.<\/p>",
+        "preheading_size": "h6",
+        "heading_size": "h2",
+        "text_size": 2,
+        "blocks_heading_size": 2,
+        "text_columns": 1,
+        "align_text": "text-center",
+        "button_text": "",
+        "button_url": "",
+        "button_color": "btn--neutral",
+        "button_style": "caps--large",
+        "height": "margin--medium",
+        "width": "wrapper",
+        "toppadding": "60px",
+        "bottompadding": "60px",
+        "headings_transform": "uppercase",
+        "headings_weight": "bold",
+        "preheading_color": "#000000",
+        "heading_color": "#ed1c24",
+        "text_color": "text-dark",
+        "bg_color": "#ffffff"
+      }
+    },
+    "979c28b1-3e85-49ff-9871-1da1930e0fb0": {
+      "type": "section-collection",
+      "settings": {
+        "heading": "",
+        "description": "",
+        "text_alignment": "center",
+        "link_text": "",
+        "link_url": "",
+        "button_color": "btn--black",
+        "button_style": "caps--large",
+        "featured_collection": "pride",
+        "grid": 4,
+        "rows": 2,
+        "layout_mobile": "carousel"
+      }
+    },
+    "33e261dd-4ff8-48af-b37a-556918e767fb": {
+      "type": "featured-posts",
+      "blocks": {
+        "featured_post_Y36C98": {
+          "type": "featured_post",
+          "settings": {
+            "featured_post": "journal\/our-fundraiser-for-immigrants-rights",
+            "subheading": "Featured post",
+            "bg_position": "center-center"
+          }
+        },
+        "featured_post_rHMyf4": {
+          "type": "featured_post",
+          "settings": {
+            "featured_post": "journal\/what-does-queer-joy-mean-to-you",
+            "subheading": "Featured post",
+            "bg_position": "center-center"
+          }
+        },
+        "featured_post_g84Pgq": {
+          "type": "featured_post",
+          "settings": {
+            "featured_post": "journal\/q-a-with-maureen-executive-vp",
+            "subheading": "Featured post",
+            "bg_position": "center-center"
+          }
+        }
+      },
+      "block_order": [
+        "featured_post_Y36C98",
+        "featured_post_rHMyf4",
+        "featured_post_g84Pgq"
+      ],
+      "settings": {
+        "show_author": false,
+        "show_date": true,
+        "show_button": true
+      }
+    },
+    "4a475f4d-5880-4977-8d79-1e3ee88d9e1b": {
+      "type": "section-custom-content",
+      "blocks": {
+        "c4572b47-794b-4c55-a062-27f9386b7095": {
+          "type": "product",
+          "settings": {
+            "title": "",
+            "product": "pride-tiger-scoop-tee",
+            "text_color": "text-dark",
+            "bg_color": "#ffffff"
+          }
+        },
+        "template--14504092368978__4a475f4d-5880-4977-8d79-1e3ee88d9e1b-167770162271ef3c2e-1": {
+          "type": "text",
+          "settings": {
+            "subheading": "Shop with a Giveback",
+            "title": "Pride Tiger Tee",
+            "text": "<p>To commemorate Pride this year, we’re offering a limited-edition Pride Tiger T-Shirt in both scoop & crew neck, and <strong>donating 5% of every sale directly to Rainbow Railroad<\/strong>. <\/p><p>Available while limited supplies last.<\/p>",
+            "text_size": 2,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "text_color": "text-dark",
+            "bg_color": "#ffffff",
+            "button_text": "ORDER NOW",
+            "button_url": "shopify:\/\/products\/pride-tiger-scoop-tee",
+            "button_color": "btn--primary",
+            "button_style": "hero__btn btn btn--large btn--outline"
+          }
+        }
+      },
+      "block_order": [
+        "c4572b47-794b-4c55-a062-27f9386b7095",
+        "template--14504092368978__4a475f4d-5880-4977-8d79-1e3ee88d9e1b-167770162271ef3c2e-1"
+      ],
+      "settings": {
+        "height": "screen-height-one-half",
+        "padding": false,
+        "padding_bottom": false,
+        "borders": false,
+        "wrapper": false
+      }
+    },
+    "5c027e0a-8942-4eb2-932b-5ca537ffe530": {
+      "type": "section-custom-content",
+      "blocks": {
+        "59528a71-d46c-4a5b-a14e-da15d2dfe792": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Chefs_Crenn_8342595e-57fe-43d8-a125-8e44aaeb77d8.jpg",
+            "bg_position": "center-center",
+            "overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "title": "",
+            "description": "",
+            "flex_align": "align--middle-center",
+            "text_color": "text-light",
+            "transparent": true,
+            "link_text": "",
+            "link": "",
+            "button_color": "btn--white",
+            "button_style": "hero__btn btn btn--large btn--outline caps"
+          }
+        },
+        "template--14504092368978__5c027e0a-8942-4eb2-932b-5ca537ffe530-167770162271ef3c2e-1": {
+          "type": "text",
+          "settings": {
+            "subheading": "",
+            "title": "CHEF DOMINIQUE CRENN",
+            "text": "<p>Three-star Chef Dominique Crenn is a culinary trailblazer and force to be reckoned with. Inspired by her, our Atelier Crenn Blend & Boutique Crenn Espresso coffees nourish the soul and contribute to the well-being of others.<br\/><br\/>We're proud to support <a href=\"https:\/\/lyric.org\/\"><strong>LYRIC<\/strong><\/a><strong>, <\/strong>a San Francisco-based organization that builds community and inspire positive social change with LGBTQQ+ youth, with a donation from each sale.<\/p>",
+            "text_size": 2,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "text_color": "text-dark",
+            "bg_color": "#ffffff",
+            "button_text": "ORDER NOW",
+            "button_url": "shopify:\/\/collections\/chef-dominique-crenn",
+            "button_color": "btn--primary",
+            "button_style": "hero__btn btn btn--large btn--outline"
+          }
+        }
+      },
+      "block_order": [
+        "59528a71-d46c-4a5b-a14e-da15d2dfe792",
+        "template--14504092368978__5c027e0a-8942-4eb2-932b-5ca537ffe530-167770162271ef3c2e-1"
+      ],
+      "disabled": true,
+      "settings": {
+        "height": "screen-height-two-thirds",
+        "padding": true,
+        "padding_bottom": false,
+        "borders": false,
+        "wrapper": false
+      }
+    },
+    "6ff3e437-e481-4658-8524-ad28cb30da22": {
+      "type": "section-hero",
+      "disabled": true,
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Snow_Leopard_Design_without_logo_SVG.png",
+        "bg_position": "center-center",
+        "height": "four-fifty-height-hero",
+        "overlay_opacity": 50,
+        "overlay_color": "#ffffff",
+        "title": "",
+        "description": "",
+        "flex_align": "align--middle-center",
+        "text_color": "text-dark",
+        "transparent": true,
+        "link_text": "",
+        "link": "",
+        "button_color": "btn--white",
+        "button_style": "hero__btn btn btn--large btn--outline caps"
+      }
+    },
+    "b0bf49b2-3a6d-49b2-bb4c-37a50993dc38": {
+      "type": "section-custom-content",
+      "blocks": {
+        "template--14545874059346__b0bf49b2-3a6d-49b2-bb4c-37a50993dc38-1685486834e01a87d3-1": {
+          "type": "text",
+          "settings": {
+            "subheading": "",
+            "title": "CHEFS MARY SUE & SUSAN",
+            "text": "<p>Iconic culinary duo Susan Feniger and Mary Sue Milliken are best known for their Modern Mexican concept, <a href=\"https:\/\/www.bordergrill.com\/\" target=\"_blank\" title=\"https:\/\/www.bordergrill.com\/\">Border Grill <\/a>restaurants, food trucks, and catering, which they've run together for more than 35 years, and <a href=\"https:\/\/www.socalo.com\/\" target=\"_blank\" title=\"https:\/\/www.socalo.com\/\">Socalo<\/a>, their new California canteen in Santa Monica.<br\/><br\/>We partnered with Mary Sue and Susan on a single-origin coffee grown by members of the Las Rosas Women's Coffee Project in La Plata, Colombia.<br\/><br\/>For each bag sold, we donate $1 to the <a href=\"https:\/\/lalgbtcenter.org\/\" target=\"_blank\" title=\"https:\/\/lalgbtcenter.org\"><strong>Los Angeles LGBT Center <\/strong><\/a>and $1 to <a href=\"https:\/\/www.regardingherfood.com\/\" target=\"_blank\" title=\"https:\/\/www.regardingherfood.com\/\"><strong>Regarding Her (RE:Her)<\/strong><\/a>.<\/p>",
+            "text_size": 2,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "text_color": "text-dark",
+            "bg_color": "#ffffff",
+            "button_text": "ORDER NOW",
+            "button_url": "shopify:\/\/products\/colombia-las-rosas",
+            "button_color": "btn--primary",
+            "button_style": "hero__btn btn btn--large btn--outline"
+          }
+        },
+        "template--14545874059346__b0bf49b2-3a6d-49b2-bb4c-37a50993dc38-1685486834e01a87d3-0": {
+          "type": "image",
+          "settings": {
+            "bg_position": "center-center",
+            "overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "title": "",
+            "description": "",
+            "flex_align": "align--middle-center",
+            "text_color": "text-light",
+            "transparent": true,
+            "link_text": "",
+            "link": "",
+            "button_color": "btn--white",
+            "button_style": "hero__btn btn btn--large btn--outline caps"
+          }
+        }
+      },
+      "block_order": [
+        "template--14545874059346__b0bf49b2-3a6d-49b2-bb4c-37a50993dc38-1685486834e01a87d3-1",
+        "template--14545874059346__b0bf49b2-3a6d-49b2-bb4c-37a50993dc38-1685486834e01a87d3-0"
+      ],
+      "disabled": true,
+      "settings": {
+        "height": "screen-height-one-half",
+        "padding": true,
+        "padding_bottom": false,
+        "borders": false,
+        "wrapper": false
+      }
+    },
+    "690c40f5-6168-4a39-8b7c-21c1915fd856": {
+      "type": "section-custom-content",
+      "blocks": {
+        "template--14545874059346__690c40f5-6168-4a39-8b7c-21c1915fd856-1685579662d0fab260-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Tour-d-Equator.jpg",
+            "bg_position": "center-center",
+            "overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "title": "",
+            "description": "",
+            "flex_align": "align--middle-center",
+            "text_color": "text-light",
+            "transparent": true,
+            "link_text": "",
+            "link": "",
+            "button_color": "btn--white",
+            "button_style": "hero__btn btn btn--large btn--outline caps"
+          }
+        },
+        "template--14545874059346__690c40f5-6168-4a39-8b7c-21c1915fd856-1685579662d0fab260-1": {
+          "type": "text",
+          "settings": {
+            "subheading": "Sign Up Today",
+            "title": "Tour d'Equator Pride Ride",
+            "text": "<p>Join us for a \"Pride Ride\" through Marin—we'll start at Equator Coffees at Proof Lab where we're celebrating the 10-year anniversary of our first cafe. Then, we'll ride to the top of Mt. Tam where we will share a celebratory toast, and finish at Equator Sausalito.<br\/><br\/>Register now to reserve your spot for (free!) paninis and drinks at Equator Sausalito at the end of the ride<strong>. <\/strong>For those who are able, we've included an optional donation component upon check-out that will go to support the critical work of <a href=\"https:\/\/www.lgbtasylumproject.org\/\" target=\"_blank\"><strong>The LGBT Asylum Project<\/strong><\/a><\/p>",
+            "text_size": 2,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "text_color": "text-dark",
+            "bg_color": "#ffffff",
+            "button_text": "RSVP TODAY",
+            "button_url": "https:\/\/www.eventbrite.com\/e\/tour-dequator-pride-ride-2023-tickets-625477077777",
+            "button_color": "btn--primary",
+            "button_style": "hero__btn btn btn--large btn--outline"
+          }
+        }
+      },
+      "block_order": [
+        "template--14545874059346__690c40f5-6168-4a39-8b7c-21c1915fd856-1685579662d0fab260-0",
+        "template--14545874059346__690c40f5-6168-4a39-8b7c-21c1915fd856-1685579662d0fab260-1"
+      ],
+      "disabled": true,
+      "settings": {
+        "height": "screen-height-one-half",
+        "padding": true,
+        "padding_bottom": true,
+        "borders": false,
+        "wrapper": false
+      }
+    },
+    "cs_flex_image_text_iaqcMW": {
+      "type": "cs-flex-image-text",
+      "blocks": {
+        "text_ekAay6": {
+          "type": "text",
+          "settings": {
+            "text": "Drinking good coffee"
+          }
+        },
+        "image_Xitk9T": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/EQ_Tiger_RED_916f6202-6346-4792-8532-ae1495615b30.png"
+          }
+        },
+        "text_qRF98B": {
+          "type": "text",
+          "settings": {
+            "text": "leads to good things."
+          }
+        }
+      },
+      "block_order": [
+        "text_ekAay6",
+        "image_Xitk9T",
+        "text_qRF98B"
+      ],
+      "name": "CS Flex Image with Text",
+      "settings": {
+        "section_background": "",
+        "section_font_color": "#ed1c24",
+        "top_margin": 0,
+        "bottom_margin": 0,
+        "top_padding": 5,
+        "bottom_padding": 2
+      }
+    }
+  },
+  "order": [
+    "c5ebfad3-5769-4c8b-b0e2-e41fa5b662d8",
+    "129eedec-c876-4287-8f19-7954baa2a07f",
+    "979c28b1-3e85-49ff-9871-1da1930e0fb0",
+    "33e261dd-4ff8-48af-b37a-556918e767fb",
+    "4a475f4d-5880-4977-8d79-1e3ee88d9e1b",
+    "5c027e0a-8942-4eb2-932b-5ca537ffe530",
+    "6ff3e437-e481-4658-8524-ad28cb30da22",
+    "b0bf49b2-3a6d-49b2-bb4c-37a50993dc38",
+    "690c40f5-6168-4a39-8b7c-21c1915fd856",
+    "cs_flex_image_text_iaqcMW"
+  ]
+}

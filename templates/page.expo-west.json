@@ -1,12 +1,3 @@
-/*
- * ------------------------------------------------------------
- * IMPORTANT: The contents of this file are auto-generated.
- *
- * This file may be updated by the Shopify admin theme editor
- * or related systems. Please exercise caution as any changes
- * made to this file may be overwritten.
- * ------------------------------------------------------------
- */
 {
   "sections": {
     "main": {
@@ -27,8 +18,8 @@
     "6fea0fb2-d337-4bf1-8bea-4a557b52ee3d": {
       "type": "section-hero",
       "settings": {
-        "image": "shopify://shop_images/Expo-West-Equator-Coffees.jpg",
-        "mobile_image": "shopify://shop_images/Expo-West-Equator-Coffees-m.jpg",
+        "image": "shopify:\/\/shop_images\/Expo-West-Equator-Coffees.jpg",
+        "mobile_image": "shopify:\/\/shop_images\/Expo-West-Equator-Coffees-m.jpg",
         "bg_position": "center-center",
         "height": "image-height",
         "overlay_opacity": 25,
@@ -55,7 +46,7 @@
             "overlay_opacity": 50,
             "overlay_color": "#000000",
             "title": "Subscribe & Save: Coffee Subscription",
-            "description": "Start a new coffee subscription today and get 20% off your first shipment!",
+            "description": "Start a new coffee subscription today and get 30% off your first shipment!",
             "flex_align": "align--middle-left",
             "text_align": "left",
             "content_paddings": "",
@@ -84,7 +75,7 @@
       "settings": {
         "preheading": "",
         "title": "Drinking Good Coffee Leads to Good Things",
-        "text": "<p>Since 1995, our vision has always been clear: coffee can be a force for good. As a LGBTQ and female-founded, B Corp certified company, we have spent 30 years building a business rooted in quality, sustainability, and social responsibility. From farm to roastery, to your door or neighborhood cafe, in a bottle or in a mug, we’re proving that coffee can be better — supporting communities, protecting the planet, and elevating our craft. </p>",
+        "text": "<p>Since 1995, our vision has always been clear: coffee can be a force for good. As a LGBTQ and female-founded, B Corp certified company, we have spent 30 years building a business rooted in quality, sustainability, and social responsibility. From farm to roastery, to your door or neighborhood cafe, in a bottle or in a mug, we’re proving that coffee can be better — supporting communities, protecting the planet, and elevating our craft. <\/p>",
         "preheading_size": "h3",
         "heading_size": "h1",
         "text_size": 2,
@@ -112,65 +103,61 @@
         "text_block_MDxtJr": {
           "type": "text_block",
           "settings": {
-            "image": "shopify://shop_images/Curated-Blend-Subscription-Equator-Coffees-12oz.jpg",
             "bg_position": "center-center",
             "title": "Packaged Coffee",
             "title_uppercase": true,
             "text": "",
             "button_text": "Download Sell Sheet",
-            "button_url": "https://cdn.shopify.com/s/files/1/2062/4231/files/Equator-Coffees-Whole-Bean-Sell-Sheet.pdf.pdf?v=1772642536",
+            "button_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/2062\/4231\/files\/Packaged-Coffee-Sell-Sheet-Expo-West.pdf?v=1740784876?&target=_blank",
             "button_color": "btn--primary",
             "button_style": "hero__btn btn btn--large caps",
             "enable_video": false,
-            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
+            "video_link": "https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"
           }
         },
         "text_block_Pne49p": {
           "type": "text_block",
           "settings": {
-            "image": "shopify://shop_images/Pure-Black-Cold-Brew-Why-We-Love-this-Coffee-Equator-Coffees.jpg",
             "bg_position": "center-center",
             "title": "Ready to Drink Cold Brew",
             "title_uppercase": true,
             "text": "",
             "button_text": "Download Sell Sheet",
-            "button_url": "https://cdn.shopify.com/s/files/1/2062/4231/files/Equator-Coffees-RTD-Sell-Sheet.pdf.pdf?v=1772642513",
+            "button_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/2062\/4231\/files\/RTD-Sell-Sheet-Expo-West.pdf?v=1740784876",
             "button_color": "btn--primary",
             "button_style": "hero__btn btn btn--large caps",
             "enable_video": false,
-            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
+            "video_link": "https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"
           }
         },
         "text_block_W84irR": {
           "type": "text_block",
           "settings": {
-            "image": "shopify://shop_images/Smooth-Black-Cold-Brew-Ready-to-Drink-Equator-Coffees-42oz-2.jpg",
             "bg_position": "center-center",
             "title": "MULTISERVE COLD BREW",
             "title_uppercase": false,
-            "text": "",
+            "text": "<p>Launching July 2025<\/p>",
             "button_text": "Download Sell Sheet",
-            "button_url": "https://cdn.shopify.com/s/files/1/2062/4231/files/Equator-Coffees-RTD-Multi-Sell-Sheet.pdf.pdf?v=1772642526",
+            "button_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/2062\/4231\/files\/RTD-Multiserve-Sell-Sheet-Expo-West.pdf?v=1740785285",
             "button_color": "btn--primary",
             "button_style": "hero__btn btn btn--large caps",
             "enable_video": false,
-            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
+            "video_link": "https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"
           }
         },
         "text_block_8AMTWm": {
           "type": "text_block",
           "settings": {
-            "image": "shopify://shop_images/Instant-Coffee-Category-Equator-Coffees.jpg",
             "bg_position": "center-center",
             "title": "Specialty Instant Coffee",
             "title_uppercase": true,
             "text": "",
             "button_text": "Download Sell Sheet",
-            "button_url": "https://cdn.shopify.com/s/files/1/2062/4231/files/Specialty-Instant-Sell-Sheet-Expo-West.pdf?v=1740784876",
+            "button_url": "https:\/\/cdn.shopify.com\/s\/files\/1\/2062\/4231\/files\/Specialty-Instant-Sell-Sheet-Expo-West.pdf?v=1740784876",
             "button_color": "btn--primary",
             "button_style": "hero__btn btn btn--large caps",
             "enable_video": false,
-            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc"
+            "video_link": "https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"
           }
         }
       },
@@ -180,6 +167,7 @@
         "text_block_W84irR",
         "text_block_8AMTWm"
       ],
+      "disabled": true,
       "settings": {
         "title": "",
         "bg_color": "#ffffff",
@@ -280,25 +268,25 @@
         "logo_item_MjqnhB": {
           "type": "logo-item",
           "settings": {
-            "logo": "shopify://shop_images/Instagram-Social-Media-Icon.png",
+            "logo": "shopify:\/\/shop_images\/Instagram-Social-Media-Icon.png",
             "logo_width": 70,
-            "link": "https://www.instagram.com/equatorcoffees/"
+            "link": "https:\/\/www.instagram.com\/equatorcoffees\/"
           }
         },
         "logo_item_mVmmDW": {
           "type": "logo-item",
           "settings": {
-            "logo": "shopify://shop_images/Linkedin-Social-Media-Icon.png",
+            "logo": "shopify:\/\/shop_images\/Linkedin-Social-Media-Icon.png",
             "logo_width": 70,
-            "link": "https://www.linkedin.com/company/equator-coffees"
+            "link": "https:\/\/www.linkedin.com\/company\/equator-coffees"
           }
         },
         "logo_item_NNhRQU": {
           "type": "logo-item",
           "settings": {
-            "logo": "shopify://shop_images/TikTok-Social-Media-Icon.png",
+            "logo": "shopify:\/\/shop_images\/TikTok-Social-Media-Icon.png",
             "logo_width": 70,
-            "link": "https://www.tiktok.com/@equatorcoffees"
+            "link": "https:\/\/www.tiktok.com\/@equatorcoffees"
           }
         }
       },
@@ -326,7 +314,7 @@
         "image_HUDgyj": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/EQ_Tiger_RED_916f6202-6346-4792-8532-ae1495615b30.png"
+            "image": "shopify:\/\/shop_images\/EQ_Tiger_RED_916f6202-6346-4792-8532-ae1495615b30.png"
           }
         },
         "text_EzeyRx": {

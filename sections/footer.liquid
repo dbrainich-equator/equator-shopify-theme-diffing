@@ -283,7 +283,7 @@
 				{%- when 'newsletter' -%}
 					<div class="footer-block" {{ block.shopify_attributes }}>
 						<div class="footer-newsletter" style="background-color: {{ block.settings.newsletter_bg | append: '33' }}">
-							<h4 class="title">Be the first to know:</h4>
+							<h2 class="title">Be the first to know:</h2>
 							<div class="richtext">
 								<p>Email subscribers receive first access to special offers and deals</p>
 							</div>
@@ -321,7 +321,7 @@
 					<div class="footer-block linklist{% if linklist_index == 1 %} first-linklist{% endif %}" {{ block.shopify_attributes }}> 
 						{% if block.settings.link_list != blank %}
 							{% assign link_list = block.settings.link_list %}
-							<h4 class="title">{{ link_list.title }} <span class="icon">{% render 'icon-plus' %}</span></h4>
+							<h2 class="title">{{ link_list.title }} <span class="icon">{% render 'icon-plus' %}</span></h2>
 							<ul class="footer-linklist__content">
 								{% for link in link_list.links %}
 									<li><a href="{{ link.url }}">{{ link.title }}</a></li>
@@ -340,14 +340,14 @@
 		</div>
 		<div class="bottom-footer">
 			{% if section.settings.bottom_link_list != blank %}
-				<div class="linklist">
+				<ul class="linklist">
 					{% for link in section.settings.bottom_link_list.links %}
 						<li{% if forloop.last %} class="last"{% endif %}><a href="{{ link.url }}">{{ link.title }}</a></li>
 					{% endfor %}
 					{% if section.settings.bottom_copyright_text != blank %}						
 						<li class="desktop"><a href="{{ routes.root_url }}">{{ section.settings.bottom_copyright_text }}</a></li>
 					{% endif %}
-				</div>
+				</ul>
 			{% endif %}
 			{% if section.settings.bottom_copyright_text != blank %}						
 				<p class="bottom-copyright-text mobile"><a href="{{ routes.root_url }}">{{ section.settings.bottom_copyright_text }}</a></p>

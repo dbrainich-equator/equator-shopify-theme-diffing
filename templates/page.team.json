@@ -1,1 +1,364 @@
-{"sections":{"main":{"type":"main-page","disabled":true,"settings":{"subheading":"","show_title":true,"show_content":true,"text_size":2,"align_text":"text-center","height":"margin--small","width":"wrapper","text_color":"text-dark","bg_color":"#f7f7f7"}},"16578171387a447c86":{"type":"section-image-with-text","blocks":{"165781713760629489-1":{"type":"text","settings":{"content_settings":"","preheading":"","title":"JOIN THE TEAM!","text":"<p>Since 1995, we’ve believed that better coffee could create a better world. If this resonates with you, and you are passionate about coffee and using business as a force for good, we want to hear from you!<\/p>","preheading_size":"h6","heading_size":"h1","text_size":2,"text_columns":1,"align_text":"text-left","padding":"brick__block__text--center-medium","padding_top":"","content_vertical_position":"","text_color":"text-dark","preheading_color":"#000000","heading_color":"#000000","bg_color":"#f4f5f5","button_text":"view open positions","button_url":"https:\/\/harri.com\/equator-coffees-ca","button_color":"btn--primary","button_style":"hero__btn btn btn--large"}},"165781713760629489-0":{"type":"image","settings":{"image":"shopify:\/\/shop_images\/Miller-Barista-Careers-Equator-Coffees.jpg","image_with":"section-one-half","bg_position":"center-center","margin_left":0,"margin_right":0,"overlay_opacity":0,"overlay_color":"#000000","text_under_image":false,"title":"","heading_size":"h1","description":"","flex_align":"align--middle-center","text_color":"text-light","transparent":true,"link_text":"","product_for_link":"","btn_text_transform":"uppercase","link":"","button_color":"btn--white","button_style":"hero__btn btn btn--large btn--outline caps"}}},"block_order":["165781713760629489-1","165781713760629489-0"],"settings":{"height":"screen-height-one-half","padding":"none","borders":false,"wrapper":false}},"16578171806fa2f5fb":{"type":"section-text-row","blocks":{"1657817180efb81322-0":{"type":"text-item","settings":{"icon_name":"icon-lock-card","icon_alt":"shopify:\/\/shop_images\/Icon_Brewed_abb65a5c-9716-4e40-8b94-9b0cbde52c64.png","icon_color":"#ed1c24","title":"FREE COFFEE","text":"Take home an amazing coffee of your choice each week"}},"1657817180efb81322-1":{"type":"text-item","settings":{"icon_name":"icon-basket-like","icon_alt":"shopify:\/\/shop_images\/Icon_Education_82efa2fc-b9ff-42df-96d0-ad906aef2cde.png","icon_color":"#ed1c24","title":"COFFEE EDUCATION","text":"Ongoing trainings and classes with passionate industry leaders"}},"1657817180efb81322-2":{"type":"text-item","settings":{"icon_name":"icon-chat","icon_alt":"shopify:\/\/shop_images\/Icon_Benefits.png","icon_color":"#ed1c24","title":"Benefits","text":"Medical, mental health, paid holidays, sick time or PTO and an Equator 401k plan"}},"ecfc701e-dfeb-475a-b059-bbf3d76b2d82":{"type":"text-item","settings":{"icon_name":"icon-award","icon_alt":"shopify:\/\/shop_images\/Icon_Certified_b49621ea-b539-4e80-bfbb-5180dbc700c5.png","icon_color":"#ed1c24","title":"B CORP CERTIFIED","text":"We believe a coffee company can be more than just a cup of coffee"}}},"block_order":["1657817180efb81322-0","1657817180efb81322-1","1657817180efb81322-2","ecfc701e-dfeb-475a-b059-bbf3d76b2d82"],"settings":{"heading":"WHY JOIN EQUATOR","text_alignment":"center","icon_size":"icon--large","icon_alignment":"icon--top","text_color":"text-dark","heading_size":"h5","height":"margin--medium","bg_color":"#ffffff"}},"team-0":{"type":"section-columns","blocks":{"person-1":{"type":"text_block","settings":{"image":"shopify:\/\/shop_images\/Retail-Careers-Equator-Coffees.jpg","bg_position":"center-center","title":"Retail","title_uppercase":false,"text":"<p>Craft an incredible coffee experience from one of our twelve Equator Café locations.<\/p>","button_text":"","button_url":"","button_color":"btn--primary","button_style":"hero__btn btn btn--large caps","enable_video":false,"video_link":"https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"}},"person-2":{"type":"text_block","settings":{"image":"shopify:\/\/shop_images\/Wholesale-Careers-Equator-Coffees.jpg","bg_position":"center-center","title":"Wholesale","title_uppercase":false,"text":"<p>Build relationships in the field with the businesses that proudly serve Equator Coffees.<\/p>","button_text":"","button_url":"","button_color":"btn--neutral","button_style":"caps--large","enable_video":false,"video_link":"https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"}},"76458b9d-6e73-491b-accd-10a55398020a":{"type":"text_block","settings":{"image":"shopify:\/\/shop_images\/Roastery-Careers-Equator-Coffees.jpg","bg_position":"center-center","title":"Roastery","title_uppercase":false,"text":"<p>Champion the quality, flavor and, consistency that defines Equator Coffees, roasted daily.<\/p>","button_text":"","button_url":"","button_color":"btn--neutral","button_style":"caps--large","enable_video":false,"video_link":"https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"}},"78c488be-7389-444b-9ef3-ee1165bc9d5b":{"type":"text_block","settings":{"image":"shopify:\/\/shop_images\/EQ-HQ-Careers-Equator-Coffees.jpg","bg_position":"center-center","title":"EQ HQ","title_uppercase":false,"text":"<p>Expand and refine the Equator Coffees brand and impact as we continue our company journey.<\/p>","button_text":"","button_url":"","button_color":"btn--neutral","button_style":"caps--large","enable_video":false,"video_link":"https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"}},"person-0":{"type":"text_block","disabled":true,"settings":{"bg_position":"center-center","title":"Customer Service","title_uppercase":false,"text":"<p>Facilitate a smooth, timely, and reliable Equator Coffees customer journey.<\/p>","button_text":"","button_url":"","button_color":"btn--neutral","button_style":"caps--large","enable_video":false,"video_link":"https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"}}},"block_order":["person-1","person-2","76458b9d-6e73-491b-accd-10a55398020a","78c488be-7389-444b-9ef3-ee1165bc9d5b","person-0"],"settings":{"title":"Our departments","bg_color":"#ffffff","align_text":"text-left","width":"wrapper","equalize_height":true,"photo_aspect_ratio":1.2,"enable_image":true}},"16606823330725ec84":{"type":"section-rich-text","settings":{"preheading":"Featured Positions","title":"","text":"<p>Check out the below listings <a href=\"https:\/\/harri.com\/equator-coffees-ca\" target=\"_blank\" title=\"Equator Coffees Open Positions | Harri\"><strong>or  review all open positions by clicking here<\/strong><\/a>. If you are looking for a role but don't see a job posted, you can always send your resume and cover letter to <a href=\"mailto:hrcareers@equatorcoffees.com\" target=\"_blank\" title=\"mailto:hrcareers@equatorcoffees.com\">eqcareers@equatorcoffees.com<\/a> for our team to review.<\/p>","preheading_size":"h6","heading_size":"h4","text_size":2,"blocks_heading_size":2,"text_columns":1,"align_text":"text-left","button_text":"","button_url":"","button_color":"btn--neutral","button_style":"caps--large","height":"margin--small","width":"wrapper--full","paddings":"30px","headings_transform":"uppercase","headings_weight":"bold","preheading_color":"#ed1c24","heading_color":"#000000","text_color":"text-dark","bg_color":"#ffffff"}},"166068182456ed14ac":{"type":"section-blog","disabled":true,"settings":{"blog_name":"careers","title":"","grid":3,"rows":5,"aspect_ratio":0.5,"show_tags":false,"show_author":false,"show_date":false,"show_button":false,"show_comments":false}},"16609418593fa1bbaa":{"type":"store-locator","settings":{"custom_liquid":"<!-- Start Stockist.co widget -->\n<div data-stockist-widget-tag=\"u12637\">Loading store locator\nfrom <a href=\"https:\/\/stockist.co\">Stockist store locator<\/a>...<\/div>\n<script>\n  (function(s,t,o,c,k){c=s.createElement(t);c.src=o;c.async=1;\n  k=s.getElementsByTagName(t)[0];k.parentNode.insertBefore(c,k);\n  })(document,'script','\/\/stockist.co\/embed\/v1\/widget.min.js');\n<\/script>\n<!-- End Stockist.co widget -->","heading":"Our retail locations","locations_number":"12 locations"}},"16599783396e87bef4":{"type":"section-hero","settings":{"image":"shopify:\/\/shop_images\/Equator_Proud_since_1995.jpg","bg_position":"center-center","height":"screen-height-one-half","overlay_opacity":0,"overlay_color":"#000000","title":"LGBTQ+ since '95 and proud of it","description":"","flex_align":"align--middle-center","text_color":"text-light","transparent":true,"link_text":"","link":"","button_color":"btn--white","button_style":"hero__btn btn btn--large btn--outline caps"}},"cs_flex_image_text_zhHtB9":{"type":"cs-flex-image-text","blocks":{"text_Pmtf6D":{"type":"text","settings":{"text":"Drinking good coffee"}},"image_MUHjGz":{"type":"image","settings":{"image":"shopify:\/\/shop_images\/EQ_Tiger_RED_916f6202-6346-4792-8532-ae1495615b30.png"}},"text_8cAHgj":{"type":"text","settings":{"text":"leads to good things."}}},"block_order":["text_Pmtf6D","image_MUHjGz","text_8cAHgj"],"name":"CS Flex Image with Text","settings":{"section_background":"","section_font_color":"#ed1c24","top_margin":0,"bottom_margin":0,"top_padding":5,"bottom_padding":2}}},"order":["main","16578171387a447c86","16578171806fa2f5fb","team-0","16606823330725ec84","166068182456ed14ac","16609418593fa1bbaa","16599783396e87bef4","cs_flex_image_text_zhHtB9"]}
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "subheading": "",
+        "show_title": true,
+        "show_content": true,
+        "text_size": 2,
+        "align_text": "text-center",
+        "height": "margin--small",
+        "width": "wrapper",
+        "text_color": "text-dark",
+        "bg_color": "#f7f7f7"
+      }
+    },
+    "16578171387a447c86": {
+      "type": "section-image-with-text",
+      "blocks": {
+        "165781713760629489-1": {
+          "type": "text",
+          "settings": {
+            "content_settings": "",
+            "preheading": "",
+            "title": "JOIN THE TEAM!",
+            "text": "<p>Since 1995, we’ve believed that better coffee could create a better world. If this resonates with you, and you are passionate about coffee and using business as a force for good, we want to hear from you!<\/p>",
+            "preheading_size": "h6",
+            "heading_size": "h1",
+            "text_size": 2,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "padding": "brick__block__text--center-medium",
+            "padding_top": "",
+            "content_vertical_position": "",
+            "text_color": "text-dark",
+            "preheading_color": "#000000",
+            "heading_color": "#000000",
+            "bg_color": "#f4f5f5",
+            "button_text": "view open positions",
+            "button_url": "https:\/\/harri.com\/equator-coffees-ca",
+            "button_color": "btn--primary",
+            "button_style": "hero__btn btn btn--large"
+          }
+        },
+        "165781713760629489-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Miller-Barista-Careers-Equator-Coffees.jpg",
+            "image_with": "section-one-half",
+            "bg_position": "center-center",
+            "margin_left": 0,
+            "margin_right": 0,
+            "overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "text_under_image": false,
+            "title": "",
+            "heading_size": "h1",
+            "description": "",
+            "flex_align": "align--middle-center",
+            "text_color": "text-light",
+            "transparent": true,
+            "link_text": "",
+            "product_for_link": "",
+            "btn_text_transform": "uppercase",
+            "link": "",
+            "button_color": "btn--white",
+            "button_style": "hero__btn btn btn--large btn--outline caps"
+          }
+        }
+      },
+      "block_order": [
+        "165781713760629489-1",
+        "165781713760629489-0"
+      ],
+      "settings": {
+        "height": "screen-height-one-half",
+        "padding": "none",
+        "borders": false,
+        "wrapper": false
+      }
+    },
+    "16578171806fa2f5fb": {
+      "type": "section-text-row",
+      "blocks": {
+        "1657817180efb81322-0": {
+          "type": "text-item",
+          "settings": {
+            "icon_name": "icon-lock-card",
+            "icon_alt": "shopify:\/\/shop_images\/Icon_Brewed_abb65a5c-9716-4e40-8b94-9b0cbde52c64.png",
+            "icon_color": "#ed1c24",
+            "title": "FREE COFFEE",
+            "text": "Take home an amazing coffee of your choice each week"
+          }
+        },
+        "1657817180efb81322-1": {
+          "type": "text-item",
+          "settings": {
+            "icon_name": "icon-basket-like",
+            "icon_alt": "shopify:\/\/shop_images\/Icon_Education_82efa2fc-b9ff-42df-96d0-ad906aef2cde.png",
+            "icon_color": "#ed1c24",
+            "title": "COFFEE EDUCATION",
+            "text": "Ongoing trainings and classes with passionate industry leaders"
+          }
+        },
+        "1657817180efb81322-2": {
+          "type": "text-item",
+          "settings": {
+            "icon_name": "icon-chat",
+            "icon_alt": "shopify:\/\/shop_images\/Icon_Benefits.png",
+            "icon_color": "#ed1c24",
+            "title": "Benefits",
+            "text": "Medical, mental health, paid holidays, sick time or PTO and an Equator 401k plan"
+          }
+        },
+        "ecfc701e-dfeb-475a-b059-bbf3d76b2d82": {
+          "type": "text-item",
+          "settings": {
+            "icon_name": "icon-award",
+            "icon_alt": "shopify:\/\/shop_images\/Icon_Certified_b49621ea-b539-4e80-bfbb-5180dbc700c5.png",
+            "icon_color": "#ed1c24",
+            "title": "B CORP CERTIFIED",
+            "text": "We believe a coffee company can be more than just a cup of coffee"
+          }
+        }
+      },
+      "block_order": [
+        "1657817180efb81322-0",
+        "1657817180efb81322-1",
+        "1657817180efb81322-2",
+        "ecfc701e-dfeb-475a-b059-bbf3d76b2d82"
+      ],
+      "settings": {
+        "heading": "WHY JOIN EQUATOR",
+        "text_alignment": "center",
+        "icon_size": "icon--large",
+        "icon_alignment": "icon--top",
+        "text_color": "text-dark",
+        "heading_size": "h5",
+        "height": "margin--medium",
+        "bg_color": "#ffffff"
+      }
+    },
+    "team-0": {
+      "type": "section-columns",
+      "blocks": {
+        "person-1": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Retail-Careers-Equator-Coffees.jpg",
+            "bg_position": "center-center",
+            "title": "Retail",
+            "title_uppercase": false,
+            "text": "<p>Craft an incredible coffee experience from one of our twelve Equator Café locations.<\/p>",
+            "button_text": "",
+            "button_url": "",
+            "button_color": "btn--primary",
+            "button_style": "hero__btn btn btn--large caps",
+            "enable_video": false,
+            "video_link": "https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"
+          }
+        },
+        "person-2": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Wholesale-Careers-Equator-Coffees.jpg",
+            "bg_position": "center-center",
+            "title": "Wholesale",
+            "title_uppercase": false,
+            "text": "<p>Build relationships in the field with the businesses that proudly serve Equator Coffees.<\/p>",
+            "button_text": "",
+            "button_url": "",
+            "button_color": "btn--neutral",
+            "button_style": "caps--large",
+            "enable_video": false,
+            "video_link": "https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"
+          }
+        },
+        "76458b9d-6e73-491b-accd-10a55398020a": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Roastery-Careers-Equator-Coffees.jpg",
+            "bg_position": "center-center",
+            "title": "Roastery",
+            "title_uppercase": false,
+            "text": "<p>Champion the quality, flavor and, consistency that defines Equator Coffees, roasted daily.<\/p>",
+            "button_text": "",
+            "button_url": "",
+            "button_color": "btn--neutral",
+            "button_style": "caps--large",
+            "enable_video": false,
+            "video_link": "https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"
+          }
+        },
+        "78c488be-7389-444b-9ef3-ee1165bc9d5b": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/EQ-HQ-Careers-Equator-Coffees.jpg",
+            "bg_position": "center-center",
+            "title": "EQ HQ",
+            "title_uppercase": false,
+            "text": "<p>Expand and refine the Equator Coffees brand and impact as we continue our company journey.<\/p>",
+            "button_text": "",
+            "button_url": "",
+            "button_color": "btn--neutral",
+            "button_style": "caps--large",
+            "enable_video": false,
+            "video_link": "https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"
+          }
+        },
+        "person-0": {
+          "type": "text_block",
+          "disabled": true,
+          "settings": {
+            "bg_position": "center-center",
+            "title": "Customer Service",
+            "title_uppercase": false,
+            "text": "<p>Facilitate a smooth, timely, and reliable Equator Coffees customer journey.<\/p>",
+            "button_text": "",
+            "button_url": "",
+            "button_color": "btn--neutral",
+            "button_style": "caps--large",
+            "enable_video": false,
+            "video_link": "https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"
+          }
+        }
+      },
+      "block_order": [
+        "person-1",
+        "person-2",
+        "76458b9d-6e73-491b-accd-10a55398020a",
+        "78c488be-7389-444b-9ef3-ee1165bc9d5b",
+        "person-0"
+      ],
+      "settings": {
+        "title": "Our departments",
+        "bg_color": "#ffffff",
+        "align_text": "text-left",
+        "width": "wrapper",
+        "equalize_height": true,
+        "photo_aspect_ratio": 1.2,
+        "enable_image": true
+      }
+    },
+    "16606823330725ec84": {
+      "type": "section-rich-text",
+      "settings": {
+        "preheading": "Featured Positions",
+        "title": "",
+        "text": "<p>Check out the below listings <a href=\"https:\/\/harri.com\/equator-coffees-ca\" target=\"_blank\" title=\"Equator Coffees Open Positions | Harri\"><strong>or  review all open positions by clicking here<\/strong><\/a>. If you are looking for a role but don't see a job posted, you can always send your resume and cover letter to <a href=\"mailto:hrcareers@equatorcoffees.com\" target=\"_blank\" title=\"mailto:hrcareers@equatorcoffees.com\">eqcareers@equatorcoffees.com<\/a> for our team to review.<\/p>",
+        "preheading_size": "h6",
+        "heading_size": "h4",
+        "text_size": 2,
+        "blocks_heading_size": 2,
+        "text_columns": 1,
+        "align_text": "text-left",
+        "button_text": "",
+        "button_url": "",
+        "button_color": "btn--neutral",
+        "button_style": "caps--large",
+        "height": "margin--small",
+        "width": "wrapper--full",
+        "paddings": "30px",
+        "headings_transform": "uppercase",
+        "headings_weight": "bold",
+        "preheading_color": "#ed1c24",
+        "heading_color": "#000000",
+        "text_color": "text-dark",
+        "bg_color": "#ffffff"
+      }
+    },
+    "166068182456ed14ac": {
+      "type": "section-blog",
+      "disabled": true,
+      "settings": {
+        "blog_name": "careers",
+        "title": "",
+        "grid": 3,
+        "rows": 5,
+        "aspect_ratio": 0.5,
+        "show_tags": false,
+        "show_author": false,
+        "show_date": false,
+        "show_button": false,
+        "show_comments": false
+      }
+    },
+    "16609418593fa1bbaa": {
+      "type": "store-locator",
+      "settings": {
+        "custom_liquid": "<!-- Start Stockist.co widget -->\n<div data-stockist-widget-tag=\"u12637\">Loading store locator\nfrom <a href=\"https:\/\/stockist.co\">Stockist store locator<\/a>...<\/div>\n<script>\n  (function(s,t,o,c,k){c=s.createElement(t);c.src=o;c.async=1;\n  k=s.getElementsByTagName(t)[0];k.parentNode.insertBefore(c,k);\n  })(document,'script','\/\/stockist.co\/embed\/v1\/widget.min.js');\n<\/script>\n<!-- End Stockist.co widget -->",
+        "heading": "Our retail locations",
+        "locations_number": "12 locations"
+      }
+    },
+    "16599783396e87bef4": {
+      "type": "section-hero",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Equator_Proud_since_1995.jpg",
+        "bg_position": "center-center",
+        "height": "screen-height-one-half",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "title": "LGBTQ+ since '95 and proud of it",
+        "description": "",
+        "flex_align": "align--middle-center",
+        "text_color": "text-light",
+        "transparent": true,
+        "link_text": "",
+        "link": "",
+        "button_color": "btn--white",
+        "button_style": "hero__btn btn btn--large btn--outline caps"
+      }
+    },
+    "cs_flex_image_text_zhHtB9": {
+      "type": "cs-flex-image-text",
+      "blocks": {
+        "text_Pmtf6D": {
+          "type": "text",
+          "settings": {
+            "text": "Drinking good coffee"
+          }
+        },
+        "image_MUHjGz": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/EQ_Tiger_RED_916f6202-6346-4792-8532-ae1495615b30.png"
+          }
+        },
+        "text_8cAHgj": {
+          "type": "text",
+          "settings": {
+            "text": "leads to good things."
+          }
+        }
+      },
+      "block_order": [
+        "text_Pmtf6D",
+        "image_MUHjGz",
+        "text_8cAHgj"
+      ],
+      "name": "CS Flex Image with Text",
+      "settings": {
+        "section_background": "",
+        "section_font_color": "#ed1c24",
+        "top_margin": 0,
+        "bottom_margin": 0,
+        "top_padding": 5,
+        "bottom_padding": 2
+      }
+    }
+  },
+  "order": [
+    "main",
+    "16578171387a447c86",
+    "16578171806fa2f5fb",
+    "team-0",
+    "16606823330725ec84",
+    "166068182456ed14ac",
+    "16609418593fa1bbaa",
+    "16599783396e87bef4",
+    "cs_flex_image_text_zhHtB9"
+  ]
+}

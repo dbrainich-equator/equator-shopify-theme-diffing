@@ -1,0 +1,637 @@
+{{ 'splide.min.css' | asset_url | stylesheet_tag }}
+
+{% style %}
+	.cs-banner-slider {
+		position: relative;
+	}
+	.cs-banner-slider .cs-desktop {
+		display: block;
+	}
+	.cs-banner-slider .cs-mobile {
+		display: none;
+	}
+	@media screen and (max-width: 540px) {
+		.cs-banner-slider .cs-desktop {
+			display: none;
+		}
+		.cs-banner-slider .cs-mobile {
+			display: block;
+		}
+	}
+	.cs-banner-slider .splide__pagination {
+		bottom: 2rem;
+		z-index: 2;
+	}
+	.cs-banner-slider .cs-video {
+		height: 100%;
+		line-height: 0;
+	}
+	.cs-banner-slider .cs-video video {
+		width: 100%;
+		height: auto;
+	}
+	.cs-banner-slider .cs-image {
+		height: 100%;
+	}
+	.cs-banner-slider .cs-image a {
+		position: relative;
+		z-index: 1;
+	}
+	.cs-banner-slider .cs-image img {
+		width: 100%;
+		height: auto;
+		object-fit: contain;
+	}
+	.cs-banner-slider .cs-image {
+		position: relative;
+	}
+	.cs-banner-slider .cs-content {
+		position: absolute;
+		top: 0;
+		bottom: 0;
+		left: 0;
+		right: 0;
+		width: 100%;
+		height: 100%;
+		align-items: center;
+		display: flex;
+		padding: 8em 5em 4em;
+	}
+	@media screen and (max-width: 999px) {
+		.cs-banner-slider .cs-content {
+			padding: 4em;
+		}
+	}
+	@media screen and (max-width: 540px) {
+		.cs-banner-slider .cs-content {
+			padding: 2.8em;
+		}
+		.cs-banner-slider .splide__pagination {
+			bottom: 1rem;
+		}
+	}
+	.cs-banner-slider .cs-flex {
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+	}
+	.cs-banner-slider .cs-flex h2, .cs-banner-slider .cs-flex h3, .cs-banner-slider .cs-flex h4, .cs-banner-slider .cs-flex p {
+		margin-top: 0;
+		margin-bottom: 1rem;
+		color: #fff;
+	}
+	.cs-banner-slider .cs-flex h2 {
+		font-weight: 600;
+		font-size: 10rem;
+	}
+	@media screen and (max-width: 1360px) {
+		.cs-banner-slider .cs-flex h2 {
+			font-size: 6rem;
+		}
+	}
+	@media screen and (max-width: 999px) {
+		.cs-banner-slider .cs-flex h2 {
+			font-size: 4rem;
+		}
+	}
+	@media screen and (max-width: 768px) {
+		.cs-banner-slider .cs-flex h2 {
+			font-size: 2rem;
+		}
+	}
+	.cs-banner-slider .cs-flex h3 {
+		font-size: 6rem;
+	}
+	@media screen and (max-width: 1360px) {
+		.cs-banner-slider .cs-flex h3 {
+			font-size: 4rem;
+		}
+	}
+	@media screen and (max-width: 999px) {
+		.cs-banner-slider .cs-flex h3 {
+			font-size: 3rem;
+		}
+	}
+	@media screen and (max-width: 768px) {
+		.cs-banner-slider .cs-flex h3 {
+			font-size: 2rem;
+		}
+	}
+	.cs-banner-slider .cs-flex h4 {
+		font-size: 3rem;
+	}
+	@media screen and (max-width: 1360px) {
+		.cs-banner-slider .cs-flex h4 {
+			font-size: 2rem;
+		}
+	}
+	@media screen and (max-width: 999px) {
+		.cs-banner-slider .cs-flex h4 {
+			font-size: 1.6rem;
+		}
+	}
+	@media screen and (max-width: 768px) {
+		.cs-banner-slider .cs-flex h4 {
+			font-size: 1rem;
+		}
+	}
+	.cs-banner-slider .cs-heading h2 {
+		line-height: 1;
+		margin: 0;
+	}
+	.cs-banner-slider .cs-button {
+		margin-top: 4rem;
+	}
+	.cs-banner-slider .splide__pagination__page {
+		background: #fff;
+		border: 1px solid;
+	}
+	@media screen and (max-width: 999px) {
+		.cs-banner-slider .cs-button {
+			margin-top: 2rem;
+		}
+	}
+	@media screen and (max-width: 540px) {
+		.cs-banner-slider .cs-button {
+			margin-top: 1rem;
+		}
+		.cs-banner-slider .cs-button .button {
+			padding: 0.6rem 1rem;
+		}
+	}
+	.cs-banner-slider .splide__arrow {
+		background: #fff;
+		border: 1px solid #000;
+	}
+	.cs-banner-slider .splide__pagination__page.is-active {
+		background: #000;
+	}
+{% endstyle %}
+
+<section class="section-{{ section.id }} cs-banner-slider">
+  <div class="splide" id="splide-{{- section.id -}}">
+    <div class="splide__track">
+      <ul class="splide__list">
+        {% for block in section.blocks %}           
+          <li class="splide__slide" data-index="{{ forloop.index0 }}" {{ block.shopify_attributes }}>
+            {% style %}
+              {{ block.settings.heading_font | font_face}}
+              {{ block.settings.sub_content_font | font_face}}
+              {{ block.settings.button_label_font | font_face}}
+              .cs-content.block-{{ block.id }} {
+                align-items: {{ block.settings.vertical_alignment }};
+                justify-content: {{ block.settings.horizontal_alignment }};
+                text-align: {{ block.settings.text_alignment}};
+              }
+              .cs-content.block-{{ block.id }} .cs-heading h2 {
+                color: {{ block.settings.heading_color }};
+                font-family: {{ block.settings.heading_font.family }} !important;
+                {% if block.settings.heading_font_size > 0 %}
+                  font-size: {{ block.settings.heading_font_size }}px;
+                {% endif %}
+              }
+              {% if block.settings.heading_font_size > 20 %}
+                @media screen and (max-width: 1366px) {
+                  .cs-content.block-{{ block.id }} .cs-heading h2 {                  
+                    font-size: {{ block.settings.heading_font_size | minus: 20 }}px;
+                  }
+                }
+              {% endif %}
+              {% if block.settings.heading_font_size_mobile > 0 %}
+                @media screen and (max-width: 999px) {
+                  .cs-content.block-{{ block.id }} .cs-heading h2 {                  
+                    font-size: {{ block.settings.heading_font_size_mobile }}px;                  
+                  }
+                }
+              {% endif %}
+              .cs-content.block-{{ block.id }} .cs-sub-content {
+                margin-top: {{ block.settings.sub_content_top_margin }}rem;                
+                h1, h2, h3, h4, h5, h6, p {
+                  margin: 0;
+                  line-height: 1;
+                  color: {{ block.settings.text_color }} !important;
+                  font-family: {{ block.settings.sub_content_font.family }} !important;
+                }
+                {% if block.settings.subcontent_font_size > 0 %}
+                  h1, h2, h3, h4, h5, h6, p {
+                    font-size: {{ block.settings.subcontent_font_size }}px;
+                  }
+                {% else %}
+                  h1 {
+                    font-size: 4rem;
+                  }
+                  h2 {
+                    font-size: 3.4rem;
+                  }
+                  h3 {
+                    font-size: 3rem;
+                  }
+                  h4 {
+                    font-size: 2.2rem;
+                  }
+                  h5, h6, p {
+                    font-size: 1.7rem;
+                  }
+                {% endif %}
+              }
+              @media screen and (max-width: 999px) {
+                .cs-content.block-{{ block.id }} .cs-sub-content {
+                  margin-top: {{ block.settings.sub_content_top_margin_mobile }}rem;
+                  h1, h2, h3, h4, h5, h6, p {
+                    line-height: 1.1;
+                  }
+                  {% if block.settings.subcontent_font_size_mobile > 0 %}
+                    h1, h2, h3, h4, h5, h6, p {
+                      font-size: {{ block.settings.subcontent_font_size_mobile }}px;
+                    }
+                  {% else %}
+                    h1 {
+                      font-size: 2rem;
+                    }
+                    h2 {
+                      font-size: 1.6rem;
+                    }
+                    h3 {
+                      font-size: 1.4rem;
+                    }
+                    h4 {
+                      font-size: 1.4rem;
+                    }
+                    h5, h6, p {
+                      font-size: 1.4rem;
+                    }
+                  {% endif %}
+                }
+              }
+              .cs-content.block-{{ block.id }} .button {
+                background: {{ block.settings.button_color }};
+                color: {{ block.settings.button_text_color }};
+                font-family: {{ block.settings.button_label_font.family }} !important;
+              }
+            {% endstyle %}
+            <div class="cs-slide">
+              {% if block.settings.video != blank %}
+                <div class="cs-video">
+                  {% if block.settings.video_loop %}
+                    {{ block.settings.video | video_tag: autoplay: true, loop: true, muted: true, controls: false }}
+                  {% else %}
+                    {{ block.settings.video | video_tag: autoplay: true, loop: false, muted: true, controls: false }}
+                  {% endif %} 
+                </div>
+              {% else %}
+                <div class="cs-image">
+									{% assign fetch_priority = nil %}
+									{% assign preload = false %}
+									{% if forloop.first %}
+										{% assign fetch_priority = 'high' %}
+										{% assign preload = true %}
+									{% endif %}
+									{% if block.settings.image_link != blank %}
+										<a href="{{ block.settings.image_link }}">
+											{% if block.settings.image != blank and block.settings.image_mobile != blank %}
+												{{ block.settings.image | image_url: width: 1920 | image_tag: class: 'cs-desktop', fetchpriority: fetch_priority, preload: preload, widths: '1280, 1366, 1920' }}
+												{{ block.settings.image_mobile | image_url: width: 540 | image_tag: class: 'cs-mobile', fetchpriority: fetch_priority, preload: preload, widths: '320, 414, 480, 540' }}
+											{% elsif block.settings.image != blank %}
+												{{ block.settings.image | image_url: width: 1920 | image_tag: fetchpriority: fetch_priority, preload: preload, widths: '320, 414, 480, 540, 768, 1280, 1366, 1920' }}
+											{% endif %}												
+										</a>
+									{% else %}
+										{% if block.settings.image != blank and block.settings.image_mobile != blank %}
+											{{ block.settings.image | image_url: width: 1920 | image_tag: class: 'cs-desktop', fetchpriority: fetch_priority, preload: preload, widths: '1280, 1366, 1920' }}
+											{{ block.settings.image_mobile | image_url: width: 540 | image_tag: class: 'cs-mobile', fetchpriority: fetch_priority, preload: preload, widths: '320, 414, 480, 540' }}
+										{% elsif block.settings.image != blank %}
+											{{ block.settings.image | image_url: width: 1920 | image_tag: fetchpriority: fetch_priority, preload: preload, widths: '320, 414, 480, 540, 768, 1280, 1366, 1920' }}
+										{% endif %}
+									{% endif %}
+                </div>
+              {% endif %}
+              <div class="cs-content block-{{ block.id }}">
+                <div class="cs-flex">
+                  {% if block.settings.heading != blank %}
+                    <div class="cs-heading">
+                        <h2>{{ block.settings.heading }}</h2>
+                    </div>
+                  {% endif %}
+                  {% if block.settings.sub_content != blank %}
+                    <div class="cs-sub-content">
+                      {{ block.settings.sub_content }}
+                    </div>
+                  {% endif %}
+                  {% if block.settings.button_label != blank %}
+                    <div class="cs-button">
+                      {% if block.settings.button_script != blank %}
+                        <a data-trigger="{{- block.settings.button_label | handleize -}}" class="btn slideshow__btn button">
+                          {{ block.settings.button_label }}
+                        </a>
+                      {% else %}
+                        <a href="{{ block.settings.button_link }}" class="btn slideshow__btn button"{% if block.settings.button_open_new_tab %} target="_blank"{% endif %}>
+                          {{ block.settings.button_label }}
+                        </a>
+                      {% endif %}                      
+                    </div>
+                    {% if block.settings.button_script != blank  %}
+                      <script>
+                        $('[data-trigger={{- block.settings.button_label | handleize -}}]').on('click', function() {
+                          {{ block.settings.button_script }}
+                        })
+                      </script>
+                    {% endif %}
+                  {% endif %}
+                </div>
+              </div>
+            </div>
+          </li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<script src="{{ 'splide.min.js' | asset_url }}" defer></script>
+
+<script>
+	document.addEventListener('DOMContentLoaded', function () {
+		var selectedIndex = 0;
+		var splide;
+		function initSplide() {
+			var splideElement = document.querySelector('#splide-{{ section.id }}');
+			if (!splideElement) return;
+			var splideOptions = {
+				autoHeight: true
+			};
+			if (splide) {
+				splide.destroy();
+			}
+			splide = new Splide(splideElement, splideOptions).mount();
+			setTimeout(function () {
+				splide.go(selectedIndex);
+			}, 200);
+		}
+		initSplide();
+		document.addEventListener('shopify:block:select', function(event) {
+			const blockSelectedIsSlide = event.target.classList.contains('splide__slide');
+			if (!blockSelectedIsSlide) return;
+			var selectedSlideId = parseInt(event.target.getAttribute("data-index"));
+			selectedIndex = selectedSlideId;
+			if (splide) {
+				splide.go(selectedSlideId);
+			}
+		});
+		document.addEventListener('shopify:section:load', function() {
+			initSplide();
+		});
+	});
+</script>
+
+{% schema %}
+{
+    "name": "CS banner slider",
+    "tag": "section",
+    "class": "spaced-section spaced-section--full-width",
+    "blocks": [
+        {
+          "name": "Slide",
+          "type": "slide",
+          "settings": [
+            {
+              "type": "video",
+              "id": "video",
+              "label": "Video",
+              "info": "If this is not empty, the image will be the fallback."
+            },
+            {
+                "type": "checkbox",
+                "id": "video_loop",
+                "label": "Enable video loop",
+                "default": true
+            },
+            {
+                "type": "image_picker",
+                "id": "image",
+                "label": "Image"
+            },
+						{
+                "type": "image_picker",
+                "id": "image_mobile",
+                "label": "Image mobile"
+            },
+						{
+                "type": "url",
+                "id": "image_link",
+                "label": "Image link"
+            },
+            {
+              "type": "text",
+              "id": "heading",
+              "label": "Heading"
+            },
+            {
+              "type": "range",
+              "id": "heading_font_size",
+              "min": 0,
+              "max": 100,
+              "step": 1,
+              "unit": "px",
+              "label": "Heading font size",
+              "default": 0,
+              "info": "If 0 font size will be set to theme default"
+            },
+            {
+              "type": "range",
+              "id": "heading_font_size_mobile",
+              "min": 0,
+              "max": 100,
+              "step": 1,
+              "unit": "px",
+              "label": "Heading font size mobile",
+              "default": 0,
+              "info": "If 0 font size will be set to theme default"
+            },
+            {
+              "type": "font_picker",
+              "id": "heading_font",
+              "label": "Heading font",
+              "default": "rajdhani_n4"
+            },
+            {
+              "type": "richtext",
+              "id": "sub_content",
+              "label": "Subcontent"
+            },
+            {
+              "type": "range",
+              "id": "subcontent_font_size",
+              "min": 0,
+              "max": 100,
+              "step": 1,
+              "unit": "px",
+              "label": "Subcontent font size desktop",
+              "default": 0,
+              "info": "If 0 font size will be set to theme default"
+            },
+            {
+              "type": "range",
+              "id": "subcontent_font_size_mobile",
+              "min": 0,
+              "max": 100,
+              "step": 1,
+              "unit": "px",
+              "label": "Subcontent font size mobile",
+              "default": 0,
+              "info": "If 0 font size will be set to theme default"
+            },
+            {
+              "type": "font_picker",
+              "id": "sub_content_font",
+              "label": "Subcontent font",
+              "default": "rajdhani_n4"
+            },
+            {
+              "type": "range",
+              "id": "sub_content_top_margin",
+              "min": 0,
+              "max": 30,
+              "step": 1,
+              "unit": "rem",
+              "label": "Subcontent top margin",
+              "default": 0
+            },
+            {
+              "type": "range",
+              "id": "sub_content_top_margin_mobile",
+              "min": 0,
+              "max": 30,
+              "step": 1,
+              "unit": "rem",
+              "label": "Subcontent top margin mobile",
+              "default": 0
+            },
+            {
+              "type": "text",
+              "id": "button_label",
+              "label": "Button label"
+            },
+            {
+              "type": "font_picker",
+              "id": "button_label_font",
+              "label": "Button label font",
+              "default": "rajdhani_n4"
+            },
+            {
+              "type": "url",
+              "id": "button_link",
+              "label": "Button link"
+            },
+            {
+              "type": "checkbox",
+              "id": "button_open_new_tab",
+              "label": "Open link in new tab"
+            },
+            {
+              "type": "liquid",
+              "id": "button_script",
+              "label": "Button script",
+              "info": "If not empty, button will fire the inputted script. Button link will become the fallback"
+            },
+            {
+              "type": "header",
+              "content": "Alignment"
+            },
+            {
+              "type": "select",
+              "id": "vertical_alignment",
+              "label": "Vertical alignment",
+              "options": [
+                {
+                  "value": "flex-start",
+                  "label": "Start"
+                },
+                {
+                  "value": "center",
+                  "label": "Center"
+                },
+                {
+                  "value": "flex-end",
+                  "label": "End"
+                }
+              ],
+              "default": "center"
+            },
+            {
+              "type": "select",
+              "id": "horizontal_alignment",
+              "label": "Horizontal alignment",
+              "options": [
+                {
+                  "value": "flex-start",
+                  "label": "Left"
+                },
+                {
+                  "value": "center",
+                  "label": "Center"
+                },
+                {
+                  "value": "flex-end",
+                  "label": "Right"
+                }
+              ],
+              "default": "flex-start"
+            },
+            {
+              "type": "select",
+              "id": "text_alignment",
+              "label": "text alignment",
+              "options": [
+                {
+                  "value": "left",
+                  "label": "Left"
+                },
+                {
+                  "value": "center",
+                  "label": "Center"
+                },
+                {
+                  "value": "right",
+                  "label": "Right"
+                }
+              ],
+              "default": "left"
+            },
+            {
+              "type": "header",
+              "content": "Colors"
+            },
+            {
+              "type": "color",
+              "id": "heading_color",
+              "label": "Heading color",
+              "default": "#fff"
+            },
+            {
+              "type": "color",
+              "id": "text_color",
+              "label": "Text color",
+              "default": "#fff"
+            },
+            {
+              "type": "color",
+              "id": "button_color",
+              "label": "Button color",
+              "default": "#fbdb00"
+            },
+            {
+              "type": "color",
+              "id": "button_text_color",
+              "label": "Button text color",
+              "default": "#000"
+            }
+          ]
+        }
+    ],
+    "presets": [
+        {
+            "name": "CS banner slider"
+        }
+    ]
+}
+{% endschema %}

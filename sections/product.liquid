@@ -7,6 +7,15 @@
   endif
 -%}
 
+{% style %}
+	@media screen and (max-width: 540px) {
+		#shopify-section-{{ section.id }} .product__submit-wrapper {
+			flex-direction: column;
+    	gap: 1rem;
+		}
+	}
+{% endstyle %}
+
 <div
   id="template-product"
   data-section-id="{{ section.id }}"

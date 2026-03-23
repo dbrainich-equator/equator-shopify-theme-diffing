@@ -1,12 +1,3 @@
-/*
- * ------------------------------------------------------------
- * IMPORTANT: The contents of this file are auto-generated.
- *
- * This file may be updated by the Shopify admin theme editor
- * or related systems. Please exercise caution as any changes
- * made to this file may be overwritten.
- * ------------------------------------------------------------
- */
 {
   "sections": {
     "main": {
@@ -66,7 +57,7 @@
         "template--14486473572434__19e0eb7b-4a79-4f1e-86a0-54fcf785bee6-1675101702d0d09ac6-0": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/Get-Out-the-Vote-Equator-Sausalito-Cropped.jpg",
+            "image": "shopify:\/\/shop_images\/Get-Out-the-Vote-Equator-Sausalito-Cropped.jpg",
             "image_with": "section-sixty-five-percent",
             "bg_position": "center-center",
             "margin_left": 0,
@@ -94,7 +85,7 @@
             "content_settings": "",
             "preheading": "Voting Resources",
             "title": "",
-            "text": "<p>Equator Coffees is a proud partner of Vote.org: a crucial nonpartisan organization committed to making voting more accessible for all Americans.<br/><br/>No matter where you live in the United States, you can count on Vote.org for the resources and information you need to make your voice heard on Election Day, Tuesday, November 5, 2024.<br/><br/>For general voting resources, visit <a href=\"https://vote.org\" target=\"_blank\" title=\"Everything You Need to Vote - vote.org\"><strong>vote.org</strong></a><br/><br/>To find your county's specific polling location or ballot drop-off locations, visit <a href=\"https://iwillvote.com\" title=\"iwillvote.com\"><strong>iwillvote.com</strong></a></p>",
+            "text": "<p>Equator Coffees is a proud partner of Vote.org: a crucial nonpartisan organization committed to making voting more accessible for all Americans.<br\/><br\/>No matter where you live in the United States, you can count on Vote.org for the resources and information you need to make your voice heard on Election Day, Tuesday, November 5, 2024.<br\/><br\/>For general voting resources, visit <a href=\"https:\/\/vote.org\" target=\"_blank\" title=\"Everything You Need to Vote - vote.org\"><strong>vote.org<\/strong><\/a><br\/><br\/>To find your county's specific polling location or ballot drop-off locations, visit <a href=\"https:\/\/iwillvote.com\" title=\"iwillvote.com\"><strong>iwillvote.com<\/strong><\/a><\/p>",
             "preheading_size": "h2",
             "heading_size": "h1",
             "text_size": 3,
@@ -128,7 +119,7 @@
     "custom_html_6RYm6t": {
       "type": "custom-html",
       "settings": {
-        "html": "<span id=\"check\"><iframe src=\"https://verify.vote.org/?partner=111111&amp;campaign=free-tools\" width=\"100%\" marginheight=\"0\" frameborder=\"0\" id=\"frame3\" scrollable=\"no\"></iframe><script type=\"text/javascript\" src=\"//cdnjs.cloudflare.com/ajax/libs/iframe-resizer/3.5.3/iframeResizer.min.js\"></script><script type=\"text/javascript\">iFrameResize({ log:true, checkOrigin:false});</script></span>",
+        "html": "<span id=\"check\"><iframe src=\"https:\/\/verify.vote.org\/?partner=111111&amp;campaign=free-tools\" width=\"100%\" marginheight=\"0\" frameborder=\"0\" id=\"frame3\" scrollable=\"no\"><\/iframe><script type=\"text\/javascript\" src=\"\/\/cdnjs.cloudflare.com\/ajax\/libs\/iframe-resizer\/3.5.3\/iframeResizer.min.js\"><\/script><script type=\"text\/javascript\">iFrameResize({ log:true, checkOrigin:false});<\/script><\/span>",
         "show_padding": true
       }
     }

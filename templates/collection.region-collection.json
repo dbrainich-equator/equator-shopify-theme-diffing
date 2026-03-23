@@ -1,1 +1,335 @@
-{"sections":{"hero":{"type":"collection-image-with-title","disabled":true,"settings":{"show_title":true,"show_description":true,"text_color":"text-light","flex_align":"align--middle-center","transparent":true,"show_image":true,"banner_layout":"overlay","height":"two-fifty-height-hero","overlay_opacity":50,"overlay_color":"#000000"}},"1657265233c9f3aaba":{"type":"subcollections","blocks":{"7b28f7ed-fe1a-4663-8daa-14099b1d0f9a":{"type":"collection","settings":{"collection":"coffees"}},"5ebc7a35-0591-4b26-8d4b-16e3faa734f6":{"type":"collection","settings":{"collection":"african-coffees"}},"4b8a5fca-c875-42a9-a2e4-7ea34feae674":{"type":"collection","settings":{"collection":"south-american-coffees"}},"b0a8131f-9fdb-40ae-983b-f1b15272209e":{"type":"collection","settings":{"collection":"central-american-coffees"}},"94cd387c-c0c6-4925-ad5e-9d06b6028024":{"type":"collection","settings":{"collection":"asian-coffees"}}},"block_order":["7b28f7ed-fe1a-4663-8daa-14099b1d0f9a","5ebc7a35-0591-4b26-8d4b-16e3faa734f6","4b8a5fca-c875-42a9-a2e4-7ea34feae674","b0a8131f-9fdb-40ae-983b-f1b15272209e","94cd387c-c0c6-4925-ad5e-9d06b6028024"],"disabled":true,"settings":{"section_heading":"{{ collection.metafields.custom.subcollections_heading.value }}","bg_color":"#f4f5f5","section_text":"<p>{{ collection.metafields.custom.subcollection_text | metafield_tag }}<\/p>"}},"section_navigation_Ej8tcd":{"type":"section-navigation","name":"Navigation","settings":{"bg_color":"#F4F5F5","text_color":"#000","linklist":"2026-collection-menu-region","enable_sticky":true}},"section_h1_header_nQ6PTQ":{"type":"section-h1-header","name":"H1 header","settings":{"preheading":"","title":"{{ collection.title }}","text":"","preheading_size":"h6","heading_size":"h1","text_size":2,"blocks_heading_size":2,"text_columns":1,"align_text":"text-center","button_text":"","button_url":"","button_color":"btn--neutral","button_style":"caps--large","height":"margin--medium","width":"wrapper","toppadding":"60px","bottompadding":"60px","headings_transform":"uppercase","headings_weight":"bold","preheading_color":"#000000","heading_color":"#ed1c24","text_color":"text-dark","bg_color":"#ffffff"}},"main":{"type":"collection","blocks":{"f45a361c-1ace-4e97-ba2f-a2e483821d2e":{"type":"featured_image","disabled":true,"settings":{"featured_image_index":"8","featured_image":"shopify:\/\/shop_images\/Holiday-Blend-Homepage-Header.jpg","featured_image_bg_position":"left-center","featured_heading":"{{ collection.metafields.custom.banner_heading_1.value }}","featured_text":"<p>{{ collection.metafields.custom.banner_text_1 | metafield_tag }}<\/p>","featured_button_text":"","featured_button_link":"https:\/\/www.equatorcoffees.com\/pages\/holiday-blend-collection?utm_source=site&utm_medium=collection_block","featured_color_text":"#ffffff","featured_color_overlay":"#222222","featured_overlay_opacity":0}},"3003df6b-a819-4bcd-ac79-e02f85fbd907":{"type":"featured_image","disabled":true,"settings":{"featured_image_index":"2","featured_image_bg_position":"center-center","featured_heading":"{{ collection.metafields.custom.banner_heading_2.value }}","featured_text":"<p>{{ collection.metafields.custom.banner_text_2 | metafield_tag }}<\/p>","featured_button_text":"","featured_button_link":"{{ collection.metafields.custom.banner_link_2.value }}","featured_color_text":"#ffffff","featured_color_overlay":"#222222","featured_overlay_opacity":0}}},"block_order":["f45a361c-1ace-4e97-ba2f-a2e483821d2e","3003df6b-a819-4bcd-ac79-e02f85fbd907"],"settings":{"enable_sort":true,"enable_filters":false,"show_result_quantity":true,"filter_layout":"slide-out","grid":3,"grid_mobile":"1","product_limit":50}},"section_image_with_text_9MMhkG":{"type":"section-image-with-text","blocks":{"text_agzdGH":{"type":"text","settings":{"content_settings":"","preheading":"","title":"How to Brew","text":"<p>Discover and learn about the right brewing technique for you.<\/p>","preheading_size":"h6","heading_size":"h2","text_size":3,"text_columns":1,"align_text":"text-left","padding":"","padding_top":"","content_vertical_position":"","text_color":"text-dark","preheading_color":"#000000","heading_color":"#000000","bg_color":"#ffffff","button_text":"brew guides","button_url":"shopify:\/\/pages\/brew-guides","button_color":"btn--primary","button_style":"hero__btn btn btn--large"}},"image_jtzibt":{"type":"image","settings":{"image":"shopify:\/\/shop_images\/Brew-Guides-Equator-Coffees-NAV.jpg","image_with":"section-one-half","bg_position":"center-center","margin_left":0,"margin_right":0,"overlay_opacity":0,"overlay_color":"#000000","text_under_image":false,"title":"","heading_size":"h1","description":"","flex_align":"align--middle-center","text_color":"text-light","transparent":true,"link_text":"","product_for_link":"","btn_text_transform":"uppercase","link":"","button_color":"btn--white","button_style":"hero__btn btn btn--large btn--outline caps"}}},"block_order":["text_agzdGH","image_jtzibt"],"name":"Image with text","settings":{"height":"image-height","padding":"none","borders":false,"wrapper":false}},"section_image_with_text_kzAFXq":{"type":"section-image-with-text","blocks":{"image_dq6QtU":{"type":"image","settings":{"image":"shopify:\/\/shop_images\/20240228_Core_Pack_Shoot-0681_SUBCRIPTION_2.jpg","image_with":"section-one-half","bg_position":"center-center","margin_left":0,"margin_right":0,"overlay_opacity":0,"overlay_color":"#000000","text_under_image":false,"title":"","heading_size":"h1","description":"","flex_align":"align--middle-center","text_color":"text-light","transparent":true,"link_text":"","product_for_link":"","btn_text_transform":"uppercase","link":"","button_color":"btn--white","button_style":"hero__btn btn btn--large btn--outline caps"}},"text_yBaqf3":{"type":"text","settings":{"content_settings":"","preheading":"","title":"Subscribe & Save","text":"<p>Subscribe to your favorite coffee and start saving on every bag.<\/p>","preheading_size":"h6","heading_size":"h2","text_size":3,"text_columns":1,"align_text":"text-left","padding":"","padding_top":"","content_vertical_position":"","text_color":"text-dark","preheading_color":"#000000","heading_color":"#000000","bg_color":"#ffffff","button_text":"subscribe & save","button_url":"shopify:\/\/pages\/equator-subscriptions","button_color":"btn--primary","button_style":"hero__btn btn btn--large"}}},"block_order":["image_dq6QtU","text_yBaqf3"],"name":"Image with text","settings":{"height":"image-height","padding":"none","borders":false,"wrapper":false}},"cs_flex_image_text_QXNf3x":{"type":"cs-flex-image-text","blocks":{"text_appHkx":{"type":"text","settings":{"text":"Drinking good coffee"}},"image_xh8Up6":{"type":"image","settings":{"image":"shopify:\/\/shop_images\/EQ_Tiger_RED_916f6202-6346-4792-8532-ae1495615b30.png"}},"text_hidYnz":{"type":"text","settings":{"text":"leads to good things."}}},"block_order":["text_appHkx","image_xh8Up6","text_hidYnz"],"name":"CS Flex Image with Text","settings":{"section_background":"","section_font_color":"#ed1c24","top_margin":0,"bottom_margin":0,"top_padding":5,"bottom_padding":2}}},"order":["hero","1657265233c9f3aaba","section_navigation_Ej8tcd","section_h1_header_nQ6PTQ","main","section_image_with_text_9MMhkG","section_image_with_text_kzAFXq","cs_flex_image_text_QXNf3x"]}
+{
+  "sections": {
+    "hero": {
+      "type": "collection-image-with-title",
+      "disabled": true,
+      "settings": {
+        "show_title": true,
+        "show_description": true,
+        "text_color": "text-light",
+        "flex_align": "align--middle-center",
+        "transparent": true,
+        "show_image": true,
+        "banner_layout": "overlay",
+        "height": "two-fifty-height-hero",
+        "overlay_opacity": 50,
+        "overlay_color": "#000000"
+      }
+    },
+    "1657265233c9f3aaba": {
+      "type": "subcollections",
+      "blocks": {
+        "7b28f7ed-fe1a-4663-8daa-14099b1d0f9a": {
+          "type": "collection",
+          "settings": {
+            "collection": "coffees"
+          }
+        },
+        "5ebc7a35-0591-4b26-8d4b-16e3faa734f6": {
+          "type": "collection",
+          "settings": {
+            "collection": "african-coffees"
+          }
+        },
+        "4b8a5fca-c875-42a9-a2e4-7ea34feae674": {
+          "type": "collection",
+          "settings": {
+            "collection": "south-american-coffees"
+          }
+        },
+        "b0a8131f-9fdb-40ae-983b-f1b15272209e": {
+          "type": "collection",
+          "settings": {
+            "collection": "central-american-coffees"
+          }
+        },
+        "94cd387c-c0c6-4925-ad5e-9d06b6028024": {
+          "type": "collection",
+          "settings": {
+            "collection": "asian-coffees"
+          }
+        }
+      },
+      "block_order": [
+        "7b28f7ed-fe1a-4663-8daa-14099b1d0f9a",
+        "5ebc7a35-0591-4b26-8d4b-16e3faa734f6",
+        "4b8a5fca-c875-42a9-a2e4-7ea34feae674",
+        "b0a8131f-9fdb-40ae-983b-f1b15272209e",
+        "94cd387c-c0c6-4925-ad5e-9d06b6028024"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_heading": "{{ collection.metafields.custom.subcollections_heading.value }}",
+        "bg_color": "#f4f5f5",
+        "section_text": "<p>{{ collection.metafields.custom.subcollection_text | metafield_tag }}<\/p>"
+      }
+    },
+    "section_navigation_Ej8tcd": {
+      "type": "section-navigation",
+      "name": "Navigation",
+      "settings": {
+        "bg_color": "#F4F5F5",
+        "text_color": "#000",
+        "linklist": "2026-collection-menu-region",
+        "enable_sticky": true
+      }
+    },
+    "section_h1_header_nQ6PTQ": {
+      "type": "section-h1-header",
+      "name": "H1 header",
+      "settings": {
+        "preheading": "",
+        "title": "{{ collection.title }}",
+        "text": "",
+        "preheading_size": "h6",
+        "heading_size": "h1",
+        "text_size": 2,
+        "blocks_heading_size": 2,
+        "text_columns": 1,
+        "align_text": "text-center",
+        "button_text": "",
+        "button_url": "",
+        "button_color": "btn--neutral",
+        "button_style": "caps--large",
+        "height": "margin--medium",
+        "width": "wrapper",
+        "toppadding": "60px",
+        "bottompadding": "60px",
+        "headings_transform": "uppercase",
+        "headings_weight": "bold",
+        "preheading_color": "#000000",
+        "heading_color": "#ed1c24",
+        "text_color": "text-dark",
+        "bg_color": "#ffffff"
+      }
+    },
+    "main": {
+      "type": "collection",
+      "blocks": {
+        "f45a361c-1ace-4e97-ba2f-a2e483821d2e": {
+          "type": "featured_image",
+          "disabled": true,
+          "settings": {
+            "featured_image_index": "8",
+            "featured_image": "shopify:\/\/shop_images\/Holiday-Blend-Homepage-Header.jpg",
+            "featured_image_bg_position": "left-center",
+            "featured_heading": "{{ collection.metafields.custom.banner_heading_1.value }}",
+            "featured_text": "<p>{{ collection.metafields.custom.banner_text_1 | metafield_tag }}<\/p>",
+            "featured_button_text": "",
+            "featured_button_link": "https:\/\/www.equatorcoffees.com\/pages\/holiday-blend-collection?utm_source=site&utm_medium=collection_block",
+            "featured_color_text": "#ffffff",
+            "featured_color_overlay": "#222222",
+            "featured_overlay_opacity": 0
+          }
+        },
+        "3003df6b-a819-4bcd-ac79-e02f85fbd907": {
+          "type": "featured_image",
+          "disabled": true,
+          "settings": {
+            "featured_image_index": "2",
+            "featured_image_bg_position": "center-center",
+            "featured_heading": "{{ collection.metafields.custom.banner_heading_2.value }}",
+            "featured_text": "<p>{{ collection.metafields.custom.banner_text_2 | metafield_tag }}<\/p>",
+            "featured_button_text": "",
+            "featured_button_link": "{{ collection.metafields.custom.banner_link_2.value }}",
+            "featured_color_text": "#ffffff",
+            "featured_color_overlay": "#222222",
+            "featured_overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "f45a361c-1ace-4e97-ba2f-a2e483821d2e",
+        "3003df6b-a819-4bcd-ac79-e02f85fbd907"
+      ],
+      "settings": {
+        "enable_sort": true,
+        "enable_filters": false,
+        "show_result_quantity": true,
+        "filter_layout": "slide-out",
+        "grid": 3,
+        "grid_mobile": "1",
+        "product_limit": 50
+      }
+    },
+    "section_image_with_text_9MMhkG": {
+      "type": "section-image-with-text",
+      "blocks": {
+        "text_agzdGH": {
+          "type": "text",
+          "settings": {
+            "content_settings": "",
+            "preheading": "",
+            "title": "How to Brew",
+            "text": "<p>Discover and learn about the right brewing technique for you.<\/p>",
+            "preheading_size": "h6",
+            "heading_size": "h2",
+            "text_size": 3,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "padding": "",
+            "padding_top": "",
+            "content_vertical_position": "",
+            "text_color": "text-dark",
+            "preheading_color": "#000000",
+            "heading_color": "#000000",
+            "bg_color": "#ffffff",
+            "button_text": "brew guides",
+            "button_url": "shopify:\/\/pages\/brew-guides",
+            "button_color": "btn--primary",
+            "button_style": "hero__btn btn btn--large"
+          }
+        },
+        "image_jtzibt": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Brew-Guides-Equator-Coffees-NAV.jpg",
+            "image_with": "section-one-half",
+            "bg_position": "center-center",
+            "margin_left": 0,
+            "margin_right": 0,
+            "overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "text_under_image": false,
+            "title": "",
+            "heading_size": "h1",
+            "description": "",
+            "flex_align": "align--middle-center",
+            "text_color": "text-light",
+            "transparent": true,
+            "link_text": "",
+            "product_for_link": "",
+            "btn_text_transform": "uppercase",
+            "link": "",
+            "button_color": "btn--white",
+            "button_style": "hero__btn btn btn--large btn--outline caps"
+          }
+        }
+      },
+      "block_order": [
+        "text_agzdGH",
+        "image_jtzibt"
+      ],
+      "name": "Image with text",
+      "settings": {
+        "height": "image-height",
+        "padding": "none",
+        "borders": false,
+        "wrapper": false
+      }
+    },
+    "section_image_with_text_kzAFXq": {
+      "type": "section-image-with-text",
+      "blocks": {
+        "image_dq6QtU": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/20240228_Core_Pack_Shoot-0681_SUBCRIPTION_2.jpg",
+            "image_with": "section-one-half",
+            "bg_position": "center-center",
+            "margin_left": 0,
+            "margin_right": 0,
+            "overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "text_under_image": false,
+            "title": "",
+            "heading_size": "h1",
+            "description": "",
+            "flex_align": "align--middle-center",
+            "text_color": "text-light",
+            "transparent": true,
+            "link_text": "",
+            "product_for_link": "",
+            "btn_text_transform": "uppercase",
+            "link": "",
+            "button_color": "btn--white",
+            "button_style": "hero__btn btn btn--large btn--outline caps"
+          }
+        },
+        "text_yBaqf3": {
+          "type": "text",
+          "settings": {
+            "content_settings": "",
+            "preheading": "",
+            "title": "Subscribe & Save",
+            "text": "<p>Subscribe to your favorite coffee and start saving on every bag.<\/p>",
+            "preheading_size": "h6",
+            "heading_size": "h2",
+            "text_size": 3,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "padding": "",
+            "padding_top": "",
+            "content_vertical_position": "",
+            "text_color": "text-dark",
+            "preheading_color": "#000000",
+            "heading_color": "#000000",
+            "bg_color": "#ffffff",
+            "button_text": "subscribe & save",
+            "button_url": "shopify:\/\/pages\/equator-subscriptions",
+            "button_color": "btn--primary",
+            "button_style": "hero__btn btn btn--large"
+          }
+        }
+      },
+      "block_order": [
+        "image_dq6QtU",
+        "text_yBaqf3"
+      ],
+      "name": "Image with text",
+      "settings": {
+        "height": "image-height",
+        "padding": "none",
+        "borders": false,
+        "wrapper": false
+      }
+    },
+    "cs_flex_image_text_QXNf3x": {
+      "type": "cs-flex-image-text",
+      "blocks": {
+        "text_appHkx": {
+          "type": "text",
+          "settings": {
+            "text": "Drinking good coffee"
+          }
+        },
+        "image_xh8Up6": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/EQ_Tiger_RED_916f6202-6346-4792-8532-ae1495615b30.png"
+          }
+        },
+        "text_hidYnz": {
+          "type": "text",
+          "settings": {
+            "text": "leads to good things."
+          }
+        }
+      },
+      "block_order": [
+        "text_appHkx",
+        "image_xh8Up6",
+        "text_hidYnz"
+      ],
+      "name": "CS Flex Image with Text",
+      "settings": {
+        "section_background": "",
+        "section_font_color": "#ed1c24",
+        "top_margin": 0,
+        "bottom_margin": 0,
+        "top_padding": 5,
+        "bottom_padding": 2
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "1657265233c9f3aaba",
+    "section_navigation_Ej8tcd",
+    "section_h1_header_nQ6PTQ",
+    "main",
+    "section_image_with_text_9MMhkG",
+    "section_image_with_text_kzAFXq",
+    "cs_flex_image_text_QXNf3x"
+  ]
+}

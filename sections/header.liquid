@@ -71,36 +71,28 @@
     {%- assign has_transparent_logo = true -%}
   {%- endif -%}
   <div class="header__logo{% if section.settings.logo %} header__logo--image{% endif %}{% if has_transparent_logo %} header__logo--has-transparent{% endif %}">
-    <a class id="Equator Coffees"="header__logo__link"
-        href="{{ routes.root_url }}"
-        style="width: {{ logo_width }};">
-      {% if section.settings.logo != blank %}
-        {%- assign img_url = section.settings.logo | img_url: '1x1' | replace: '_1x1.', '_{width}x.' -%}
-        <img data-src="{{ img_url }}"
-              class="lazyload logo__img logo__img--color"
-              data-widths="[110, 160, 220, 320, 480, 540, 720, 900]"
-              data-sizes="auto"
-              data-aspectratio="{{ section.settings.logo.aspect_ratio }}"
-              alt="{{ section.settings.logo.alt | default: shop.name | strip_html | escape }}">
-      {% else %}
-        <img src="{{ 'logo.svg' | asset_url }}" alt="" />
-      {% endif %}
-      {% if has_transparent_logo %}
-        {%- assign img_url = section.settings.transparent_logo | img_url: '1x1' | replace: '_1x1.', '_{width}x.' -%}
-        <img data-src="{{ img_url }}"
-              class="lazyload logo__img logo__img--transparent"
-              data-widths="[110, 160, 220, 320, 480, 540, 720, 900]"
-              data-sizes="auto"
-              data-aspectratio="{{ section.settings.transparent_logo.aspect_ratio }}"
-              alt="{{ section.settings.transparent_logo.alt | default: shop.name | strip_html | escape }}">
-      {% endif %}
-      {% if section.settings.logo != blank %}
-        <noscript>
-          <img class="logo__img" style="opacity: 1;" src="{{ section.settings.logo | img_url: '360x' }}" alt="{{ section.settings.logo.alt }}"/>
-        </noscript>
-      {% endif %}
-    </a>
-  </div>
+		<a id="Equator-Coffees"
+			class="header__logo__link"
+			href="{{ routes.root_url }}"
+			style="width: {{ logo_width }};">
+
+			{% if section.settings.logo != blank %}
+				{{
+					section.settings.logo
+					| image_url: width: 360
+					| image_tag:
+						class: 'logo__img logo__img--color',
+						alt: section.settings.logo.alt | default: shop.name,
+						loading: 'eager',
+						fetchpriority: 'high',
+						widths: '180, 240, 360',
+						sizes: logo_width
+				}}
+			{% else %}
+				<img src="{{ 'logo.svg' | asset_url }}" alt="{{ shop.name }}" width="125" height="41">
+			{% endif %}
+		</a>
+	</div>
 {% endcapture %}
 
 {% capture cart_status %}

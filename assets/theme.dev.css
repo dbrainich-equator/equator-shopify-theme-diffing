@@ -14580,7 +14580,7 @@ html:not(.js) .announcement__scale.ticker--unloaded {
   position: absolute;
   left: 5px;
   top: 5px;
-  z-index: 1;
+  z-index: 3;
   text-align: center;
   padding: 0 15px;
   height: 34px;

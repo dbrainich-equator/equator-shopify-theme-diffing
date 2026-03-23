@@ -1,1 +1,347 @@
-{"sections":{"main":{"type":"main-page","disabled":true,"settings":{"subheading":"","show_title":true,"show_content":true,"text_size":2,"align_text":"text-left","height":"margin--medium","width":"wrapper","text_color":"text-dark","bg_color":"#ffffff"}},"6fea0fb2-d337-4bf1-8bea-4a557b52ee3d":{"type":"section-hero","settings":{"image":"shopify:\/\/shop_images\/Tiger-Collective-Page-Equator-Coffees.jpg","mobile_image":"shopify:\/\/shop_images\/Tiger-Collective-Page-Equator-Coffees-m.jpg","bg_position":"center-center","height":"image-height","overlay_opacity":50,"overlay_color":"#000000","title":"Tiger Collective","description":"","flex_align":"align--middle-center","text_color":"text-light","transparent":true,"link_text":"","link":"","button_color":"btn--white","button_style":"hero__btn btn btn--large btn--outline caps"}},"1657830168660d18b2":{"type":"section-rich-text","settings":{"preheading":"Meet The TIger Collective","title":"Our Community","text":"<p>These inspiring athletes, makers, activists, and advocates for healthy lifestyles are brand ambassadors and part of our Tiger Collective.<\/p><p>United by their commitment to excellence, kindness, and a shared love of great coffee, they embody our values and help bring our mission to the wider community.<\/p>","preheading_size":"h3","heading_size":"h2","text_size":2,"blocks_heading_size":2,"text_columns":1,"align_text":"text-center","button_text":"","button_url":"","button_color":"btn--neutral","button_style":"caps--large","height":"margin--medium","width":"wrapper--narrow","paddings":"60px","headings_transform":"uppercase","headings_weight":"bold","preheading_color":"#ed1c24","heading_color":"#000000","text_color":"text-dark","bg_color":"#ffffff"}},"1de0d559-8d52-474b-a4a3-91a1ff7f6a71":{"type":"section-columns","blocks":{"5389a39b-94b5-4155-aac6-7486bfa90828":{"type":"text_block","settings":{"image":"shopify:\/\/shop_images\/Alison-Tetrick-Equator-Coffees-1_1.jpg","bg_position":"center-center","title":"Alison Tetrick","title_uppercase":true,"text":"<h5>Cyclist<\/h5><p><em>Favorite Cafe: <\/em><a href=\"\/blogs\/cafes\/larkspur\" title=\"Larkspur\"><em>Larkspur<\/em><\/a><\/p>","button_text":"IG: @amtetrick","button_url":"https:\/\/www.instagram.com\/amtetrick\/","button_color":"btn--primary","button_style":"caps--large","enable_video":false,"video_link":"https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"}},"template--14500869767250__1de0d559-8d52-474b-a4a3-91a1ff7f6a71-1677098117565ad9c5-2":{"type":"text_block","settings":{"image":"shopify:\/\/shop_images\/Chelsea-Andersson-Equator-Coffees-1.jpg","bg_position":"center-center","title":"Chelsea Andersson","title_uppercase":true,"text":"<h5>Maker<\/h5><p><em>Favorite Cafe: <\/em><a href=\"\/blogs\/cafes\/mill-valley\" title=\"Downtown Mill Valley\"><em>Miller<\/em><\/a><\/p>","button_text":"IG: @chelseamakes","button_url":"https:\/\/www.instagram.com\/chelseamakes\/","button_color":"btn--primary","button_style":"caps--large","enable_video":false,"video_link":"https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"}},"template--14500869767250__1de0d559-8d52-474b-a4a3-91a1ff7f6a71-1677098117565ad9c5-1":{"type":"text_block","settings":{"image":"shopify:\/\/shop_images\/Denzel-Allen-Equator-Coffees-1.jpg","bg_position":"center-center","title":"Denzel Allen","title_uppercase":true,"text":"<h5>Personal Trainer<\/h5><p><em>Favorite Cafe: <\/em><a href=\"\/blogs\/cafes\/mill-valley\" title=\"Downtown Mill Valley\"><em>Miller<\/em><\/a><\/p>","button_text":"IG: @powerofstrength","button_url":"https:\/\/www.instagram.com\/powerofstrength\/","button_color":"btn--primary","button_style":"caps--large","enable_video":false,"video_link":"https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"}},"template--14500869767250__1de0d559-8d52-474b-a4a3-91a1ff7f6a71-1677098117565ad9c5-0":{"type":"text_block","settings":{"image":"shopify:\/\/shop_images\/NIcki-Clark-Equator-Coffees-1.jpg","bg_position":"center-center","title":"Nicki Clark","title_uppercase":true,"text":"<h5>Surfer<\/h5><p><em>Favorite Cafe: <\/em><a href=\"\/blogs\/cafes\/proof-lab\" title=\"Proof Lab\"><em>Proof Lab<\/em><\/a><\/p>","button_text":"IG: @marinoutdooradventure","button_url":"https:\/\/www.instagram.com\/marinoutdooradventure\/","button_color":"btn--primary","button_style":"caps--large","enable_video":false,"video_link":"https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"}},"bb2233c2-dc85-4340-aa0e-ab0304401398":{"type":"text_block","settings":{"image":"shopify:\/\/shop_images\/Chris-Schierholtz-Equator-Coffees-1.jpg","bg_position":"center-center","title":"Chris Schierholtz","title_uppercase":true,"text":"<h5>Outdoor Enthusiast<\/h5><p><em>Favorite Cafe: <\/em><a href=\"\/blogs\/cafes\/proof-lab\" title=\"Proof Lab\"><em>Proof Lab<\/em><\/a><\/p>","button_text":"IG: @schierholtz","button_url":"https:\/\/www.instagram.com\/schierholtz\/","button_color":"btn--primary","button_style":"caps--large","enable_video":false,"video_link":"https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"}},"36e0c82b-8a95-4118-b088-28a7afa9b43a":{"type":"text_block","settings":{"image":"shopify:\/\/shop_images\/Dez-Taylor-Douglas-Equator-Coffees-1.jpg","bg_position":"center-center","title":"Dez Taylor-Douglas","title_uppercase":true,"text":"<h5>Runner<\/h5><p><em>Favorite Cafe: <\/em><a href=\"\/blogs\/cafes\/sausalito\" title=\"Sausalito\"><em>Sausalito<\/em><\/a><\/p>","button_text":"@rundezzyrun","button_url":"https:\/\/www.instagram.com\/rundezzyrun\/","button_color":"btn--primary","button_style":"caps--large","enable_video":false,"video_link":"https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"}},"8b5f5e9b-d9db-4c6a-9efd-8dc8628141ff":{"type":"text_block","settings":{"image":"shopify:\/\/shop_images\/Peter-Walters-Equator-Coffees-1.jpg","bg_position":"center-center","title":"Peter Walters","title_uppercase":true,"text":"<h5>Yoga Instructor<\/h5><p><em>Favorite Cafe: <\/em><a href=\"\/blogs\/cafes\/sausalito\" title=\"Sausalito\"><em>Sausalito<\/em><\/a><\/p>","button_text":"IG: @peterwaltersyoga","button_url":"https:\/\/www.instagram.com\/peterwaltersyoga\/","button_color":"btn--primary","button_style":"caps--large","enable_video":false,"video_link":"https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"}},"2da308ce-e6e5-414a-a6ea-d46a5bcca499":{"type":"text_block","settings":{"image":"shopify:\/\/shop_images\/YiOu-Wang-Equator-Coffees-1.jpg","bg_position":"center-center","title":"Yiou Wang","title_uppercase":true,"text":"<h5>Runner <\/h5><p><em>Favorite Cafe: <\/em><a href=\"\/blogs\/cafes\/sausalito\" title=\"Sausalito\"><em>Sausalito<\/em><\/a><\/p>","button_text":"IG: @ywangruns","button_url":"https:\/\/www.instagram.com\/ywangruns\/","button_color":"btn--primary","button_style":"caps--large","enable_video":false,"video_link":"https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"}},"33fb4282-52f3-4153-b6e3-8483ce447da0":{"type":"text_block","settings":{"image":"shopify:\/\/shop_images\/Kevin-Chin-Equator-Coffees-1_cadc1d81-82bb-4d28-940b-a91ed1ef1fd8.jpg","bg_position":"center-center","title":"Kevin Chin","title_uppercase":true,"text":"<h5>Photographer <\/h5><p><em>Favorite Cafe: <\/em><a href=\"\/blogs\/cafes\/round-house\" title=\"Round House At The Golden Gate Bridge\"><em>Round House<\/em><\/a><\/p>","button_text":"IG: @kevinchinphotog","button_url":"https:\/\/www.instagram.com\/kevinchinphotog\/","button_color":"btn--primary","button_style":"caps--large","enable_video":false,"video_link":"https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"}},"9bafca17-48ac-4b2f-99e3-1df1db35e6dc":{"type":"text_block","settings":{"image":"shopify:\/\/shop_images\/Paddy-Oleary-Equator-Coffees-1.jpg","bg_position":"center-center","title":"Paddy O'Leary","title_uppercase":true,"text":"<h5>Runner<\/h5><p><em>Favorite Cafe: <\/em><a href=\"\/blogs\/cafes\/fort-mason\" title=\"Fort Mason\"><em> Fort Mason<\/em><\/a><\/p>","button_text":"IG: @poleary87","button_url":"https:\/\/www.instagram.com\/POLEARY87\/","button_color":"btn--primary","button_style":"caps--large","enable_video":false,"video_link":"https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"}},"23707a68-623b-44a1-865f-8699a342d6f2":{"type":"text_block","settings":{"image":"shopify:\/\/shop_images\/Eleanor-Scholtz-Equator-Coffees-1.jpg","bg_position":"center-center","title":"Eleanor Scholz","title_uppercase":true,"text":"<h5>Artist<\/h5><p><em>Favorite Cafe: <\/em><a href=\"\/blogs\/cafes\/fort-mason\" title=\"Fort Mason\"><em> Fort Mason<\/em><\/a><\/p>","button_text":"IG: @instaeleanor","button_url":"https:\/\/www.instagram.com\/instaeleanor\/","button_color":"btn--primary","button_style":"caps--large","enable_video":false,"video_link":"https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"}},"9b72a4b6-fd7d-49b7-834a-a94a879f5e07":{"type":"text_block","settings":{"image":"shopify:\/\/shop_images\/Andrew-Schibilla-Equator-Coffees-1.jpg","bg_position":"center-center","title":"Andrew Schibilla","title_uppercase":true,"text":"<h5>Musician<\/h5><p><em>Favorite Cafe: <\/em><a href=\"\/blogs\/cafes\/round-house\" title=\"Round House At The Golden Gate Bridge\"><em>Round House<\/em><\/a><\/p>","button_text":"IG: @ambientendeavors","button_url":"https:\/\/www.instagram.com\/ambientendeavors\/","button_color":"btn--primary","button_style":"caps--large","enable_video":false,"video_link":"https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"}},"71e0a249-ab8d-4597-9d1e-82d210c3b9aa":{"type":"text_block","settings":{"image":"shopify:\/\/shop_images\/Jess-Lamworth-Equator-Coffees-1.jpg","bg_position":"center-center","title":"Jess Lamworth","title_uppercase":true,"text":"<h5>Maker<\/h5><p><em>Favorite Cafe: <\/em><a href=\"\/blogs\/cafes\/laguna-beach\" title=\"Laguna Beach\"><em>Laguna Beach<\/em><\/a><\/p>","button_text":"IG: @jamworth","button_url":"https:\/\/www.instagram.com\/jamworth","button_color":"btn--primary","button_style":"caps--large","enable_video":false,"video_link":"https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"}}},"block_order":["5389a39b-94b5-4155-aac6-7486bfa90828","template--14500869767250__1de0d559-8d52-474b-a4a3-91a1ff7f6a71-1677098117565ad9c5-2","template--14500869767250__1de0d559-8d52-474b-a4a3-91a1ff7f6a71-1677098117565ad9c5-1","template--14500869767250__1de0d559-8d52-474b-a4a3-91a1ff7f6a71-1677098117565ad9c5-0","bb2233c2-dc85-4340-aa0e-ab0304401398","36e0c82b-8a95-4118-b088-28a7afa9b43a","8b5f5e9b-d9db-4c6a-9efd-8dc8628141ff","2da308ce-e6e5-414a-a6ea-d46a5bcca499","33fb4282-52f3-4153-b6e3-8483ce447da0","9bafca17-48ac-4b2f-99e3-1df1db35e6dc","23707a68-623b-44a1-865f-8699a342d6f2","9b72a4b6-fd7d-49b7-834a-a94a879f5e07","71e0a249-ab8d-4597-9d1e-82d210c3b9aa"],"settings":{"title":"","bg_color":"#ffffff","align_text":"text-center","width":"wrapper","equalize_height":false,"photo_aspect_ratio":0.7,"enable_image":true}},"cs_flex_image_text_cXWW6e":{"type":"cs-flex-image-text","blocks":{"text_UnhPnG":{"type":"text","settings":{"text":"Drinking good coffee"}},"image_cURV73":{"type":"image","settings":{"image":"shopify:\/\/shop_images\/EQ_Tiger_RED_916f6202-6346-4792-8532-ae1495615b30.png"}},"text_faEJYX":{"type":"text","settings":{"text":"leads to good things."}}},"block_order":["text_UnhPnG","image_cURV73","text_faEJYX"],"name":"CS Flex Image with Text","settings":{"section_background":"","section_font_color":"#ed1c24","top_margin":0,"bottom_margin":0,"top_padding":5,"bottom_padding":2}}},"order":["main","6fea0fb2-d337-4bf1-8bea-4a557b52ee3d","1657830168660d18b2","1de0d559-8d52-474b-a4a3-91a1ff7f6a71","cs_flex_image_text_cXWW6e"]}
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "subheading": "",
+        "show_title": true,
+        "show_content": true,
+        "text_size": 2,
+        "align_text": "text-left",
+        "height": "margin--medium",
+        "width": "wrapper",
+        "text_color": "text-dark",
+        "bg_color": "#ffffff"
+      }
+    },
+    "6fea0fb2-d337-4bf1-8bea-4a557b52ee3d": {
+      "type": "section-hero",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Tiger-Collective-Page-Equator-Coffees.jpg",
+        "mobile_image": "shopify:\/\/shop_images\/Tiger-Collective-Page-Equator-Coffees-m.jpg",
+        "bg_position": "center-center",
+        "height": "image-height",
+        "overlay_opacity": 50,
+        "overlay_color": "#000000",
+        "title": "Tiger Collective",
+        "description": "",
+        "flex_align": "align--middle-center",
+        "text_color": "text-light",
+        "transparent": true,
+        "link_text": "",
+        "link": "",
+        "button_color": "btn--white",
+        "button_style": "hero__btn btn btn--large btn--outline caps"
+      }
+    },
+    "1657830168660d18b2": {
+      "type": "section-rich-text",
+      "settings": {
+        "preheading": "Meet The TIger Collective",
+        "title": "Our Community",
+        "text": "<p>These inspiring athletes, makers, activists, and advocates for healthy lifestyles are brand ambassadors and part of our Tiger Collective.<\/p><p>United by their commitment to excellence, kindness, and a shared love of great coffee, they embody our values and help bring our mission to the wider community.<\/p>",
+        "preheading_size": "h3",
+        "heading_size": "h2",
+        "text_size": 2,
+        "blocks_heading_size": 2,
+        "text_columns": 1,
+        "align_text": "text-center",
+        "button_text": "",
+        "button_url": "",
+        "button_color": "btn--neutral",
+        "button_style": "caps--large",
+        "height": "margin--medium",
+        "width": "wrapper--narrow",
+        "paddings": "60px",
+        "headings_transform": "uppercase",
+        "headings_weight": "bold",
+        "preheading_color": "#ed1c24",
+        "heading_color": "#000000",
+        "text_color": "text-dark",
+        "bg_color": "#ffffff"
+      }
+    },
+    "1de0d559-8d52-474b-a4a3-91a1ff7f6a71": {
+      "type": "section-columns",
+      "blocks": {
+        "5389a39b-94b5-4155-aac6-7486bfa90828": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Alison-Tetrick-Equator-Coffees-1_1.jpg",
+            "bg_position": "center-center",
+            "title": "Alison Tetrick",
+            "title_uppercase": true,
+            "text": "<h5>Cyclist<\/h5><p><em>Favorite Cafe: <\/em><a href=\"\/blogs\/cafes\/larkspur\" title=\"Larkspur\"><em>Larkspur<\/em><\/a><\/p>",
+            "button_text": "IG: @amtetrick",
+            "button_url": "https:\/\/www.instagram.com\/amtetrick\/",
+            "button_color": "btn--primary",
+            "button_style": "caps--large",
+            "enable_video": false,
+            "video_link": "https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"
+          }
+        },
+        "template--14500869767250__1de0d559-8d52-474b-a4a3-91a1ff7f6a71-1677098117565ad9c5-2": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Chelsea-Andersson-Equator-Coffees-1.jpg",
+            "bg_position": "center-center",
+            "title": "Chelsea Andersson",
+            "title_uppercase": true,
+            "text": "<h5>Maker<\/h5><p><em>Favorite Cafe: <\/em><a href=\"\/blogs\/cafes\/mill-valley\" title=\"Downtown Mill Valley\"><em>Miller<\/em><\/a><\/p>",
+            "button_text": "IG: @chelseamakes",
+            "button_url": "https:\/\/www.instagram.com\/chelseamakes\/",
+            "button_color": "btn--primary",
+            "button_style": "caps--large",
+            "enable_video": false,
+            "video_link": "https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"
+          }
+        },
+        "template--14500869767250__1de0d559-8d52-474b-a4a3-91a1ff7f6a71-1677098117565ad9c5-1": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Denzel-Allen-Equator-Coffees-1.jpg",
+            "bg_position": "center-center",
+            "title": "Denzel Allen",
+            "title_uppercase": true,
+            "text": "<h5>Personal Trainer<\/h5><p><em>Favorite Cafe: <\/em><a href=\"\/blogs\/cafes\/mill-valley\" title=\"Downtown Mill Valley\"><em>Miller<\/em><\/a><\/p>",
+            "button_text": "IG: @powerofstrength",
+            "button_url": "https:\/\/www.instagram.com\/powerofstrength\/",
+            "button_color": "btn--primary",
+            "button_style": "caps--large",
+            "enable_video": false,
+            "video_link": "https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"
+          }
+        },
+        "template--14500869767250__1de0d559-8d52-474b-a4a3-91a1ff7f6a71-1677098117565ad9c5-0": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/NIcki-Clark-Equator-Coffees-1.jpg",
+            "bg_position": "center-center",
+            "title": "Nicki Clark",
+            "title_uppercase": true,
+            "text": "<h5>Surfer<\/h5><p><em>Favorite Cafe: <\/em><a href=\"\/blogs\/cafes\/proof-lab\" title=\"Proof Lab\"><em>Proof Lab<\/em><\/a><\/p>",
+            "button_text": "IG: @marinoutdooradventure",
+            "button_url": "https:\/\/www.instagram.com\/marinoutdooradventure\/",
+            "button_color": "btn--primary",
+            "button_style": "caps--large",
+            "enable_video": false,
+            "video_link": "https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"
+          }
+        },
+        "bb2233c2-dc85-4340-aa0e-ab0304401398": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Chris-Schierholtz-Equator-Coffees-1.jpg",
+            "bg_position": "center-center",
+            "title": "Chris Schierholtz",
+            "title_uppercase": true,
+            "text": "<h5>Outdoor Enthusiast<\/h5><p><em>Favorite Cafe: <\/em><a href=\"\/blogs\/cafes\/proof-lab\" title=\"Proof Lab\"><em>Proof Lab<\/em><\/a><\/p>",
+            "button_text": "IG: @schierholtz",
+            "button_url": "https:\/\/www.instagram.com\/schierholtz\/",
+            "button_color": "btn--primary",
+            "button_style": "caps--large",
+            "enable_video": false,
+            "video_link": "https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"
+          }
+        },
+        "36e0c82b-8a95-4118-b088-28a7afa9b43a": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Dez-Taylor-Douglas-Equator-Coffees-1.jpg",
+            "bg_position": "center-center",
+            "title": "Dez Taylor-Douglas",
+            "title_uppercase": true,
+            "text": "<h5>Runner<\/h5><p><em>Favorite Cafe: <\/em><a href=\"\/blogs\/cafes\/sausalito\" title=\"Sausalito\"><em>Sausalito<\/em><\/a><\/p>",
+            "button_text": "@rundezzyrun",
+            "button_url": "https:\/\/www.instagram.com\/rundezzyrun\/",
+            "button_color": "btn--primary",
+            "button_style": "caps--large",
+            "enable_video": false,
+            "video_link": "https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"
+          }
+        },
+        "8b5f5e9b-d9db-4c6a-9efd-8dc8628141ff": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Peter-Walters-Equator-Coffees-1.jpg",
+            "bg_position": "center-center",
+            "title": "Peter Walters",
+            "title_uppercase": true,
+            "text": "<h5>Yoga Instructor<\/h5><p><em>Favorite Cafe: <\/em><a href=\"\/blogs\/cafes\/sausalito\" title=\"Sausalito\"><em>Sausalito<\/em><\/a><\/p>",
+            "button_text": "IG: @peterwaltersyoga",
+            "button_url": "https:\/\/www.instagram.com\/peterwaltersyoga\/",
+            "button_color": "btn--primary",
+            "button_style": "caps--large",
+            "enable_video": false,
+            "video_link": "https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"
+          }
+        },
+        "2da308ce-e6e5-414a-a6ea-d46a5bcca499": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/YiOu-Wang-Equator-Coffees-1.jpg",
+            "bg_position": "center-center",
+            "title": "Yiou Wang",
+            "title_uppercase": true,
+            "text": "<h5>Runner <\/h5><p><em>Favorite Cafe: <\/em><a href=\"\/blogs\/cafes\/sausalito\" title=\"Sausalito\"><em>Sausalito<\/em><\/a><\/p>",
+            "button_text": "IG: @ywangruns",
+            "button_url": "https:\/\/www.instagram.com\/ywangruns\/",
+            "button_color": "btn--primary",
+            "button_style": "caps--large",
+            "enable_video": false,
+            "video_link": "https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"
+          }
+        },
+        "33fb4282-52f3-4153-b6e3-8483ce447da0": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Kevin-Chin-Equator-Coffees-1_cadc1d81-82bb-4d28-940b-a91ed1ef1fd8.jpg",
+            "bg_position": "center-center",
+            "title": "Kevin Chin",
+            "title_uppercase": true,
+            "text": "<h5>Photographer <\/h5><p><em>Favorite Cafe: <\/em><a href=\"\/blogs\/cafes\/round-house\" title=\"Round House At The Golden Gate Bridge\"><em>Round House<\/em><\/a><\/p>",
+            "button_text": "IG: @kevinchinphotog",
+            "button_url": "https:\/\/www.instagram.com\/kevinchinphotog\/",
+            "button_color": "btn--primary",
+            "button_style": "caps--large",
+            "enable_video": false,
+            "video_link": "https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"
+          }
+        },
+        "9bafca17-48ac-4b2f-99e3-1df1db35e6dc": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Paddy-Oleary-Equator-Coffees-1.jpg",
+            "bg_position": "center-center",
+            "title": "Paddy O'Leary",
+            "title_uppercase": true,
+            "text": "<h5>Runner<\/h5><p><em>Favorite Cafe: <\/em><a href=\"\/blogs\/cafes\/fort-mason\" title=\"Fort Mason\"><em> Fort Mason<\/em><\/a><\/p>",
+            "button_text": "IG: @poleary87",
+            "button_url": "https:\/\/www.instagram.com\/POLEARY87\/",
+            "button_color": "btn--primary",
+            "button_style": "caps--large",
+            "enable_video": false,
+            "video_link": "https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"
+          }
+        },
+        "23707a68-623b-44a1-865f-8699a342d6f2": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Eleanor-Scholtz-Equator-Coffees-1.jpg",
+            "bg_position": "center-center",
+            "title": "Eleanor Scholz",
+            "title_uppercase": true,
+            "text": "<h5>Artist<\/h5><p><em>Favorite Cafe: <\/em><a href=\"\/blogs\/cafes\/fort-mason\" title=\"Fort Mason\"><em> Fort Mason<\/em><\/a><\/p>",
+            "button_text": "IG: @instaeleanor",
+            "button_url": "https:\/\/www.instagram.com\/instaeleanor\/",
+            "button_color": "btn--primary",
+            "button_style": "caps--large",
+            "enable_video": false,
+            "video_link": "https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"
+          }
+        },
+        "9b72a4b6-fd7d-49b7-834a-a94a879f5e07": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Andrew-Schibilla-Equator-Coffees-1.jpg",
+            "bg_position": "center-center",
+            "title": "Andrew Schibilla",
+            "title_uppercase": true,
+            "text": "<h5>Musician<\/h5><p><em>Favorite Cafe: <\/em><a href=\"\/blogs\/cafes\/round-house\" title=\"Round House At The Golden Gate Bridge\"><em>Round House<\/em><\/a><\/p>",
+            "button_text": "IG: @ambientendeavors",
+            "button_url": "https:\/\/www.instagram.com\/ambientendeavors\/",
+            "button_color": "btn--primary",
+            "button_style": "caps--large",
+            "enable_video": false,
+            "video_link": "https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"
+          }
+        },
+        "71e0a249-ab8d-4597-9d1e-82d210c3b9aa": {
+          "type": "text_block",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Jess-Lamworth-Equator-Coffees-1.jpg",
+            "bg_position": "center-center",
+            "title": "Jess Lamworth",
+            "title_uppercase": true,
+            "text": "<h5>Maker<\/h5><p><em>Favorite Cafe: <\/em><a href=\"\/blogs\/cafes\/laguna-beach\" title=\"Laguna Beach\"><em>Laguna Beach<\/em><\/a><\/p>",
+            "button_text": "IG: @jamworth",
+            "button_url": "https:\/\/www.instagram.com\/jamworth",
+            "button_color": "btn--primary",
+            "button_style": "caps--large",
+            "enable_video": false,
+            "video_link": "https:\/\/www.youtube.com\/watch?v=_9VUPq3SxOc"
+          }
+        }
+      },
+      "block_order": [
+        "5389a39b-94b5-4155-aac6-7486bfa90828",
+        "template--14500869767250__1de0d559-8d52-474b-a4a3-91a1ff7f6a71-1677098117565ad9c5-2",
+        "template--14500869767250__1de0d559-8d52-474b-a4a3-91a1ff7f6a71-1677098117565ad9c5-1",
+        "template--14500869767250__1de0d559-8d52-474b-a4a3-91a1ff7f6a71-1677098117565ad9c5-0",
+        "bb2233c2-dc85-4340-aa0e-ab0304401398",
+        "36e0c82b-8a95-4118-b088-28a7afa9b43a",
+        "8b5f5e9b-d9db-4c6a-9efd-8dc8628141ff",
+        "2da308ce-e6e5-414a-a6ea-d46a5bcca499",
+        "33fb4282-52f3-4153-b6e3-8483ce447da0",
+        "9bafca17-48ac-4b2f-99e3-1df1db35e6dc",
+        "23707a68-623b-44a1-865f-8699a342d6f2",
+        "9b72a4b6-fd7d-49b7-834a-a94a879f5e07",
+        "71e0a249-ab8d-4597-9d1e-82d210c3b9aa"
+      ],
+      "settings": {
+        "title": "",
+        "bg_color": "#ffffff",
+        "align_text": "text-center",
+        "width": "wrapper",
+        "equalize_height": false,
+        "photo_aspect_ratio": 0.7,
+        "enable_image": true
+      }
+    },
+    "cs_flex_image_text_cXWW6e": {
+      "type": "cs-flex-image-text",
+      "blocks": {
+        "text_UnhPnG": {
+          "type": "text",
+          "settings": {
+            "text": "Drinking good coffee"
+          }
+        },
+        "image_cURV73": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/EQ_Tiger_RED_916f6202-6346-4792-8532-ae1495615b30.png"
+          }
+        },
+        "text_faEJYX": {
+          "type": "text",
+          "settings": {
+            "text": "leads to good things."
+          }
+        }
+      },
+      "block_order": [
+        "text_UnhPnG",
+        "image_cURV73",
+        "text_faEJYX"
+      ],
+      "name": "CS Flex Image with Text",
+      "settings": {
+        "section_background": "",
+        "section_font_color": "#ed1c24",
+        "top_margin": 0,
+        "bottom_margin": 0,
+        "top_padding": 5,
+        "bottom_padding": 2
+      }
+    }
+  },
+  "order": [
+    "main",
+    "6fea0fb2-d337-4bf1-8bea-4a557b52ee3d",
+    "1657830168660d18b2",
+    "1de0d559-8d52-474b-a4a3-91a1ff7f6a71",
+    "cs_flex_image_text_cXWW6e"
+  ]
+}

@@ -1,1 +1,78 @@
-{"sections":{"main":{"type":"article","blocks":{"related-products":{"type":"related","settings":{"title":"Related products"}},"recent-articles":{"type":"recent","settings":{"title":"Related reading"}}},"block_order":["related-products","recent-articles"],"settings":{"show_image":true,"bg_position":"center-center","image_height":"image-height","overlay_opacity":0,"overlay_color":"#000000","show_date":false,"show_author":false,"tags":false,"social":true,"arrows":false}},"cs_flex_image_text_xTcPfL":{"type":"cs-flex-image-text","blocks":{"text_ft3JJP":{"type":"text","settings":{"text":"Drinking good coffee"}},"image_fgMMeV":{"type":"image","settings":{"image":"shopify:\/\/shop_images\/EQ_Tiger_RED_916f6202-6346-4792-8532-ae1495615b30.png"}},"text_pX3B8Q":{"type":"text","settings":{"text":"leads to good things."}}},"block_order":["text_ft3JJP","image_fgMMeV","text_pX3B8Q"],"name":"CS Flex Image with Text","settings":{"section_background":"","section_font_color":"#ed1c24","top_margin":0,"bottom_margin":0,"top_padding":5,"bottom_padding":2}}},"order":["main","cs_flex_image_text_xTcPfL"]}
+{
+  "sections": {
+    "main": {
+      "type": "article",
+      "blocks": {
+        "related-products": {
+          "type": "related",
+          "settings": {
+            "title": "Related products"
+          }
+        },
+        "recent-articles": {
+          "type": "recent",
+          "settings": {
+            "title": "Related reading"
+          }
+        }
+      },
+      "block_order": [
+        "related-products",
+        "recent-articles"
+      ],
+      "settings": {
+        "show_image": true,
+        "bg_position": "center-center",
+        "image_height": "image-height",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "show_date": false,
+        "show_author": false,
+        "tags": false,
+        "social": true,
+        "arrows": false
+      }
+    },
+    "cs_flex_image_text_xTcPfL": {
+      "type": "cs-flex-image-text",
+      "blocks": {
+        "text_ft3JJP": {
+          "type": "text",
+          "settings": {
+            "text": "Drinking good coffee"
+          }
+        },
+        "image_fgMMeV": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/EQ_Tiger_RED_916f6202-6346-4792-8532-ae1495615b30.png"
+          }
+        },
+        "text_pX3B8Q": {
+          "type": "text",
+          "settings": {
+            "text": "leads to good things."
+          }
+        }
+      },
+      "block_order": [
+        "text_ft3JJP",
+        "image_fgMMeV",
+        "text_pX3B8Q"
+      ],
+      "name": "CS Flex Image with Text",
+      "settings": {
+        "section_background": "",
+        "section_font_color": "#ed1c24",
+        "top_margin": 0,
+        "bottom_margin": 0,
+        "top_padding": 5,
+        "bottom_padding": 2
+      }
+    }
+  },
+  "order": [
+    "main",
+    "cs_flex_image_text_xTcPfL"
+  ]
+}

@@ -1,1 +1,420 @@
-{"sections":{"c5ebfad3-5769-4c8b-b0e2-e41fa5b662d8":{"type":"section-slideshow","blocks":{"a8c8fcd3-3ee6-4f66-8352-30ad4ba6b491":{"type":"image","settings":{"layout_slide":"full-width","bg_position":"center-center","overlay_opacity":0,"overlay_color":"#000000","title":"","description":"","flex_align":"align--middle-center","text_align":"inherit","content_paddings":"","text_color":"text-dark","transparent":true,"link_text":"","link":""}},"3562c3f4-2498-471e-b27f-abd3d74ea9bf":{"type":"image","settings":{"layout_slide":"full-width","bg_position":"center-center","overlay_opacity":0,"overlay_color":"#000000","title":"","description":"","flex_align":"align--middle-center","text_align":"inherit","content_paddings":"","text_color":"text-dark","transparent":true,"link_text":"","link":""}}},"block_order":["a8c8fcd3-3ee6-4f66-8352-30ad4ba6b491","3562c3f4-2498-471e-b27f-abd3d74ea9bf"],"settings":{"height":"image-height","transition":"slide","arrows_style":false,"dots_style":"hidden","autoplay":true,"autoplay_speed":4}},"129eedec-c876-4287-8f19-7954baa2a07f":{"type":"section-h1-header","settings":{"preheading":"Excellence at Origin","title":"Our Women Producers","text":"<p>We’re proud to work with women at the cutting edge of specialty coffee production across three continents. Explore our curated collection of excellent women-produced coffees from Sumatra to Colombia.<\/p>","preheading_size":"h6","heading_size":"h2","text_size":2,"blocks_heading_size":2,"text_columns":1,"align_text":"text-center","button_text":"","button_url":"","button_color":"btn--neutral","button_style":"caps--large","height":"margin--medium","width":"wrapper","toppadding":"60px","bottompadding":"60px","headings_transform":"uppercase","headings_weight":"bold","preheading_color":"#000000","heading_color":"#ed1c24","text_color":"text-dark","bg_color":"#ffffff"}},"979c28b1-3e85-49ff-9871-1da1930e0fb0":{"type":"section-collection","settings":{"heading":"","description":"","text_alignment":"center","link_text":"","link_url":"","button_color":"btn--black","button_style":"caps--large","featured_collection":"women-produced-coffees","grid":3,"rows":2,"layout_mobile":"carousel"}},"ae786c25-1552-4d5f-90d0-e83c537f4ba5":{"type":"section-custom-content","blocks":{"template--14504092368978__ae786c25-1552-4d5f-90d0-e83c537f4ba5-167770162271ef3c2e-1":{"type":"text","settings":{"subheading":"Our Seasonal Blend","title":"Snow Leopard","text":"<p>We partnered with <a href=\"https:\/\/www.rgccoffee.com\/las-rosas.html\" target=\"_blank\" title=\"Las Rosas Women's Group RGC\"><strong>Las Rosas<\/strong><\/a>, a group of women coffee farmers in Colombia, to source a component of this blend, and <strong>5% of all sales go directly to their microcredit loan program <\/strong>that empowers members of the group to take on leadership positions and gain financial independence through quality coffee production.<\/p>","text_size":2,"text_columns":1,"align_text":"text-left","text_color":"text-dark","bg_color":"#f7f7f7","button_text":"Order Now","button_url":"shopify:\/\/products\/snow-leopard-blend","button_color":"btn--primary","button_style":"hero__btn btn btn--large btn--outline"}},"8bb72a92-5d57-4c21-aee8-03488b34e166":{"type":"product","settings":{"title":"","product":"snow-leopard-blend","text_color":"text-dark","bg_color":"#f7f7f7"}}},"block_order":["template--14504092368978__ae786c25-1552-4d5f-90d0-e83c537f4ba5-167770162271ef3c2e-1","8bb72a92-5d57-4c21-aee8-03488b34e166"],"disabled":true,"settings":{"height":"screen-height-one-half","padding":false,"padding_bottom":false,"borders":false,"wrapper":false}},"1656920566af94eb6f":{"type":"section-rich-text","disabled":true,"settings":{"preheading":"","title":"","text":"<p><em>5% of sales from the Snow Leopard Blend coffee & merchandise collection directly benefit the Las Rosas Women’s Group's microcredit loan program.<\/em><\/p>","preheading_size":"h6","heading_size":"h2","text_size":6,"blocks_heading_size":2,"text_columns":1,"align_text":"text-center","button_text":"","button_url":"","button_color":"btn--neutral","button_style":"caps--large","height":"margin--small","width":"wrapper--790px","paddings":"60px","headings_transform":"capitalize","headings_weight":"normal","preheading_color":"#000000","heading_color":"#000000","text_color":"text-dark","bg_color":"#f7f7f7"}},"5c027e0a-8942-4eb2-932b-5ca537ffe530":{"type":"section-custom-content","blocks":{"template--14504092368978__5c027e0a-8942-4eb2-932b-5ca537ffe530-167770162271ef3c2e-1":{"type":"text","settings":{"subheading":"Fair Trade & Organic from Sumatra","title":"Queen Ketiara","text":"<p>After working in coffee for many years, Ramah helped found Ketiara in 2009 with just 38 members and currently serves as the co-op’s chairperson — now expanded to nearly 2,000 smallholder farmers, over 50% of them being women. <br\/><br\/> The coffee Equator purchases is exclusively from the women members of the co-op; they refer to this special selection as Queen Ketiara.<\/p>","text_size":2,"text_columns":1,"align_text":"text-left","text_color":"text-dark","bg_color":"#f4f5f5","button_text":"Order Now","button_url":"shopify:\/\/products\/sumatra-queen-ketiara-fair-trade-organic","button_color":"btn--primary","button_style":"hero__btn btn btn--large btn--outline"}},"59528a71-d46c-4a5b-a14e-da15d2dfe792":{"type":"image","settings":{"image":"shopify:\/\/shop_images\/Queen-Ketiara-1_1.jpg","bg_position":"left-center","overlay_opacity":0,"overlay_color":"#000000","title":"","description":"","flex_align":"align--middle-right","text_color":"text-light","transparent":true,"link_text":"","link":"","button_color":"btn--white","button_style":"hero__btn btn btn--large btn--outline caps"}}},"block_order":["template--14504092368978__5c027e0a-8942-4eb2-932b-5ca537ffe530-167770162271ef3c2e-1","59528a71-d46c-4a5b-a14e-da15d2dfe792"],"settings":{"height":"screen-height-two-thirds","padding":false,"padding_bottom":false,"borders":false,"wrapper":false}},"6ff3e437-e481-4658-8524-ad28cb30da22":{"type":"section-hero","disabled":true,"settings":{"image":"shopify:\/\/shop_images\/Snow_Leopard_Design_without_logo_SVG.png","bg_position":"center-center","height":"four-fifty-height-hero","overlay_opacity":50,"overlay_color":"#ffffff","title":"","description":"","flex_align":"align--middle-center","text_color":"text-dark","transparent":true,"link_text":"","link":"","button_color":"btn--white","button_style":"hero__btn btn btn--large btn--outline caps"}},"4a475f4d-5880-4977-8d79-1e3ee88d9e1b":{"type":"section-custom-content","blocks":{"template--14504092368978__4a475f4d-5880-4977-8d79-1e3ee88d9e1b-167770162271ef3c2e-1":{"type":"text","settings":{"subheading":"Ethiopian-American owned, women-led","title":"Ethiopia Hada Molecha","text":"<p>Sourced from Ethiopia's Yirgacheffe growing region, this vibrant <a href=\"https:\/\/www.equatorcoffees.com\/collections\/single-origin\" title=\"Single Origin Coffees | Equator Coffees\">single origin coffee<\/a> came to us by way of Catalyst Coffee: a women-led importer dedicated to innovation and traceability in Ethiopian coffee.<br\/><br\/>Catalyst Coffee's values of sustainability, traceability, and innovation drive them in every facet of their business, adding value to the coffee of the producers that they work with which results in higher incomes and quality of life.<\/p>","text_size":2,"text_columns":1,"align_text":"text-left","text_color":"text-dark","bg_color":"#ffffff","button_text":"Order Now","button_url":"shopify:\/\/products\/ethiopia-hada-molecha","button_color":"btn--primary","button_style":"hero__btn btn btn--large btn--outline"}},"c4572b47-794b-4c55-a062-27f9386b7095":{"type":"product","settings":{"title":"","product":"ethiopia-hada-molecha","text_color":"text-dark","bg_color":"#ffffff"}}},"block_order":["template--14504092368978__4a475f4d-5880-4977-8d79-1e3ee88d9e1b-167770162271ef3c2e-1","c4572b47-794b-4c55-a062-27f9386b7095"],"settings":{"height":"screen-height-one-half","padding":false,"padding_bottom":false,"borders":false,"wrapper":false}},"e835db90-3240-4f81-8670-e7a9f74798fe":{"type":"section-h1-header","settings":{"preheading":"Meet Our Team","title":"","text":"<h5>Equator Employee Spotlights<\/h5>","preheading_size":"h2","heading_size":"h4","text_size":3,"blocks_heading_size":2,"text_columns":1,"align_text":"text-center","button_text":"","button_url":"","button_color":"btn--neutral","button_style":"caps--large","height":"margin--medium","width":"wrapper","toppadding":"60px","bottompadding":"60px","headings_transform":"uppercase","headings_weight":"bold","preheading_color":"#ed1c24","heading_color":"#000000","text_color":"text-dark","bg_color":"#f4f5f5"}},"33e261dd-4ff8-48af-b37a-556918e767fb":{"type":"featured-posts","blocks":{"template--14504092368978__33e261dd-4ff8-48af-b37a-556918e767fb-167771068874fb417c-0":{"type":"featured_post","settings":{"featured_post":"journal\/q-a-with-head-roaster-michelle","subheading":"Women's History Month Feature","bg_position":"center-center"}},"c22a028f-07cd-4193-98d5-efca7e0f9cce":{"type":"featured_post","settings":{"featured_post":"journal\/q-a-with-kat-wholesale-manager-trainer","subheading":"Featured post","bg_position":"center-center"}},"3b2214bd-c20c-4e04-9da2-a5efcbf5ba0e":{"type":"featured_post","settings":{"featured_post":"journal\/q-a-with-maureen-executive-vp","subheading":"Featured post","bg_position":"center-center"}},"40b14259-056c-49df-af03-03b8e74bb87a":{"type":"featured_post","settings":{"featured_post":"journal\/q-a-with-lauren-associate-lead-roaster","subheading":"Featured post","bg_position":"center-center"}},"bc457236-0550-4aed-9474-20f677386d88":{"type":"featured_post","settings":{"featured_post":"journal\/q-a-with-our-retail-team","subheading":"Featured post","bg_position":"center-center"}}},"block_order":["template--14504092368978__33e261dd-4ff8-48af-b37a-556918e767fb-167771068874fb417c-0","c22a028f-07cd-4193-98d5-efca7e0f9cce","3b2214bd-c20c-4e04-9da2-a5efcbf5ba0e","40b14259-056c-49df-af03-03b8e74bb87a","bc457236-0550-4aed-9474-20f677386d88"],"settings":{"show_author":false,"show_date":true,"show_button":true}},"cs_flex_image_text_xCp7fw":{"type":"cs-flex-image-text","blocks":{"text_NaKHae":{"type":"text","settings":{"text":"Drinking good coffee"}},"image_83bVkV":{"type":"image","settings":{"image":"shopify:\/\/shop_images\/EQ_Tiger_RED_916f6202-6346-4792-8532-ae1495615b30.png"}},"text_AnbUc6":{"type":"text","settings":{"text":"leads to good things."}}},"block_order":["text_NaKHae","image_83bVkV","text_AnbUc6"],"name":"CS Flex Image with Text","settings":{"section_background":"","section_font_color":"#ed1c24","top_margin":0,"bottom_margin":0,"top_padding":5,"bottom_padding":2}}},"order":["c5ebfad3-5769-4c8b-b0e2-e41fa5b662d8","129eedec-c876-4287-8f19-7954baa2a07f","979c28b1-3e85-49ff-9871-1da1930e0fb0","ae786c25-1552-4d5f-90d0-e83c537f4ba5","1656920566af94eb6f","5c027e0a-8942-4eb2-932b-5ca537ffe530","6ff3e437-e481-4658-8524-ad28cb30da22","4a475f4d-5880-4977-8d79-1e3ee88d9e1b","e835db90-3240-4f81-8670-e7a9f74798fe","33e261dd-4ff8-48af-b37a-556918e767fb","cs_flex_image_text_xCp7fw"]}
+{
+  "sections": {
+    "c5ebfad3-5769-4c8b-b0e2-e41fa5b662d8": {
+      "type": "section-slideshow",
+      "blocks": {
+        "a8c8fcd3-3ee6-4f66-8352-30ad4ba6b491": {
+          "type": "image",
+          "settings": {
+            "layout_slide": "full-width",
+            "bg_position": "center-center",
+            "overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "title": "",
+            "description": "",
+            "flex_align": "align--middle-center",
+            "text_align": "inherit",
+            "content_paddings": "",
+            "text_color": "text-dark",
+            "transparent": true,
+            "link_text": "",
+            "link": ""
+          }
+        },
+        "3562c3f4-2498-471e-b27f-abd3d74ea9bf": {
+          "type": "image",
+          "settings": {
+            "layout_slide": "full-width",
+            "bg_position": "center-center",
+            "overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "title": "",
+            "description": "",
+            "flex_align": "align--middle-center",
+            "text_align": "inherit",
+            "content_paddings": "",
+            "text_color": "text-dark",
+            "transparent": true,
+            "link_text": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "a8c8fcd3-3ee6-4f66-8352-30ad4ba6b491",
+        "3562c3f4-2498-471e-b27f-abd3d74ea9bf"
+      ],
+      "settings": {
+        "height": "image-height",
+        "transition": "slide",
+        "arrows_style": false,
+        "dots_style": "hidden",
+        "autoplay": true,
+        "autoplay_speed": 4
+      }
+    },
+    "129eedec-c876-4287-8f19-7954baa2a07f": {
+      "type": "section-h1-header",
+      "settings": {
+        "preheading": "Excellence at Origin",
+        "title": "Our Women Producers",
+        "text": "<p>We’re proud to work with women at the cutting edge of specialty coffee production across three continents. Explore our curated collection of excellent women-produced coffees from Sumatra to Colombia.<\/p>",
+        "preheading_size": "h6",
+        "heading_size": "h2",
+        "text_size": 2,
+        "blocks_heading_size": 2,
+        "text_columns": 1,
+        "align_text": "text-center",
+        "button_text": "",
+        "button_url": "",
+        "button_color": "btn--neutral",
+        "button_style": "caps--large",
+        "height": "margin--medium",
+        "width": "wrapper",
+        "toppadding": "60px",
+        "bottompadding": "60px",
+        "headings_transform": "uppercase",
+        "headings_weight": "bold",
+        "preheading_color": "#000000",
+        "heading_color": "#ed1c24",
+        "text_color": "text-dark",
+        "bg_color": "#ffffff"
+      }
+    },
+    "979c28b1-3e85-49ff-9871-1da1930e0fb0": {
+      "type": "section-collection",
+      "settings": {
+        "heading": "",
+        "description": "",
+        "text_alignment": "center",
+        "link_text": "",
+        "link_url": "",
+        "button_color": "btn--black",
+        "button_style": "caps--large",
+        "featured_collection": "women-produced-coffees",
+        "grid": 3,
+        "rows": 2,
+        "layout_mobile": "carousel"
+      }
+    },
+    "ae786c25-1552-4d5f-90d0-e83c537f4ba5": {
+      "type": "section-custom-content",
+      "blocks": {
+        "template--14504092368978__ae786c25-1552-4d5f-90d0-e83c537f4ba5-167770162271ef3c2e-1": {
+          "type": "text",
+          "settings": {
+            "subheading": "Our Seasonal Blend",
+            "title": "Snow Leopard",
+            "text": "<p>We partnered with <a href=\"https:\/\/www.rgccoffee.com\/las-rosas.html\" target=\"_blank\" title=\"Las Rosas Women's Group RGC\"><strong>Las Rosas<\/strong><\/a>, a group of women coffee farmers in Colombia, to source a component of this blend, and <strong>5% of all sales go directly to their microcredit loan program <\/strong>that empowers members of the group to take on leadership positions and gain financial independence through quality coffee production.<\/p>",
+            "text_size": 2,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "text_color": "text-dark",
+            "bg_color": "#f7f7f7",
+            "button_text": "Order Now",
+            "button_url": "shopify:\/\/products\/snow-leopard-blend",
+            "button_color": "btn--primary",
+            "button_style": "hero__btn btn btn--large btn--outline"
+          }
+        },
+        "8bb72a92-5d57-4c21-aee8-03488b34e166": {
+          "type": "product",
+          "settings": {
+            "title": "",
+            "product": "snow-leopard-blend",
+            "text_color": "text-dark",
+            "bg_color": "#f7f7f7"
+          }
+        }
+      },
+      "block_order": [
+        "template--14504092368978__ae786c25-1552-4d5f-90d0-e83c537f4ba5-167770162271ef3c2e-1",
+        "8bb72a92-5d57-4c21-aee8-03488b34e166"
+      ],
+      "disabled": true,
+      "settings": {
+        "height": "screen-height-one-half",
+        "padding": false,
+        "padding_bottom": false,
+        "borders": false,
+        "wrapper": false
+      }
+    },
+    "1656920566af94eb6f": {
+      "type": "section-rich-text",
+      "disabled": true,
+      "settings": {
+        "preheading": "",
+        "title": "",
+        "text": "<p><em>5% of sales from the Snow Leopard Blend coffee & merchandise collection directly benefit the Las Rosas Women’s Group's microcredit loan program.<\/em><\/p>",
+        "preheading_size": "h6",
+        "heading_size": "h2",
+        "text_size": 6,
+        "blocks_heading_size": 2,
+        "text_columns": 1,
+        "align_text": "text-center",
+        "button_text": "",
+        "button_url": "",
+        "button_color": "btn--neutral",
+        "button_style": "caps--large",
+        "height": "margin--small",
+        "width": "wrapper--790px",
+        "paddings": "60px",
+        "headings_transform": "capitalize",
+        "headings_weight": "normal",
+        "preheading_color": "#000000",
+        "heading_color": "#000000",
+        "text_color": "text-dark",
+        "bg_color": "#f7f7f7"
+      }
+    },
+    "5c027e0a-8942-4eb2-932b-5ca537ffe530": {
+      "type": "section-custom-content",
+      "blocks": {
+        "template--14504092368978__5c027e0a-8942-4eb2-932b-5ca537ffe530-167770162271ef3c2e-1": {
+          "type": "text",
+          "settings": {
+            "subheading": "Fair Trade & Organic from Sumatra",
+            "title": "Queen Ketiara",
+            "text": "<p>After working in coffee for many years, Ramah helped found Ketiara in 2009 with just 38 members and currently serves as the co-op’s chairperson — now expanded to nearly 2,000 smallholder farmers, over 50% of them being women. <br\/><br\/> The coffee Equator purchases is exclusively from the women members of the co-op; they refer to this special selection as Queen Ketiara.<\/p>",
+            "text_size": 2,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "text_color": "text-dark",
+            "bg_color": "#f4f5f5",
+            "button_text": "Order Now",
+            "button_url": "shopify:\/\/products\/sumatra-queen-ketiara-fair-trade-organic",
+            "button_color": "btn--primary",
+            "button_style": "hero__btn btn btn--large btn--outline"
+          }
+        },
+        "59528a71-d46c-4a5b-a14e-da15d2dfe792": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Queen-Ketiara-1_1.jpg",
+            "bg_position": "left-center",
+            "overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "title": "",
+            "description": "",
+            "flex_align": "align--middle-right",
+            "text_color": "text-light",
+            "transparent": true,
+            "link_text": "",
+            "link": "",
+            "button_color": "btn--white",
+            "button_style": "hero__btn btn btn--large btn--outline caps"
+          }
+        }
+      },
+      "block_order": [
+        "template--14504092368978__5c027e0a-8942-4eb2-932b-5ca537ffe530-167770162271ef3c2e-1",
+        "59528a71-d46c-4a5b-a14e-da15d2dfe792"
+      ],
+      "settings": {
+        "height": "screen-height-two-thirds",
+        "padding": false,
+        "padding_bottom": false,
+        "borders": false,
+        "wrapper": false
+      }
+    },
+    "6ff3e437-e481-4658-8524-ad28cb30da22": {
+      "type": "section-hero",
+      "disabled": true,
+      "settings": {
+        "image": "shopify:\/\/shop_images\/Snow_Leopard_Design_without_logo_SVG.png",
+        "bg_position": "center-center",
+        "height": "four-fifty-height-hero",
+        "overlay_opacity": 50,
+        "overlay_color": "#ffffff",
+        "title": "",
+        "description": "",
+        "flex_align": "align--middle-center",
+        "text_color": "text-dark",
+        "transparent": true,
+        "link_text": "",
+        "link": "",
+        "button_color": "btn--white",
+        "button_style": "hero__btn btn btn--large btn--outline caps"
+      }
+    },
+    "4a475f4d-5880-4977-8d79-1e3ee88d9e1b": {
+      "type": "section-custom-content",
+      "blocks": {
+        "template--14504092368978__4a475f4d-5880-4977-8d79-1e3ee88d9e1b-167770162271ef3c2e-1": {
+          "type": "text",
+          "settings": {
+            "subheading": "Ethiopian-American owned, women-led",
+            "title": "Ethiopia Hada Molecha",
+            "text": "<p>Sourced from Ethiopia's Yirgacheffe growing region, this vibrant <a href=\"https:\/\/www.equatorcoffees.com\/collections\/single-origin\" title=\"Single Origin Coffees | Equator Coffees\">single origin coffee<\/a> came to us by way of Catalyst Coffee: a women-led importer dedicated to innovation and traceability in Ethiopian coffee.<br\/><br\/>Catalyst Coffee's values of sustainability, traceability, and innovation drive them in every facet of their business, adding value to the coffee of the producers that they work with which results in higher incomes and quality of life.<\/p>",
+            "text_size": 2,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "text_color": "text-dark",
+            "bg_color": "#ffffff",
+            "button_text": "Order Now",
+            "button_url": "shopify:\/\/products\/ethiopia-hada-molecha",
+            "button_color": "btn--primary",
+            "button_style": "hero__btn btn btn--large btn--outline"
+          }
+        },
+        "c4572b47-794b-4c55-a062-27f9386b7095": {
+          "type": "product",
+          "settings": {
+            "title": "",
+            "product": "ethiopia-hada-molecha",
+            "text_color": "text-dark",
+            "bg_color": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "template--14504092368978__4a475f4d-5880-4977-8d79-1e3ee88d9e1b-167770162271ef3c2e-1",
+        "c4572b47-794b-4c55-a062-27f9386b7095"
+      ],
+      "settings": {
+        "height": "screen-height-one-half",
+        "padding": false,
+        "padding_bottom": false,
+        "borders": false,
+        "wrapper": false
+      }
+    },
+    "e835db90-3240-4f81-8670-e7a9f74798fe": {
+      "type": "section-h1-header",
+      "settings": {
+        "preheading": "Meet Our Team",
+        "title": "",
+        "text": "<h5>Equator Employee Spotlights<\/h5>",
+        "preheading_size": "h2",
+        "heading_size": "h4",
+        "text_size": 3,
+        "blocks_heading_size": 2,
+        "text_columns": 1,
+        "align_text": "text-center",
+        "button_text": "",
+        "button_url": "",
+        "button_color": "btn--neutral",
+        "button_style": "caps--large",
+        "height": "margin--medium",
+        "width": "wrapper",
+        "toppadding": "60px",
+        "bottompadding": "60px",
+        "headings_transform": "uppercase",
+        "headings_weight": "bold",
+        "preheading_color": "#ed1c24",
+        "heading_color": "#000000",
+        "text_color": "text-dark",
+        "bg_color": "#f4f5f5"
+      }
+    },
+    "33e261dd-4ff8-48af-b37a-556918e767fb": {
+      "type": "featured-posts",
+      "blocks": {
+        "template--14504092368978__33e261dd-4ff8-48af-b37a-556918e767fb-167771068874fb417c-0": {
+          "type": "featured_post",
+          "settings": {
+            "featured_post": "journal\/q-a-with-head-roaster-michelle",
+            "subheading": "Women's History Month Feature",
+            "bg_position": "center-center"
+          }
+        },
+        "c22a028f-07cd-4193-98d5-efca7e0f9cce": {
+          "type": "featured_post",
+          "settings": {
+            "featured_post": "journal\/q-a-with-kat-wholesale-manager-trainer",
+            "subheading": "Featured post",
+            "bg_position": "center-center"
+          }
+        },
+        "3b2214bd-c20c-4e04-9da2-a5efcbf5ba0e": {
+          "type": "featured_post",
+          "settings": {
+            "featured_post": "journal\/q-a-with-maureen-executive-vp",
+            "subheading": "Featured post",
+            "bg_position": "center-center"
+          }
+        },
+        "40b14259-056c-49df-af03-03b8e74bb87a": {
+          "type": "featured_post",
+          "settings": {
+            "featured_post": "journal\/q-a-with-lauren-associate-lead-roaster",
+            "subheading": "Featured post",
+            "bg_position": "center-center"
+          }
+        },
+        "bc457236-0550-4aed-9474-20f677386d88": {
+          "type": "featured_post",
+          "settings": {
+            "featured_post": "journal\/q-a-with-our-retail-team",
+            "subheading": "Featured post",
+            "bg_position": "center-center"
+          }
+        }
+      },
+      "block_order": [
+        "template--14504092368978__33e261dd-4ff8-48af-b37a-556918e767fb-167771068874fb417c-0",
+        "c22a028f-07cd-4193-98d5-efca7e0f9cce",
+        "3b2214bd-c20c-4e04-9da2-a5efcbf5ba0e",
+        "40b14259-056c-49df-af03-03b8e74bb87a",
+        "bc457236-0550-4aed-9474-20f677386d88"
+      ],
+      "settings": {
+        "show_author": false,
+        "show_date": true,
+        "show_button": true
+      }
+    },
+    "cs_flex_image_text_xCp7fw": {
+      "type": "cs-flex-image-text",
+      "blocks": {
+        "text_NaKHae": {
+          "type": "text",
+          "settings": {
+            "text": "Drinking good coffee"
+          }
+        },
+        "image_83bVkV": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/EQ_Tiger_RED_916f6202-6346-4792-8532-ae1495615b30.png"
+          }
+        },
+        "text_AnbUc6": {
+          "type": "text",
+          "settings": {
+            "text": "leads to good things."
+          }
+        }
+      },
+      "block_order": [
+        "text_NaKHae",
+        "image_83bVkV",
+        "text_AnbUc6"
+      ],
+      "name": "CS Flex Image with Text",
+      "settings": {
+        "section_background": "",
+        "section_font_color": "#ed1c24",
+        "top_margin": 0,
+        "bottom_margin": 0,
+        "top_padding": 5,
+        "bottom_padding": 2
+      }
+    }
+  },
+  "order": [
+    "c5ebfad3-5769-4c8b-b0e2-e41fa5b662d8",
+    "129eedec-c876-4287-8f19-7954baa2a07f",
+    "979c28b1-3e85-49ff-9871-1da1930e0fb0",
+    "ae786c25-1552-4d5f-90d0-e83c537f4ba5",
+    "1656920566af94eb6f",
+    "5c027e0a-8942-4eb2-932b-5ca537ffe530",
+    "6ff3e437-e481-4658-8524-ad28cb30da22",
+    "4a475f4d-5880-4977-8d79-1e3ee88d9e1b",
+    "e835db90-3240-4f81-8670-e7a9f74798fe",
+    "33e261dd-4ff8-48af-b37a-556918e767fb",
+    "cs_flex_image_text_xCp7fw"
+  ]
+}

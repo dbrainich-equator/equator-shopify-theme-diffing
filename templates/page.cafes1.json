@@ -1,1 +1,606 @@
-{"sections":{"165487180286617dcd":{"type":"section-slideshow","blocks":{"1d90ce52-eec6-4613-947c-e853041eb014":{"type":"image","settings":{"layout_slide":"full-width","bg_position":"center-center","image":"shopify:\/\/shop_images\/Visit-Our-Cafes-Equator-Coffees.jpg","mobile_image":"shopify:\/\/shop_images\/Visit-Our-Cafes-Equator-Coffees-m.jpg","overlay_opacity":0,"overlay_color":"#000000","title":"","description":"","flex_align":"align--middle-center","text_align":"inherit","content_paddings":"","text_color":"text-dark","transparent":true,"link_text":"","link":""}}},"block_order":["1d90ce52-eec6-4613-947c-e853041eb014"],"settings":{"height":"image-height","transition":"slide","arrows_style":false,"dots_style":"circle","autoplay":false,"autoplay_speed":8}},"custom_html_EhYkje":{"type":"custom-html","settings":{"html":"","show_padding":false}},"d339910c-4f51-434f-8d29-86845996d4da":{"type":"section-h1-header","settings":{"preheading":"","title":"Our Cafes","text":"<p>Select an Equator cafe below to browse our menu or get directions. Whether your craving a local pastry, a tasty specialty drink, a shot of espresso, or just a freshly roasted cup of coffee—we'd love for you to pay us a visit and stay for a while!<\/p>","preheading_size":"h2","heading_size":"h2","text_size":1,"blocks_heading_size":2,"text_columns":1,"align_text":"text-center","button_text":"Find a Cafe Near Me","button_url":"https:\/\/www.equatorcoffees.com\/pages\/cafes#location-map","button_color":"btn--primary","button_style":"hero__btn btn btn--input caps","height":"margin--small","width":"wrapper","toppadding":"60px","bottompadding":"15px","headings_transform":"uppercase","headings_weight":"bold","preheading_color":"#ed1c24","heading_color":"#ed1c24","text_color":"text-dark","bg_color":"#ffffff"}},"16551193157e15bf00":{"type":"section-image-list","blocks":{"8de8d53f-f4f5-4281-8655-c8e759845340":{"type":"image","settings":{"image":"shopify:\/\/shop_images\/Visit-Us-Marin-Equator-Coffees.jpg","heading":"Marin County","link":"https:\/\/www.equatorcoffees.com\/pages\/cafes#section-marin-county"}},"fd0d40ff-1f9b-4690-be78-32dd5f0d45bf":{"type":"image","settings":{"image":"shopify:\/\/shop_images\/Visit-Us-San-Francisco-Equator-Coffees.jpg","heading":"San Francisco","link":"https:\/\/www.equatorcoffees.com\/pages\/cafes#section-san-francisco"}},"b20257d2-d466-43f5-854f-8bd1a72ad653":{"type":"image","settings":{"image":"shopify:\/\/shop_images\/Visit-Us-Peninsula-Equator-Coffees.jpg","heading":"East Bay & Peninsula","link":"https:\/\/www.equatorcoffees.com\/pages\/cafes#section-east-bay-peninsula"}},"image_tHVYVy":{"type":"image","settings":{"image":"shopify:\/\/shop_images\/Equator-Coffees-Sonoma-Our-Cafes.jpg","heading":"Sonoma County","link":"https:\/\/www.equatorcoffees.com\/pages\/cafes#section-sonoma-county"}},"61a76ac9-ed27-4dd1-b36a-ad652b75cc75":{"type":"image","settings":{"image":"shopify:\/\/shop_images\/Visit-Us-Orange-County-Equator-Coffees.jpg","heading":"Orange County","link":"https:\/\/www.equatorcoffees.com\/pages\/cafes#section-orange-county"}}},"block_order":["8de8d53f-f4f5-4281-8655-c8e759845340","fd0d40ff-1f9b-4690-be78-32dd5f0d45bf","b20257d2-d466-43f5-854f-8bd1a72ad653","image_tHVYVy","61a76ac9-ed27-4dd1-b36a-ad652b75cc75"],"settings":{"section_heading":"","section_text":"","show_result_quantity":false}},"16551969617de9b96d":{"type":"section-cafe-list","blocks":{"83a98944-7795-4c7b-9b97-71588189f0a5":{"type":"cafe","settings":{"image":"shopify:\/\/shop_images\/Equator-Coffees-Downtown-Mill-Valley-Our-Cafes.jpg","image_hover":"shopify:\/\/shop_images\/Equator-Coffees-Downtown-Mill-Valley-Our-Cafes-Hover.jpg","heading":"Downtown Mill Valley","address":"2 Miller Avenue\nMill Valley, CA 94941\n(415) 720-7576","open_hours":"<p>Mon - Fri <strong>6am-5pm<\/strong><\/p><p>Sat - Sun <strong>7am-6pm<\/strong><\/p>","working_days":"<p>Mon | 6am-5pm<\/p><p>Tue | 6am-5pm<\/p><p>Wed | 6am-5pm<\/p><p>Thu | 6am-5pm<\/p><p>Fri | 6am-5pm<\/p><p>Sat | 7am-6pm<\/p><p>Sun | 7am-6pm<\/p>","btn_text":"visit this cafe","btn_url":"shopify:\/\/blogs\/cafes\/mill-valley"}},"80147451-82eb-45dc-b52f-a2187a29df19":{"type":"cafe","settings":{"image":"shopify:\/\/shop_images\/Equator-Coffees-Larkspur-Our-Cafes_4c3d8fc8-996f-4f59-9a20-825df3c4b684.jpg","image_hover":"shopify:\/\/shop_images\/Equator-Coffees-Larkspur-Our-Cafes-Hover.jpg","heading":"Larkspur","address":"240 Magnolia Avenue\nLarkspur, CA 94939\n(415) 720-5701","open_hours":"<p>Mon - Fri <strong>6:30am-5pm<\/strong><\/p><p>Sat - Sun <strong>7am-5pm<\/strong><\/p>","working_days":"<p>Mon | 6:30am-5pm<\/p><p>Tue | 6:30am-5pm<\/p><p>Wed | 6:30am-5pm<\/p><p>Thu | 6:30am-5pm<\/p><p>Fri | 6:30am-5pm<\/p><p>Sat | 7:00am-5pm<\/p><p>Sun | 7:00am-5pm<\/p>","btn_text":"visit this cafe","btn_url":"shopify:\/\/blogs\/cafes\/larkspur"}},"6fbd9ef0-08a3-4d86-b71c-ad14dd617fb0":{"type":"cafe","settings":{"image":"shopify:\/\/shop_images\/Equator-Coffees-Proof-Lab-Our-Cafes_78089749-c43e-42be-9fd0-f63a1be9d015.jpg","image_hover":"shopify:\/\/shop_images\/Equator-Coffees-Proof-Lab-Our-Cafes-Hover.jpg","heading":"Proof Lab","address":"244 Shoreline Highway\nMill Valley, CA 94941\n(415) 209-3733","open_hours":"<p>Mon - Fri <strong>6:30am-5pm<\/strong><\/p><p>Sat - Sun <strong>6:30am-5pm<\/strong><\/p>","working_days":"<p>Mon | 6:30am-5pm<\/p><p>Tue | 6:30am-5pm<\/p><p>Wed | 6:30am-5pm<\/p><p>Thu | 6:30am-5pm<\/p><p>Fri | 6:30am-5pm<\/p><p>Sat | 6:30am-5pm<\/p><p>Sun | 6:30am-5pm<\/p>","btn_text":"visit this cafe","btn_url":"shopify:\/\/blogs\/cafes\/proof-lab"}},"09bdda59-2dd5-4166-9aa4-95232571026b":{"type":"cafe","settings":{"image":"shopify:\/\/shop_images\/Equator-Coffees-Sausalito-Our-Cafes.jpg","image_hover":"shopify:\/\/shop_images\/Equator-Coffees-Sausalito-Our-Cafes-Hover.jpg","heading":"Sausalito","address":"1201 Bridgeway\nSausalito, CA 94965\n(415) 729-9656","open_hours":"<p>Mon - Fri <strong>7:30am-5pm<\/strong><\/p><p>Sat - Sun <strong>7:30am-5pm<\/strong><\/p>","working_days":"<p>Mon | 7:30am-5pm<\/p><p>Tue | 7:30am-5pm<\/p><p>Wed | 7:30am-5pm<\/p><p>Thu | 7:30am-5pm<\/p><p>Fri | 7:30am-5pm<\/p><p>Sat | 7:30am-5pm<\/p><p>Sun | 7:30am-5pm<\/p>","btn_text":"visit this cafe","btn_url":"shopify:\/\/blogs\/cafes\/sausalito"}}},"block_order":["83a98944-7795-4c7b-9b97-71588189f0a5","80147451-82eb-45dc-b52f-a2187a29df19","6fbd9ef0-08a3-4d86-b71c-ad14dd617fb0","09bdda59-2dd5-4166-9aa4-95232571026b"],"settings":{"section_heading":"Marin County","show_locations_quantity":true,"add_top_spacing":false,"add_bottom_spacing":true}},"165528352510e33aef":{"type":"section-cafe-list","blocks":{"e9047808-17fd-4b74-8ed0-8b92cdb92b62":{"type":"cafe","settings":{"image":"shopify:\/\/shop_images\/Equator-Coffees-Round-House-Our-Cafes.jpg","image_hover":"shopify:\/\/shop_images\/Equator-Coffees-Round-House-Our-Cafes-Hover.jpg","heading":"Round House at the Golden Gate Bridge","address":"Golden Gate Bridge Plaza\nSan Francisco, CA 94129\n(415) 603-0366","open_hours":"<p>Mon - Fri <strong>9am-5pm<\/strong><\/p><p>Sat - Sun <strong>8am-6pm<\/strong><\/p>","working_days":"<p>Mon | 9am-5pm<\/p><p>Tue | 9am-5pm<\/p><p>Wed | 9am-5pm<\/p><p>Thu | 9am-5pm<\/p><p>Fri | 9am-5pm<\/p><p>Sat | 8am-6pm<\/p><p>Sun | 8am-6pm<\/p>","btn_text":"visit this cafe","btn_url":"shopify:\/\/blogs\/cafes\/round-house"}},"c2635f70-53ff-4b5b-8818-fa3639f8f658":{"type":"cafe","settings":{"image":"shopify:\/\/shop_images\/Equator-Coffees-Fort-Mason-Our-Cafes.jpg","image_hover":"shopify:\/\/shop_images\/Equator-Coffees-Fort-Mason-Our-Cafes-Hover.jpg","heading":"Fort Mason","address":"2 Marina Blvd.\nFort Mason Center Gatehouse\nSan Francisco, CA 94123\n(415) 720-1461","open_hours":"<p>Mon - Fri <strong>6:30am-5pm<\/strong><\/p><p>Sat - Sun <strong>7am-5pm<\/strong><\/p>","working_days":"<p>Mon | 6:30am-5pm<\/p><p>Tue | 6:30am-5pm<\/p><p>Wed | 6:30am-5pm<\/p><p>Thu | 6:30am-5pm<\/p><p>Fri | 6:30am-5pm<\/p><p>Sat | 7am-5pm<\/p><p>Sun | 7am-5pm<\/p>","btn_text":"visit this cafe","btn_url":"shopify:\/\/blogs\/cafes\/fort-mason"}},"b77bf182-9530-4bfc-8e4e-acc5769ba3a8":{"type":"cafe","settings":{"image":"shopify:\/\/shop_images\/Equator-Coffees-SOMA-Our-Cafes.jpg","image_hover":"shopify:\/\/shop_images\/Equator-Coffees-SOMA-Our-Cafes-Hover.jpg","heading":"SOMA","address":"222 2nd St.\nSan Francisco, CA 94105\n(415) 720-7871","open_hours":"<p>Mon - Fri <strong>CLOSED<\/strong><\/p><p>Tue - Fri <strong>8am-3:30pm<\/strong><\/p><p>Sat - Sun <strong>CLOSED<\/strong><\/p>","working_days":"<p>Mon | closed<\/p><p>Tue | 8am-3:30pm<\/p><p>Wed | 8am-3:30pm<\/p><p>Thu | 8am-3:30pm<\/p><p>Fri | 8am-3:30pm<\/p><p>Sat | closed<\/p><p>Sun | closed<\/p>","btn_text":"visit this cafe","btn_url":"shopify:\/\/blogs\/cafes\/soma"}}},"block_order":["e9047808-17fd-4b74-8ed0-8b92cdb92b62","c2635f70-53ff-4b5b-8818-fa3639f8f658","b77bf182-9530-4bfc-8e4e-acc5769ba3a8"],"settings":{"section_heading":"San Francisco","show_locations_quantity":true,"add_top_spacing":true,"add_bottom_spacing":true}},"1655283972225df8d2":{"type":"section-cafe-list","blocks":{"4222edb3-7bf6-46c5-a4af-c80499105752":{"type":"cafe","settings":{"image":"shopify:\/\/shop_images\/Equator-Coffees-Lake-Merritt-Our-Cafes.jpg","image_hover":"shopify:\/\/shop_images\/Equator-Coffees-Lake-Merritt-Our-Cafes-Hover.jpg","heading":"Lake Merritt","address":"175 Bay Place\nOakland, CA 94610\n(510) 828-1536","open_hours":"<p>Mon - Fri <strong>6:30am-4pm<\/strong><\/p><p>Sat - Sun <strong>6:30am-4pm<\/strong><\/p>","working_days":"<p>Mon | 6:30am-4pm<\/p><p>Tue | 6:30am-4pm<\/p><p>Wed | 6:30am-4pm<\/p><p>Thu | 6:30am-4pm<\/p><p>Fri | 6:30am-4pm <\/p><p>Sat | 6:30am-4pm<\/p><p>Sun | 6:30am-4pm<\/p>","btn_text":"visit this cafe","btn_url":"shopify:\/\/blogs\/cafes\/lake-merritt"}},"cafe_iP7Wkh":{"type":"cafe","settings":{"image":"shopify:\/\/shop_images\/Equator-Coffees-Burlingame-Our-Cafes.jpg","image_hover":"shopify:\/\/shop_images\/Equator-Coffees-Burlingame-Our-Cafes-Hover.jpg","heading":"Burlingame","address":"312 Airport Blvd.\nBurlingame, CA 94010\n(650) 203-3467","open_hours":"<p>Mon - Fri <strong>7am-5pm<\/strong><\/p><p>Sat - Sun <strong>7am-5pm<\/strong><\/p>","working_days":"<p>Mon | 7am-5pm<\/p><p>Tue | 7am-5pm<\/p><p>Wed | 7am-5pm<\/p><p>Thu | 7am-5pm<\/p><p>Fri | 7am-5pm<\/p><p>Sat | 7am-5pm<\/p><p>Sun | 7am-5pm<\/p>","btn_text":"visit this cafe","btn_url":"shopify:\/\/blogs\/cafes\/burlingame"}}},"block_order":["4222edb3-7bf6-46c5-a4af-c80499105752","cafe_iP7Wkh"],"settings":{"section_heading":"East Bay & Peninsula","show_locations_quantity":true,"add_top_spacing":true,"add_bottom_spacing":true}},"section_cafe_list_mdqRkd":{"type":"section-cafe-list","blocks":{"cafe_Cehgey":{"type":"cafe","settings":{"image":"shopify:\/\/shop_images\/Equator-Coffees-Sonoma-Our-Cafes.jpg","image_hover":"shopify:\/\/shop_images\/Equator-Coffees-Sonoma-Our-Cafes-Hover.jpg","heading":"Sonoma","address":"201 W Napa St, Ste 5\nSonoma, CA 95476\n(707) 775-9500","open_hours":"<p>Mon - Fri <strong>6:30am-5:00pm<\/strong><\/p><p>Sat - Sun <strong>6:30am-5:00pm<\/strong><\/p>","working_days":"<p>Mon | 6:30am-5:00pm<\/p><p>Tue | 6:30am-5:00pm<\/p><p>Wed | 6:30am-5:00pm<\/p><p>Thu | 6:30am-5:00pm<\/p><p>Fri | 6:30am-5:00pm<\/p><p>Sat | 6:30am-5:00pm<\/p><p>Sun | 6:30am-5:00pm<\/p>","btn_text":"visit this cafe","btn_url":"shopify:\/\/blogs\/cafes\/sonoma"}}},"block_order":["cafe_Cehgey"],"name":"Cafe list","settings":{"section_heading":"Sonoma County","show_locations_quantity":true,"add_top_spacing":true,"add_bottom_spacing":true}},"16552847955645742b":{"type":"section-cafe-list","blocks":{"bf91c525-84e9-4d80-b66f-4933c5734a67":{"type":"cafe","disabled":true,"settings":{"image":"shopify:\/\/shop_images\/Equator-Coffees-Culver-City-Our-Cafes.jpg","image_hover":"shopify:\/\/shop_images\/Equator-Coffees-Culver-City-Our-Cafes-Hover.jpg","heading":"Culver City","address":"8900 Venice Blvd. #105\nLos Angeles, CA 90232\n(424) 603-4209","open_hours":"<p>Mon - Fri <strong>7:30am-3:00pm<\/strong><\/p><p>Sat - Sun <strong>7:30am-3:00pm<\/strong><\/p>","working_days":"<p>Mon | 7:30am-3:00pm<\/p><p>Tue | 7:30am-3:00pm<\/p><p>Wed | 7:30am-3:00pm<\/p><p>Thu | 7:30am-3:00pm<\/p><p>Fri | 7:30am-3:00pm<\/p><p>Sat | 7:30am-3:00pm<\/p><p>Sun | 7:30am-3:00pm<\/p>","btn_text":"visit this cafe","btn_url":"shopify:\/\/blogs\/cafes\/culver-city"}},"cafe_DLdFVB":{"type":"cafe","settings":{"image":"shopify:\/\/shop_images\/Equator-Coffees-Laguna-Beach-Our-Cafes.jpg","image_hover":"shopify:\/\/shop_images\/Equator-Coffees-Laguna-Beach-Our-Cafes-Hover.jpg","heading":"Laguna Beach","address":"160 South Coast Highway\nLaguna Beach, CA 92651\n(949) 424-9410","open_hours":"<p>Mon - Fri <strong>7:30am-3pm<\/strong><\/p><p>Sat - Sun <strong>7:30am-3pm<\/strong><\/p>","working_days":"<p>Mon | 7:30am-3:00pm<\/p><p>Tue | 7:30am-3:00pm<\/p><p>Wed | 7:30am-3:00pm<\/p><p>Thu | 7:30am-3:00pm<\/p><p>Fri | 7:30am-3:00pm<\/p><p>Sat | 7:30am-3:00pm<\/p><p>Sun | 7:30am-3:00pm<\/p>","btn_text":"visit this cafe","btn_url":"shopify:\/\/blogs\/cafes\/laguna-beach"}}},"block_order":["bf91c525-84e9-4d80-b66f-4933c5734a67","cafe_DLdFVB"],"settings":{"section_heading":"Orange County","show_locations_quantity":true,"add_top_spacing":true,"add_bottom_spacing":true}},"165511938352376874":{"type":"section-custom-content","blocks":{"165511938301b8e5f9-1":{"type":"text","settings":{"subheading":"","title":"join the team","text":"<p>Love coffee as much as we do?<\/p><p>We'd love to meet you!<\/p>","text_size":2,"text_columns":1,"align_text":"text-left","text_color":"text-dark","bg_color":"#f8f8f8","button_text":"view open positions","button_url":"shopify:\/\/pages\/career-opportunities","button_color":"btn--primary","button_style":"hero__btn btn btn--large"}},"165511938301b8e5f9-0":{"type":"image","settings":{"image":"shopify:\/\/shop_images\/Miller-Barista-Careers-Equator-Coffees.jpg","bg_position":"center-center","overlay_opacity":0,"overlay_color":"#000000","title":"","description":"","flex_align":"align--middle-center","text_color":"text-light","transparent":true,"link_text":"","link":"","button_color":"btn--white","button_style":"hero__btn btn btn--large btn--outline caps"}}},"block_order":["165511938301b8e5f9-1","165511938301b8e5f9-0"],"custom_css":[],"settings":{"height":"image-height","padding":false,"padding_bottom":true,"borders":false,"wrapper":false}},"custom_html_Ppjeat":{"type":"custom-html","settings":{"html":"<span id=\"location-map\"><\/span>","show_padding":false}},"16563371244c9e182b":{"type":"store-locator","settings":{"custom_liquid":"<!-- Start Stockist.co widget -->\n<div data-stockist-widget-tag=\"u12637\">Loading store locator\nfrom <a href=\"https:\/\/stockist.co\">Stockist store locator<\/a>...<\/div>\n<script>\n  (function(s,t,o,c,k){c=s.createElement(t);c.src=o;c.async=1;\n  k=s.getElementsByTagName(t)[0];k.parentNode.insertBefore(c,k);\n  })(document,'script','\/\/stockist.co\/embed\/v1\/widget.min.js');\n<\/script>\n<!-- End Stockist.co widget -->","heading":"Find Equator Cafes Near Me","locations_number":""}},"16551325283f2722b0":{"type":"section-custom-content","blocks":{"1655132528ae9eb112-0":{"type":"image","settings":{"image":"shopify:\/\/shop_images\/20210106_EquatorCoffees_Subscrip_1.png","bg_position":"center-center","overlay_opacity":0,"overlay_color":"#000000","title":"","description":"","flex_align":"align--middle-center","text_color":"text-light","transparent":true,"link_text":"","link":"","button_color":"btn--white","button_style":"hero__btn btn btn--large btn--outline caps"}},"1655132528ae9eb112-1":{"type":"text","settings":{"subheading":"","title":"bring equator home","text":"<p>Can't make it to one of our cafes? Subscribe and receive all of your favorite coffee delivered fresh, straight to your doorstep.<\/p>","text_size":2,"text_columns":1,"align_text":"text-left","text_color":"text-dark","bg_color":"#f8f8f8","button_text":"shop now","button_url":"shopify:\/\/collections\/coffee-subscriptions","button_color":"btn--primary","button_style":"hero__btn btn btn--large"}}},"block_order":["1655132528ae9eb112-0","1655132528ae9eb112-1"],"disabled":true,"settings":{"height":"image-height","padding":false,"padding_bottom":false,"borders":false,"wrapper":false}},"section_image_with_text_reLbXP":{"type":"section-image-with-text","blocks":{"text_cwETwR":{"type":"text","settings":{"content_settings":"","preheading":"","title":"Bring Equator Home","text":"<p>Can't make it to one of our cafes? Get your favorite coffee delivered: freshly roasted and straight to your doorstep.<\/p>","preheading_size":"h6","heading_size":"h2","text_size":3,"text_columns":1,"align_text":"text-left","padding":"","padding_top":"","content_vertical_position":"","text_color":"text-dark","preheading_color":"#000000","heading_color":"#000000","bg_color":"#ffffff","button_text":"shop our coffees","button_url":"shopify:\/\/collections\/best-sellers","button_color":"btn--primary","button_style":"hero__btn btn btn--large"}},"image_kwmFCC":{"type":"image","settings":{"image":"shopify:\/\/shop_images\/20240228_Core_Pack_Shoot-0681_SUBCRIPTION_2.jpg","image_with":"section-one-half","bg_position":"center-center","margin_left":0,"margin_right":0,"overlay_opacity":0,"overlay_color":"#000000","text_under_image":false,"title":"","heading_size":"h1","description":"","flex_align":"align--middle-center","text_color":"text-light","transparent":true,"link_text":"","product_for_link":"","btn_text_transform":"uppercase","link":"","button_color":"btn--white","button_style":"hero__btn btn btn--large btn--outline caps"}}},"block_order":["text_cwETwR","image_kwmFCC"],"name":"Image with text","settings":{"height":"screen-height-one-half","padding":"none","borders":false,"wrapper":false}},"cs_flex_image_text_kEDKxa":{"type":"cs-flex-image-text","blocks":{"text_rDrHhz":{"type":"text","settings":{"text":"Drinking good coffee"}},"image_WbMQ9z":{"type":"image","settings":{"image":"shopify:\/\/shop_images\/EQ_Tiger_RED_916f6202-6346-4792-8532-ae1495615b30.png"}},"text_RHaknc":{"type":"text","settings":{"text":"leads to good things."}}},"block_order":["text_rDrHhz","image_WbMQ9z","text_RHaknc"],"name":"CS Flex Image with Text","settings":{"section_background":"","section_font_color":"#ed1c24","top_margin":0,"bottom_margin":0,"top_padding":5,"bottom_padding":2}}},"order":["165487180286617dcd","custom_html_EhYkje","d339910c-4f51-434f-8d29-86845996d4da","16551193157e15bf00","16551969617de9b96d","165528352510e33aef","1655283972225df8d2","section_cafe_list_mdqRkd","16552847955645742b","165511938352376874","custom_html_Ppjeat","16563371244c9e182b","16551325283f2722b0","section_image_with_text_reLbXP","cs_flex_image_text_kEDKxa"]}
+{
+  "sections": {
+    "165487180286617dcd": {
+      "type": "section-slideshow",
+      "blocks": {
+        "1d90ce52-eec6-4613-947c-e853041eb014": {
+          "type": "image",
+          "settings": {
+            "layout_slide": "full-width",
+            "bg_position": "center-center",
+            "image": "shopify:\/\/shop_images\/Visit-Our-Cafes-Equator-Coffees.jpg",
+            "mobile_image": "shopify:\/\/shop_images\/Visit-Our-Cafes-Equator-Coffees-m.jpg",
+            "overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "title": "",
+            "description": "",
+            "flex_align": "align--middle-center",
+            "text_align": "inherit",
+            "content_paddings": "",
+            "text_color": "text-dark",
+            "transparent": true,
+            "link_text": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "1d90ce52-eec6-4613-947c-e853041eb014"
+      ],
+      "settings": {
+        "height": "image-height",
+        "transition": "slide",
+        "arrows_style": false,
+        "dots_style": "circle",
+        "autoplay": false,
+        "autoplay_speed": 8
+      }
+    },
+    "custom_html_EhYkje": {
+      "type": "custom-html",
+      "settings": {
+        "html": "",
+        "show_padding": false
+      }
+    },
+    "d339910c-4f51-434f-8d29-86845996d4da": {
+      "type": "section-h1-header",
+      "settings": {
+        "preheading": "",
+        "title": "Our Cafes",
+        "text": "<p>Select an Equator cafe below to browse our menu or get directions. Whether your craving a local pastry, a tasty specialty drink, a shot of espresso, or just a freshly roasted cup of coffee—we'd love for you to pay us a visit and stay for a while!<\/p>",
+        "preheading_size": "h2",
+        "heading_size": "h2",
+        "text_size": 1,
+        "blocks_heading_size": 2,
+        "text_columns": 1,
+        "align_text": "text-center",
+        "button_text": "Find a Cafe Near Me",
+        "button_url": "https:\/\/www.equatorcoffees.com\/pages\/cafes#location-map",
+        "button_color": "btn--primary",
+        "button_style": "hero__btn btn btn--input caps",
+        "height": "margin--small",
+        "width": "wrapper",
+        "toppadding": "60px",
+        "bottompadding": "15px",
+        "headings_transform": "uppercase",
+        "headings_weight": "bold",
+        "preheading_color": "#ed1c24",
+        "heading_color": "#ed1c24",
+        "text_color": "text-dark",
+        "bg_color": "#ffffff"
+      }
+    },
+    "16551193157e15bf00": {
+      "type": "section-image-list",
+      "blocks": {
+        "8de8d53f-f4f5-4281-8655-c8e759845340": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Visit-Us-Marin-Equator-Coffees.jpg",
+            "heading": "Marin County",
+            "link": "https:\/\/www.equatorcoffees.com\/pages\/cafes#section-marin-county"
+          }
+        },
+        "fd0d40ff-1f9b-4690-be78-32dd5f0d45bf": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Visit-Us-San-Francisco-Equator-Coffees.jpg",
+            "heading": "San Francisco",
+            "link": "https:\/\/www.equatorcoffees.com\/pages\/cafes#section-san-francisco"
+          }
+        },
+        "b20257d2-d466-43f5-854f-8bd1a72ad653": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Visit-Us-Peninsula-Equator-Coffees.jpg",
+            "heading": "East Bay & Peninsula",
+            "link": "https:\/\/www.equatorcoffees.com\/pages\/cafes#section-east-bay-peninsula"
+          }
+        },
+        "image_tHVYVy": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Equator-Coffees-Sonoma-Our-Cafes.jpg",
+            "heading": "Sonoma County",
+            "link": "https:\/\/www.equatorcoffees.com\/pages\/cafes#section-sonoma-county"
+          }
+        },
+        "61a76ac9-ed27-4dd1-b36a-ad652b75cc75": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Visit-Us-Orange-County-Equator-Coffees.jpg",
+            "heading": "Orange County",
+            "link": "https:\/\/www.equatorcoffees.com\/pages\/cafes#section-orange-county"
+          }
+        }
+      },
+      "block_order": [
+        "8de8d53f-f4f5-4281-8655-c8e759845340",
+        "fd0d40ff-1f9b-4690-be78-32dd5f0d45bf",
+        "b20257d2-d466-43f5-854f-8bd1a72ad653",
+        "image_tHVYVy",
+        "61a76ac9-ed27-4dd1-b36a-ad652b75cc75"
+      ],
+      "settings": {
+        "section_heading": "",
+        "section_text": "",
+        "show_result_quantity": false
+      }
+    },
+    "16551969617de9b96d": {
+      "type": "section-cafe-list",
+      "blocks": {
+        "83a98944-7795-4c7b-9b97-71588189f0a5": {
+          "type": "cafe",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Equator-Coffees-Downtown-Mill-Valley-Our-Cafes.jpg",
+            "image_hover": "shopify:\/\/shop_images\/Equator-Coffees-Downtown-Mill-Valley-Our-Cafes-Hover.jpg",
+            "heading": "Downtown Mill Valley",
+            "address": "2 Miller Avenue\nMill Valley, CA 94941\n(415) 720-7576",
+            "open_hours": "<p>Mon - Fri <strong>6am-5pm<\/strong><\/p><p>Sat - Sun <strong>7am-6pm<\/strong><\/p>",
+            "working_days": "<p>Mon | 6am-5pm<\/p><p>Tue | 6am-5pm<\/p><p>Wed | 6am-5pm<\/p><p>Thu | 6am-5pm<\/p><p>Fri | 6am-5pm<\/p><p>Sat | 7am-6pm<\/p><p>Sun | 7am-6pm<\/p>",
+            "btn_text": "visit this cafe",
+            "btn_url": "shopify:\/\/blogs\/cafes\/mill-valley"
+          }
+        },
+        "80147451-82eb-45dc-b52f-a2187a29df19": {
+          "type": "cafe",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Equator-Coffees-Larkspur-Our-Cafes_4c3d8fc8-996f-4f59-9a20-825df3c4b684.jpg",
+            "image_hover": "shopify:\/\/shop_images\/Equator-Coffees-Larkspur-Our-Cafes-Hover.jpg",
+            "heading": "Larkspur",
+            "address": "240 Magnolia Avenue\nLarkspur, CA 94939\n(415) 720-5701",
+            "open_hours": "<p>Mon - Fri <strong>6:30am-5pm<\/strong><\/p><p>Sat - Sun <strong>7am-5pm<\/strong><\/p>",
+            "working_days": "<p>Mon | 6:30am-5pm<\/p><p>Tue | 6:30am-5pm<\/p><p>Wed | 6:30am-5pm<\/p><p>Thu | 6:30am-5pm<\/p><p>Fri | 6:30am-5pm<\/p><p>Sat | 7:00am-5pm<\/p><p>Sun | 7:00am-5pm<\/p>",
+            "btn_text": "visit this cafe",
+            "btn_url": "shopify:\/\/blogs\/cafes\/larkspur"
+          }
+        },
+        "6fbd9ef0-08a3-4d86-b71c-ad14dd617fb0": {
+          "type": "cafe",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Equator-Coffees-Proof-Lab-Our-Cafes_78089749-c43e-42be-9fd0-f63a1be9d015.jpg",
+            "image_hover": "shopify:\/\/shop_images\/Equator-Coffees-Proof-Lab-Our-Cafes-Hover.jpg",
+            "heading": "Proof Lab",
+            "address": "244 Shoreline Highway\nMill Valley, CA 94941\n(415) 209-3733",
+            "open_hours": "<p>Mon - Fri <strong>6:30am-5pm<\/strong><\/p><p>Sat - Sun <strong>6:30am-5pm<\/strong><\/p>",
+            "working_days": "<p>Mon | 6:30am-5pm<\/p><p>Tue | 6:30am-5pm<\/p><p>Wed | 6:30am-5pm<\/p><p>Thu | 6:30am-5pm<\/p><p>Fri | 6:30am-5pm<\/p><p>Sat | 6:30am-5pm<\/p><p>Sun | 6:30am-5pm<\/p>",
+            "btn_text": "visit this cafe",
+            "btn_url": "shopify:\/\/blogs\/cafes\/proof-lab"
+          }
+        },
+        "09bdda59-2dd5-4166-9aa4-95232571026b": {
+          "type": "cafe",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Equator-Coffees-Sausalito-Our-Cafes.jpg",
+            "image_hover": "shopify:\/\/shop_images\/Equator-Coffees-Sausalito-Our-Cafes-Hover.jpg",
+            "heading": "Sausalito",
+            "address": "1201 Bridgeway\nSausalito, CA 94965\n(415) 729-9656",
+            "open_hours": "<p>Mon - Fri <strong>7:30am-5pm<\/strong><\/p><p>Sat - Sun <strong>7:30am-5pm<\/strong><\/p>",
+            "working_days": "<p>Mon | 7:30am-5pm<\/p><p>Tue | 7:30am-5pm<\/p><p>Wed | 7:30am-5pm<\/p><p>Thu | 7:30am-5pm<\/p><p>Fri | 7:30am-5pm<\/p><p>Sat | 7:30am-5pm<\/p><p>Sun | 7:30am-5pm<\/p>",
+            "btn_text": "visit this cafe",
+            "btn_url": "shopify:\/\/blogs\/cafes\/sausalito"
+          }
+        }
+      },
+      "block_order": [
+        "83a98944-7795-4c7b-9b97-71588189f0a5",
+        "80147451-82eb-45dc-b52f-a2187a29df19",
+        "6fbd9ef0-08a3-4d86-b71c-ad14dd617fb0",
+        "09bdda59-2dd5-4166-9aa4-95232571026b"
+      ],
+      "settings": {
+        "section_heading": "Marin County",
+        "show_locations_quantity": true,
+        "add_top_spacing": false,
+        "add_bottom_spacing": true
+      }
+    },
+    "165528352510e33aef": {
+      "type": "section-cafe-list",
+      "blocks": {
+        "e9047808-17fd-4b74-8ed0-8b92cdb92b62": {
+          "type": "cafe",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Equator-Coffees-Round-House-Our-Cafes.jpg",
+            "image_hover": "shopify:\/\/shop_images\/Equator-Coffees-Round-House-Our-Cafes-Hover.jpg",
+            "heading": "Round House at the Golden Gate Bridge",
+            "address": "Golden Gate Bridge Plaza\nSan Francisco, CA 94129\n(415) 603-0366",
+            "open_hours": "<p>Mon - Fri <strong>9am-5pm<\/strong><\/p><p>Sat - Sun <strong>8am-6pm<\/strong><\/p>",
+            "working_days": "<p>Mon | 9am-5pm<\/p><p>Tue | 9am-5pm<\/p><p>Wed | 9am-5pm<\/p><p>Thu | 9am-5pm<\/p><p>Fri | 9am-5pm<\/p><p>Sat | 8am-6pm<\/p><p>Sun | 8am-6pm<\/p>",
+            "btn_text": "visit this cafe",
+            "btn_url": "shopify:\/\/blogs\/cafes\/round-house"
+          }
+        },
+        "c2635f70-53ff-4b5b-8818-fa3639f8f658": {
+          "type": "cafe",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Equator-Coffees-Fort-Mason-Our-Cafes.jpg",
+            "image_hover": "shopify:\/\/shop_images\/Equator-Coffees-Fort-Mason-Our-Cafes-Hover.jpg",
+            "heading": "Fort Mason",
+            "address": "2 Marina Blvd.\nFort Mason Center Gatehouse\nSan Francisco, CA 94123\n(415) 720-1461",
+            "open_hours": "<p>Mon - Fri <strong>6:30am-5pm<\/strong><\/p><p>Sat - Sun <strong>7am-5pm<\/strong><\/p>",
+            "working_days": "<p>Mon | 6:30am-5pm<\/p><p>Tue | 6:30am-5pm<\/p><p>Wed | 6:30am-5pm<\/p><p>Thu | 6:30am-5pm<\/p><p>Fri | 6:30am-5pm<\/p><p>Sat | 7am-5pm<\/p><p>Sun | 7am-5pm<\/p>",
+            "btn_text": "visit this cafe",
+            "btn_url": "shopify:\/\/blogs\/cafes\/fort-mason"
+          }
+        },
+        "b77bf182-9530-4bfc-8e4e-acc5769ba3a8": {
+          "type": "cafe",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Equator-Coffees-SOMA-Our-Cafes.jpg",
+            "image_hover": "shopify:\/\/shop_images\/Equator-Coffees-SOMA-Our-Cafes-Hover.jpg",
+            "heading": "SOMA",
+            "address": "222 2nd St.\nSan Francisco, CA 94105\n(415) 720-7871",
+            "open_hours": "<p>Mon - Fri <strong>CLOSED<\/strong><\/p><p>Tue - Fri <strong>8am-3:30pm<\/strong><\/p><p>Sat - Sun <strong>CLOSED<\/strong><\/p>",
+            "working_days": "<p>Mon | closed<\/p><p>Tue | 8am-3:30pm<\/p><p>Wed | 8am-3:30pm<\/p><p>Thu | 8am-3:30pm<\/p><p>Fri | 8am-3:30pm<\/p><p>Sat | closed<\/p><p>Sun | closed<\/p>",
+            "btn_text": "visit this cafe",
+            "btn_url": "shopify:\/\/blogs\/cafes\/soma"
+          }
+        }
+      },
+      "block_order": [
+        "e9047808-17fd-4b74-8ed0-8b92cdb92b62",
+        "c2635f70-53ff-4b5b-8818-fa3639f8f658",
+        "b77bf182-9530-4bfc-8e4e-acc5769ba3a8"
+      ],
+      "settings": {
+        "section_heading": "San Francisco",
+        "show_locations_quantity": true,
+        "add_top_spacing": true,
+        "add_bottom_spacing": true
+      }
+    },
+    "1655283972225df8d2": {
+      "type": "section-cafe-list",
+      "blocks": {
+        "4222edb3-7bf6-46c5-a4af-c80499105752": {
+          "type": "cafe",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Equator-Coffees-Lake-Merritt-Our-Cafes.jpg",
+            "image_hover": "shopify:\/\/shop_images\/Equator-Coffees-Lake-Merritt-Our-Cafes-Hover.jpg",
+            "heading": "Lake Merritt",
+            "address": "175 Bay Place\nOakland, CA 94610\n(510) 828-1536",
+            "open_hours": "<p>Mon - Fri <strong>6:30am-4pm<\/strong><\/p><p>Sat - Sun <strong>6:30am-4pm<\/strong><\/p>",
+            "working_days": "<p>Mon | 6:30am-4pm<\/p><p>Tue | 6:30am-4pm<\/p><p>Wed | 6:30am-4pm<\/p><p>Thu | 6:30am-4pm<\/p><p>Fri | 6:30am-4pm <\/p><p>Sat | 6:30am-4pm<\/p><p>Sun | 6:30am-4pm<\/p>",
+            "btn_text": "visit this cafe",
+            "btn_url": "shopify:\/\/blogs\/cafes\/lake-merritt"
+          }
+        },
+        "cafe_iP7Wkh": {
+          "type": "cafe",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Equator-Coffees-Burlingame-Our-Cafes.jpg",
+            "image_hover": "shopify:\/\/shop_images\/Equator-Coffees-Burlingame-Our-Cafes-Hover.jpg",
+            "heading": "Burlingame",
+            "address": "312 Airport Blvd.\nBurlingame, CA 94010\n(650) 203-3467",
+            "open_hours": "<p>Mon - Fri <strong>7am-5pm<\/strong><\/p><p>Sat - Sun <strong>7am-5pm<\/strong><\/p>",
+            "working_days": "<p>Mon | 7am-5pm<\/p><p>Tue | 7am-5pm<\/p><p>Wed | 7am-5pm<\/p><p>Thu | 7am-5pm<\/p><p>Fri | 7am-5pm<\/p><p>Sat | 7am-5pm<\/p><p>Sun | 7am-5pm<\/p>",
+            "btn_text": "visit this cafe",
+            "btn_url": "shopify:\/\/blogs\/cafes\/burlingame"
+          }
+        }
+      },
+      "block_order": [
+        "4222edb3-7bf6-46c5-a4af-c80499105752",
+        "cafe_iP7Wkh"
+      ],
+      "settings": {
+        "section_heading": "East Bay & Peninsula",
+        "show_locations_quantity": true,
+        "add_top_spacing": true,
+        "add_bottom_spacing": true
+      }
+    },
+    "section_cafe_list_mdqRkd": {
+      "type": "section-cafe-list",
+      "blocks": {
+        "cafe_Cehgey": {
+          "type": "cafe",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Equator-Coffees-Sonoma-Our-Cafes.jpg",
+            "image_hover": "shopify:\/\/shop_images\/Equator-Coffees-Sonoma-Our-Cafes-Hover.jpg",
+            "heading": "Sonoma",
+            "address": "201 W Napa St, Ste 5\nSonoma, CA 95476\n(707) 775-9500",
+            "open_hours": "<p>Mon - Fri <strong>6:30am-5:00pm<\/strong><\/p><p>Sat - Sun <strong>6:30am-5:00pm<\/strong><\/p>",
+            "working_days": "<p>Mon | 6:30am-5:00pm<\/p><p>Tue | 6:30am-5:00pm<\/p><p>Wed | 6:30am-5:00pm<\/p><p>Thu | 6:30am-5:00pm<\/p><p>Fri | 6:30am-5:00pm<\/p><p>Sat | 6:30am-5:00pm<\/p><p>Sun | 6:30am-5:00pm<\/p>",
+            "btn_text": "visit this cafe",
+            "btn_url": "shopify:\/\/blogs\/cafes\/sonoma"
+          }
+        }
+      },
+      "block_order": [
+        "cafe_Cehgey"
+      ],
+      "name": "Cafe list",
+      "settings": {
+        "section_heading": "Sonoma County",
+        "show_locations_quantity": true,
+        "add_top_spacing": true,
+        "add_bottom_spacing": true
+      }
+    },
+    "16552847955645742b": {
+      "type": "section-cafe-list",
+      "blocks": {
+        "bf91c525-84e9-4d80-b66f-4933c5734a67": {
+          "type": "cafe",
+          "disabled": true,
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Equator-Coffees-Culver-City-Our-Cafes.jpg",
+            "image_hover": "shopify:\/\/shop_images\/Equator-Coffees-Culver-City-Our-Cafes-Hover.jpg",
+            "heading": "Culver City",
+            "address": "8900 Venice Blvd. #105\nLos Angeles, CA 90232\n(424) 603-4209",
+            "open_hours": "<p>Mon - Fri <strong>7:30am-3:00pm<\/strong><\/p><p>Sat - Sun <strong>7:30am-3:00pm<\/strong><\/p>",
+            "working_days": "<p>Mon | 7:30am-3:00pm<\/p><p>Tue | 7:30am-3:00pm<\/p><p>Wed | 7:30am-3:00pm<\/p><p>Thu | 7:30am-3:00pm<\/p><p>Fri | 7:30am-3:00pm<\/p><p>Sat | 7:30am-3:00pm<\/p><p>Sun | 7:30am-3:00pm<\/p>",
+            "btn_text": "visit this cafe",
+            "btn_url": "shopify:\/\/blogs\/cafes\/culver-city"
+          }
+        },
+        "cafe_DLdFVB": {
+          "type": "cafe",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Equator-Coffees-Laguna-Beach-Our-Cafes.jpg",
+            "image_hover": "shopify:\/\/shop_images\/Equator-Coffees-Laguna-Beach-Our-Cafes-Hover.jpg",
+            "heading": "Laguna Beach",
+            "address": "160 South Coast Highway\nLaguna Beach, CA 92651\n(949) 424-9410",
+            "open_hours": "<p>Mon - Fri <strong>7:30am-3pm<\/strong><\/p><p>Sat - Sun <strong>7:30am-3pm<\/strong><\/p>",
+            "working_days": "<p>Mon | 7:30am-3:00pm<\/p><p>Tue | 7:30am-3:00pm<\/p><p>Wed | 7:30am-3:00pm<\/p><p>Thu | 7:30am-3:00pm<\/p><p>Fri | 7:30am-3:00pm<\/p><p>Sat | 7:30am-3:00pm<\/p><p>Sun | 7:30am-3:00pm<\/p>",
+            "btn_text": "visit this cafe",
+            "btn_url": "shopify:\/\/blogs\/cafes\/laguna-beach"
+          }
+        }
+      },
+      "block_order": [
+        "bf91c525-84e9-4d80-b66f-4933c5734a67",
+        "cafe_DLdFVB"
+      ],
+      "settings": {
+        "section_heading": "Orange County",
+        "show_locations_quantity": true,
+        "add_top_spacing": true,
+        "add_bottom_spacing": true
+      }
+    },
+    "165511938352376874": {
+      "type": "section-custom-content",
+      "blocks": {
+        "165511938301b8e5f9-1": {
+          "type": "text",
+          "settings": {
+            "subheading": "",
+            "title": "join the team",
+            "text": "<p>Love coffee as much as we do?<\/p><p>We'd love to meet you!<\/p>",
+            "text_size": 2,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "text_color": "text-dark",
+            "bg_color": "#f8f8f8",
+            "button_text": "view open positions",
+            "button_url": "shopify:\/\/pages\/career-opportunities",
+            "button_color": "btn--primary",
+            "button_style": "hero__btn btn btn--large"
+          }
+        },
+        "165511938301b8e5f9-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Miller-Barista-Careers-Equator-Coffees.jpg",
+            "bg_position": "center-center",
+            "overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "title": "",
+            "description": "",
+            "flex_align": "align--middle-center",
+            "text_color": "text-light",
+            "transparent": true,
+            "link_text": "",
+            "link": "",
+            "button_color": "btn--white",
+            "button_style": "hero__btn btn btn--large btn--outline caps"
+          }
+        }
+      },
+      "block_order": [
+        "165511938301b8e5f9-1",
+        "165511938301b8e5f9-0"
+      ],
+      "custom_css": [],
+      "settings": {
+        "height": "image-height",
+        "padding": false,
+        "padding_bottom": true,
+        "borders": false,
+        "wrapper": false
+      }
+    },
+    "custom_html_Ppjeat": {
+      "type": "custom-html",
+      "settings": {
+        "html": "<span id=\"location-map\"><\/span>",
+        "show_padding": false
+      }
+    },
+    "16563371244c9e182b": {
+      "type": "store-locator",
+      "settings": {
+        "custom_liquid": "<!-- Start Stockist.co widget -->\n<div data-stockist-widget-tag=\"u12637\">Loading store locator\nfrom <a href=\"https:\/\/stockist.co\">Stockist store locator<\/a>...<\/div>\n<script>\n  (function(s,t,o,c,k){c=s.createElement(t);c.src=o;c.async=1;\n  k=s.getElementsByTagName(t)[0];k.parentNode.insertBefore(c,k);\n  })(document,'script','\/\/stockist.co\/embed\/v1\/widget.min.js');\n<\/script>\n<!-- End Stockist.co widget -->",
+        "heading": "Find Equator Cafes Near Me",
+        "locations_number": ""
+      }
+    },
+    "16551325283f2722b0": {
+      "type": "section-custom-content",
+      "blocks": {
+        "1655132528ae9eb112-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/20210106_EquatorCoffees_Subscrip_1.png",
+            "bg_position": "center-center",
+            "overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "title": "",
+            "description": "",
+            "flex_align": "align--middle-center",
+            "text_color": "text-light",
+            "transparent": true,
+            "link_text": "",
+            "link": "",
+            "button_color": "btn--white",
+            "button_style": "hero__btn btn btn--large btn--outline caps"
+          }
+        },
+        "1655132528ae9eb112-1": {
+          "type": "text",
+          "settings": {
+            "subheading": "",
+            "title": "bring equator home",
+            "text": "<p>Can't make it to one of our cafes? Subscribe and receive all of your favorite coffee delivered fresh, straight to your doorstep.<\/p>",
+            "text_size": 2,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "text_color": "text-dark",
+            "bg_color": "#f8f8f8",
+            "button_text": "shop now",
+            "button_url": "shopify:\/\/collections\/coffee-subscriptions",
+            "button_color": "btn--primary",
+            "button_style": "hero__btn btn btn--large"
+          }
+        }
+      },
+      "block_order": [
+        "1655132528ae9eb112-0",
+        "1655132528ae9eb112-1"
+      ],
+      "disabled": true,
+      "settings": {
+        "height": "image-height",
+        "padding": false,
+        "padding_bottom": false,
+        "borders": false,
+        "wrapper": false
+      }
+    },
+    "section_image_with_text_reLbXP": {
+      "type": "section-image-with-text",
+      "blocks": {
+        "text_cwETwR": {
+          "type": "text",
+          "settings": {
+            "content_settings": "",
+            "preheading": "",
+            "title": "Bring Equator Home",
+            "text": "<p>Can't make it to one of our cafes? Get your favorite coffee delivered: freshly roasted and straight to your doorstep.<\/p>",
+            "preheading_size": "h6",
+            "heading_size": "h2",
+            "text_size": 3,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "padding": "",
+            "padding_top": "",
+            "content_vertical_position": "",
+            "text_color": "text-dark",
+            "preheading_color": "#000000",
+            "heading_color": "#000000",
+            "bg_color": "#ffffff",
+            "button_text": "shop our coffees",
+            "button_url": "shopify:\/\/collections\/best-sellers",
+            "button_color": "btn--primary",
+            "button_style": "hero__btn btn btn--large"
+          }
+        },
+        "image_kwmFCC": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/20240228_Core_Pack_Shoot-0681_SUBCRIPTION_2.jpg",
+            "image_with": "section-one-half",
+            "bg_position": "center-center",
+            "margin_left": 0,
+            "margin_right": 0,
+            "overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "text_under_image": false,
+            "title": "",
+            "heading_size": "h1",
+            "description": "",
+            "flex_align": "align--middle-center",
+            "text_color": "text-light",
+            "transparent": true,
+            "link_text": "",
+            "product_for_link": "",
+            "btn_text_transform": "uppercase",
+            "link": "",
+            "button_color": "btn--white",
+            "button_style": "hero__btn btn btn--large btn--outline caps"
+          }
+        }
+      },
+      "block_order": [
+        "text_cwETwR",
+        "image_kwmFCC"
+      ],
+      "name": "Image with text",
+      "settings": {
+        "height": "screen-height-one-half",
+        "padding": "none",
+        "borders": false,
+        "wrapper": false
+      }
+    },
+    "cs_flex_image_text_kEDKxa": {
+      "type": "cs-flex-image-text",
+      "blocks": {
+        "text_rDrHhz": {
+          "type": "text",
+          "settings": {
+            "text": "Drinking good coffee"
+          }
+        },
+        "image_WbMQ9z": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/EQ_Tiger_RED_916f6202-6346-4792-8532-ae1495615b30.png"
+          }
+        },
+        "text_RHaknc": {
+          "type": "text",
+          "settings": {
+            "text": "leads to good things."
+          }
+        }
+      },
+      "block_order": [
+        "text_rDrHhz",
+        "image_WbMQ9z",
+        "text_RHaknc"
+      ],
+      "name": "CS Flex Image with Text",
+      "settings": {
+        "section_background": "",
+        "section_font_color": "#ed1c24",
+        "top_margin": 0,
+        "bottom_margin": 0,
+        "top_padding": 5,
+        "bottom_padding": 2
+      }
+    }
+  },
+  "order": [
+    "165487180286617dcd",
+    "custom_html_EhYkje",
+    "d339910c-4f51-434f-8d29-86845996d4da",
+    "16551193157e15bf00",
+    "16551969617de9b96d",
+    "165528352510e33aef",
+    "1655283972225df8d2",
+    "section_cafe_list_mdqRkd",
+    "16552847955645742b",
+    "165511938352376874",
+    "custom_html_Ppjeat",
+    "16563371244c9e182b",
+    "16551325283f2722b0",
+    "section_image_with_text_reLbXP",
+    "cs_flex_image_text_kEDKxa"
+  ]
+}

@@ -1,1 +1,55 @@
-{"sections":{"main":{"type":"digioh-results","blocks":{"title_8f3ecQ":{"type":"title","settings":{"subheading_option":"none","preheading":""}},"product_description_C6XkBJ":{"type":"product-description","settings":{}},"form_jJAxer":{"type":"form","settings":{"info_page":"","show_quantity":true,"show_payment_button":true,"show_buy_now_button":false,"subscriptions_enable_selectors":true,"subscriptions_text":""}}},"block_order":["title_8f3ecQ","product_description_C6XkBJ","form_jJAxer"],"settings":{"product_sticky_enable":false,"image_layout":"thumbnails-left","show_cart_bar":false,"enable_zoom":false,"enable_video_looping":false}},"1659991620f00c055d":{"type":"featured-posts","settings":{"show_author":false,"show_date":false,"show_button":true}}},"order":["main","1659991620f00c055d"]}
+{
+  "sections": {
+    "main": {
+      "type": "digioh-results",
+      "blocks": {
+        "title_8f3ecQ": {
+          "type": "title",
+          "settings": {
+            "subheading_option": "none",
+            "preheading": ""
+          }
+        },
+        "product_description_C6XkBJ": {
+          "type": "product-description",
+          "settings": {}
+        },
+        "form_jJAxer": {
+          "type": "form",
+          "settings": {
+            "info_page": "",
+            "show_quantity": true,
+            "show_payment_button": true,
+            "show_buy_now_button": false,
+            "subscriptions_enable_selectors": true,
+            "subscriptions_text": ""
+          }
+        }
+      },
+      "block_order": [
+        "title_8f3ecQ",
+        "product_description_C6XkBJ",
+        "form_jJAxer"
+      ],
+      "settings": {
+        "product_sticky_enable": false,
+        "image_layout": "thumbnails-left",
+        "show_cart_bar": false,
+        "enable_zoom": false,
+        "enable_video_looping": false
+      }
+    },
+    "1659991620f00c055d": {
+      "type": "featured-posts",
+      "settings": {
+        "show_author": false,
+        "show_date": false,
+        "show_button": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "1659991620f00c055d"
+  ]
+}

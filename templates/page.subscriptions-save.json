@@ -1,12 +1,3 @@
-/*
- * ------------------------------------------------------------
- * IMPORTANT: The contents of this file are auto-generated.
- *
- * This file may be updated by the Shopify admin theme editor
- * or related systems. Please exercise caution as any changes
- * made to this file may be overwritten.
- * ------------------------------------------------------------
- */
 {
   "sections": {
     "main": {
@@ -27,8 +18,8 @@
     "6fea0fb2-d337-4bf1-8bea-4a557b52ee3d": {
       "type": "section-hero",
       "settings": {
-        "image": "shopify://shop_images/1.1_SUBSCRIBE_HEADER_1_c3762f26-f31f-4d1b-8fde-aa68dc6951cb.jpg",
-        "mobile_image": "shopify://shop_images/Subscribe_Header-Mobile_1_5756bb37-3944-4e0b-b55e-a4ef42f2799c.jpg",
+        "image": "shopify:\/\/shop_images\/1.1_SUBSCRIBE_HEADER_1_c3762f26-f31f-4d1b-8fde-aa68dc6951cb.jpg",
+        "mobile_image": "shopify:\/\/shop_images\/Subscribe_Header-Mobile_1_5756bb37-3944-4e0b-b55e-a4ef42f2799c.jpg",
         "bg_position": "center-center",
         "height": "image-height",
         "overlay_opacity": 0,
@@ -39,7 +30,7 @@
         "text_color": "text-light",
         "transparent": true,
         "link_text": "",
-        "link": "https://www.equatorcoffees.com/pages/equator-subscriptions#subscribe-today",
+        "link": "https:\/\/www.equatorcoffees.com\/pages\/equator-subscriptions#subscribe-today",
         "button_color": "btn--white",
         "button_style": "hero__btn btn btn--large btn--outline caps"
       }
@@ -48,7 +39,7 @@
       "type": "section-liquid",
       "disabled": true,
       "settings": {
-        "custom_liquid": "<style>\nvideo {\n    width: 100%;\n    height: auto;\n    display: block;\n    margin: 0 auto;\n}\n</style>\n<a href=\"#subscribe-today\" style=\"display: block;\">\n    <video muted autoplay playsinline loop>\n        <source src=\"https://cdn.shopify.com/videos/c/o/v/f81db618f20245c881aa0a077e2681d2.mp4\">\n        <source src=\"/media/cc0-videos/websensepro.mp4\" type=\"video/mp4\">\n    </video>\n</a>",
+        "custom_liquid": "<style>\nvideo {\n    width: 100%;\n    height: auto;\n    display: block;\n    margin: 0 auto;\n}\n<\/style>\n<a href=\"#subscribe-today\" style=\"display: block;\">\n    <video muted autoplay playsinline loop>\n        <source src=\"https:\/\/cdn.shopify.com\/videos\/c\/o\/v\/f81db618f20245c881aa0a077e2681d2.mp4\">\n        <source src=\"\/media\/cc0-videos\/websensepro.mp4\" type=\"video\/mp4\">\n    <\/video>\n<\/a>",
         "heading": "",
         "text": "",
         "add_spacing": false
@@ -60,7 +51,7 @@
         "template--14568097972306__1ff3a0e7-98aa-4973-bde3-9a520bf16941-1689636795ab45dbaa-0": {
           "type": "text",
           "settings": {
-            "text": "<p><strong>10% OFF Every Coffee Bag</strong> | No code required</p>",
+            "text": "<p><strong>10% OFF Every Coffee Bag<\/strong> | No code required<\/p>",
             "target_url_enabled": false,
             "target_url": "",
             "target_referrer_enabled": false,
@@ -72,7 +63,7 @@
         "template--14568097972306__1ff3a0e7-98aa-4973-bde3-9a520bf16941-1689636795ab45dbaa-1": {
           "type": "text",
           "settings": {
-            "text": "<p><strong>10% OFF Every Coffee Bag</strong> | No code required</p>",
+            "text": "<p><strong>10% OFF Every Coffee Bag<\/strong> | No code required<\/p>",
             "target_url_enabled": false,
             "target_url": "",
             "target_referrer_enabled": false,
@@ -84,7 +75,7 @@
         "template--14568097972306__1ff3a0e7-98aa-4973-bde3-9a520bf16941-1689636795ab45dbaa-3": {
           "type": "text",
           "settings": {
-            "text": "<p><strong>10% OFF Every Coffee Bag</strong> | No code required</p>",
+            "text": "<p><strong>10% OFF Every Coffee Bag<\/strong> | No code required<\/p>",
             "target_url_enabled": false,
             "target_url": "",
             "target_referrer_enabled": false,
@@ -112,7 +103,7 @@
         "79c3633c-423d-4f7e-b2f5-1d43e34d1703": {
           "type": "logo-item",
           "settings": {
-            "logo": "shopify://shop_images/Bon_Appetit_logo.png",
+            "logo": "shopify:\/\/shop_images\/Bon_Appetit_logo.png",
             "logo_width": 100,
             "link": ""
           }
@@ -121,7 +112,7 @@
           "type": "logo-item",
           "disabled": true,
           "settings": {
-            "logo": "shopify://shop_images/Rolling-Stone-Logo-Black.png",
+            "logo": "shopify:\/\/shop_images\/Rolling-Stone-Logo-Black.png",
             "logo_width": 110,
             "link": ""
           }
@@ -129,7 +120,7 @@
         "template--14568097972306__a0720cbc-3590-4110-ac9b-711b8dad17c3-168963381550ad88d9-1": {
           "type": "logo-item",
           "settings": {
-            "logo": "shopify://shop_images/CNN_underscored.png",
+            "logo": "shopify:\/\/shop_images\/CNN_underscored.png",
             "logo_width": 80,
             "link": ""
           }
@@ -137,7 +128,7 @@
         "8faf2010-38ea-480a-979f-48cd18e73b13": {
           "type": "logo-item",
           "settings": {
-            "logo": "shopify://shop_images/CNET-Logo.png",
+            "logo": "shopify:\/\/shop_images\/CNET-Logo.png",
             "logo_width": 100,
             "link": ""
           }
@@ -145,7 +136,7 @@
         "logo_item_nXatUL": {
           "type": "logo-item",
           "settings": {
-            "logo": "shopify://shop_images/NBC-Select-Logo-Black.png",
+            "logo": "shopify:\/\/shop_images\/NBC-Select-Logo-Black.png",
             "logo_width": 100,
             "link": ""
           }
@@ -154,7 +145,7 @@
           "type": "logo-item",
           "disabled": true,
           "settings": {
-            "logo": "shopify://shop_images/Forbes_logo.png",
+            "logo": "shopify:\/\/shop_images\/Forbes_logo.png",
             "logo_width": 100,
             "link": ""
           }
@@ -181,7 +172,7 @@
       "settings": {
         "preheading": "How They Work",
         "title": "Equator Coffee Subscriptions",
-        "text": "<p>Find your favorite from a world of high-quality and sustainably-sourced coffees, expertly roasted by our coffee team and delivered right to your door. Your first order will get roasted fresh to order and shipped as soon as you sign up.</p><p>Existing coffee subscribers can <a href=\"https://www.equatorcoffees.com/tools/recurring/get-subscription-access\" title=\"Manage my Subscription | Equator Coffees\">manage their subscriptions here</a>.</p>",
+        "text": "<p>Find your favorite from a world of high-quality and sustainably-sourced coffees, expertly roasted by our coffee team and delivered right to your door. Your first order will get roasted fresh to order and shipped as soon as you sign up.<\/p><p>Existing coffee subscribers can <a href=\"https:\/\/www.equatorcoffees.com\/tools\/recurring\/get-subscription-access\" title=\"Manage my Subscription | Equator Coffees\">manage their subscriptions here<\/a>.<\/p>",
         "preheading_size": "h3",
         "heading_size": "h3",
         "text_size": 2,
@@ -264,7 +255,7 @@
     "89ffe57d-e1ae-4542-ad6e-7ffabc25fc61": {
       "type": "custom-html",
       "settings": {
-        "html": "<span id=\"subscribe-today\"></span>",
+        "html": "<span id=\"subscribe-today\"><\/span>",
         "show_padding": false
       }
     },
@@ -273,7 +264,7 @@
       "name": "Desktop Carousel",
       "settings": {
         "heading": "Popular Coffee Subscriptions",
-        "description": "<p><em>Subscribe & save 10% on every bag on your favorite coffee:</em></p>",
+        "description": "<p><em>Subscribe & save 10% on every bag on your favorite coffee:<\/em><\/p>",
         "text_alignment": "center",
         "link_text": "",
         "link_url": "",
@@ -288,10 +279,10 @@
       "disabled": true,
       "settings": {
         "heading": "Bestselling Subscriptions",
-        "description": "<p>Subscribe & save 10% on every bag on your favorite coffee:</p>",
+        "description": "<p>Subscribe & save 10% on every bag on your favorite coffee:<\/p>",
         "text_alignment": "center",
         "link_text": "Shop All Coffee Subscriptions",
-        "link_url": "shopify://collections/coffee-subscriptions",
+        "link_url": "shopify:\/\/collections\/coffee-subscriptions",
         "button_color": "btn--primary",
         "button_style": "hero__btn btn btn--input caps",
         "featured_collection": "coffee-subscriptions",
@@ -304,7 +295,7 @@
       "type": "apps",
       "blocks": {
         "junip_product_reviews_ugc_junip_review_carousel_GYD373": {
-          "type": "shopify://apps/junip/blocks/junip-review-carousel/dc14f5a8-ed15-41b1-ad08-cfba23f9789b",
+          "type": "shopify:\/\/apps\/junip\/blocks\/junip-review-carousel\/dc14f5a8-ed15-41b1-ad08-cfba23f9789b",
           "settings": {
             "reviewsType": "product_reviews",
             "sortOrder": "mostRecent",
@@ -329,8 +320,8 @@
       "type": "section-hero",
       "disabled": true,
       "settings": {
-        "image": "shopify://shop_images/1.8_FIND-YOUR-FAVORITE-COFFEE-Desktop.jpg",
-        "mobile_image": "shopify://shop_images/1.8_FIND-YOUR-FAVORITE-COFFEE-Mobile.jpg",
+        "image": "shopify:\/\/shop_images\/1.8_FIND-YOUR-FAVORITE-COFFEE-Desktop.jpg",
+        "mobile_image": "shopify:\/\/shop_images\/1.8_FIND-YOUR-FAVORITE-COFFEE-Mobile.jpg",
         "bg_position": "center-center",
         "height": "image-height",
         "overlay_opacity": 0,
@@ -341,7 +332,7 @@
         "text_color": "text-light",
         "transparent": true,
         "link_text": "",
-        "link": "shopify://collections/curated-subscriptions",
+        "link": "shopify:\/\/collections\/curated-subscriptions",
         "button_color": "btn--white",
         "button_style": "hero__btn btn btn--large btn--outline caps"
       }
@@ -391,77 +382,77 @@
           "type": "question",
           "settings": {
             "title": "How do curated coffee subscriptions work?",
-            "content": "<p>For curated subscriptions, our expert coffee roasters curate a rotating selection of coffees within each category for you to recieve. These subscriptions are a phenomenal way to add variety into your coffee routine and explore a range of flavors, producers, and roasts within the Equator Coffees family. <br/><br/>Just select the Curated Subscription of your choice (ie. <a href=\"/products/curated-blend-subscription\" title=\"Curated Blend Subscription\">Curated Blend Subscription</a>), select your quantity and frequency, and get 20% off on your first bag with the code <em>FIRST20 </em>at checkout.<br/><br/> As soon as you order, our roasters will make their selection and begin roasting your coffee to be delivered fresh to your door.<br/><br/>When you subscribe, you're also eligible to receive VIP perks like early coffee access and exclusive discounts.</p>"
+            "content": "<p>For curated subscriptions, our expert coffee roasters curate a rotating selection of coffees within each category for you to recieve. These subscriptions are a phenomenal way to add variety into your coffee routine and explore a range of flavors, producers, and roasts within the Equator Coffees family. <br\/><br\/>Just select the Curated Subscription of your choice (ie. <a href=\"\/products\/curated-blend-subscription\" title=\"Curated Blend Subscription\">Curated Blend Subscription<\/a>), select your quantity and frequency, and get 30% off on your first bag with the code <em>FIRST30 <\/em>at checkout.<br\/><br\/> As soon as you order, our roasters will make their selection and begin roasting your coffee to be delivered fresh to your door.<br\/><br\/>When you subscribe, you're also eligible to receive VIP perks like early coffee access and exclusive discounts.<\/p>"
           }
         },
         "template--14317395345490__4421aa34-10c5-4eb4-9eeb-3cbbcc07e6fb-1669919860ae197d28-3": {
           "type": "question",
           "settings": {
             "title": "How much does a curated coffee subscription cost?",
-            "content": "<p>Equator subscriptions are billed per shipment and can be cancelled at any time.<br/><br/>Our curated subscriptions start as low as $19 every two months. Changing your preferred quantity and frequency will change the overall cost, but changing your preferred grind level is always complimentary.<br/><br/>We offer an ongoing promotion of 20% off the first bag when you start your first curated subscription (with code <em>FIRST20</em>). We think you'll love the experience and will stick with us! <br/><br/>Subscribers also receive a discounted shipping rate on every subscription shipment, and free shipping on all orders over $45.</p>"
+            "content": "<p>Equator subscriptions are billed per shipment and can be cancelled at any time.<br\/><br\/>Our curated subscriptions start as low as $19 every two months. Changing your preferred quantity and frequency will change the overall cost, but changing your preferred grind level is always complimentary.<br\/><br\/>We offer an ongoing promotion of 20% off the first bag when you start your first curated subscription (with code <em>FIRST20<\/em>). We think you'll love the experience and will stick with us! <br\/><br\/>Subscribers also receive a discounted shipping rate on every subscription shipment, and free shipping on all orders over $45.<\/p>"
           }
         },
         "09474ef6-03e1-437a-816e-f0a8825f61d6": {
           "type": "question",
           "settings": {
             "title": "Are your coffee subscriptions customizable?",
-            "content": "<p>Just about everything about your coffee subscription with us is customizable:<br/><br/>- <strong>Coffee: </strong>choose your preferred coffee category: <a href=\"/products/curated-blend-subscription\" title=\"Curated Blend Subscription\">Roaster Blends</a>, <a href=\"/products/curated-espresso-subscription\" title=\"Curated Espresso Subscription\">Espresso</a>, <a href=\"/products/curated-single-origin-subscription\" title=\"Curated Single Origin Subscription\">Single Origin</a>, or 100% <a href=\"/products/curated-fair-trade-organic-subscription\" title=\"Curated Fair Trade Organic Subscription\">Fair Trade Organic</a>.<br/><br/>- <strong>Frequency: </strong>choose your preferred frequency level: as often as once per week and as infrequently as every 8 weeks.<br/><br/>- <strong>Grind:</strong> select your preferred grind within five levels: Whole Bean, Coarse Grind (French Press), Medium Grind (Drip/Pour Over), Fine Grind, or Espresso Grind<br/><br/>- <strong>Size: </strong>choose between a 12oz bag, 2lb bag, or 5lb. 2lb bag customers save up to an extra 15% per oz and 5lb bags save 20% per oz!</p>"
+            "content": "<p>Just about everything about your coffee subscription with us is customizable:<br\/><br\/>- <strong>Coffee: <\/strong>choose your preferred coffee category: <a href=\"\/products\/curated-blend-subscription\" title=\"Curated Blend Subscription\">Roaster Blends<\/a>, <a href=\"\/products\/curated-espresso-subscription\" title=\"Curated Espresso Subscription\">Espresso<\/a>, <a href=\"\/products\/curated-single-origin-subscription\" title=\"Curated Single Origin Subscription\">Single Origin<\/a>, or 100% <a href=\"\/products\/curated-fair-trade-organic-subscription\" title=\"Curated Fair Trade Organic Subscription\">Fair Trade Organic<\/a>.<br\/><br\/>- <strong>Frequency: <\/strong>choose your preferred frequency level: as often as once per week and as infrequently as every 8 weeks.<br\/><br\/>- <strong>Grind:<\/strong> select your preferred grind within five levels: Whole Bean, Coarse Grind (French Press), Medium Grind (Drip\/Pour Over), Fine Grind, or Espresso Grind<br\/><br\/>- <strong>Size: <\/strong>choose between a 12oz bag, 2lb bag, or 5lb. 2lb bag customers save up to an extra 15% per oz and 5lb bags save 20% per oz!<\/p>"
           }
         },
         "b10c5fa5-9d49-42fb-ac0a-2f3a5e85ecd3": {
           "type": "question",
           "settings": {
             "title": "How fresh will my coffee be?",
-            "content": "<p>If you prefer your coffee to be freshly-roasted, then an <a href=\"/pages/equator-subscriptions\" title=\"Equator Subscriptions\">Equator coffee subscription</a> is perfect for you.<br/><br/>Every single coffee shipment is roasted fresh to order here at our roastery in San Rafael, CA and delivered right to your door.</p>"
+            "content": "<p>If you prefer your coffee to be freshly-roasted, then an <a href=\"\/pages\/equator-subscriptions\" title=\"Equator Subscriptions\">Equator coffee subscription<\/a> is perfect for you.<br\/><br\/>Every single coffee shipment is roasted fresh to order here at our roastery in San Rafael, CA and delivered right to your door.<\/p>"
           }
         },
         "9df0d98f-7cad-4dc8-85e3-50642e5f6916": {
           "type": "question",
           "settings": {
             "title": "Can I subscribe to a specific coffee?",
-            "content": "<p>Already have some favorite coffees at Equator? You're in luck!<br/><br/>You also have the option to subscribe to many of our year-round coffees directly — when you do, you'll save 10% on every bag.<br/><br/>Our full collection of subscription-eligible coffees <a href=\"/collections/subscription-coffees\" title=\"Subscribe & Save\">can be found here</a>.<br/><br/>To subscribe to your favorite coffee, just click on a specific coffee and select <em>Subscribe & Save. </em>You will receive 10% off every bag, discounted shipping, and can set the quantity and frequency to your preference.<br/><br/>When you subscribe, you're also eligible to receive VIP perks like early coffee access and exclusive discounts.</p>"
+            "content": "<p>Already have some favorite coffees at Equator? You're in luck!<br\/><br\/>You also have the option to subscribe to many of our year-round coffees directly — when you do, you'll save 10% on every bag.<br\/><br\/>Our full collection of subscription-eligible coffees <a href=\"\/collections\/subscription-coffees\" title=\"Subscribe & Save\">can be found here<\/a>.<br\/><br\/>To subscribe to your favorite coffee, just click on a specific coffee and select <em>Subscribe & Save. <\/em>You will receive 10% off every bag, discounted shipping, and can set the quantity and frequency to your preference.<br\/><br\/>When you subscribe, you're also eligible to receive VIP perks like early coffee access and exclusive discounts.<\/p>"
           }
         },
         "c5c007be-5690-4299-b4e1-dc9c6e0de3a4": {
           "type": "question",
           "settings": {
             "title": "How do I manage my subscription?",
-            "content": "<p>You can manage your existing coffee subscription here on our website by clicking on the profile icon on the upper right-hand of your screen— and selecting <a href=\"https://www.equatorcoffees.com/account/login?return_url=%2Faccount\" title=\"Log In to Equator Coffees\"><em>Manage my Subscription</em></a>. Here you will have the option to update your shipping info, billing info, adjust product quantities, pause your subscription, add one-time products to your next shipment to try, or make a cancellation.<br/><br/>For any issues accessing your subscriber portal, or issues making updates to your information, please contact our support team at: <a href=\"mailto:info@equatorcoffees.com\" target=\"_blank\">info@equatorcoffees.com</a>.</p>"
+            "content": "<p>You can manage your existing coffee subscription here on our website by clicking on the profile icon on the upper right-hand of your screen— and selecting <a href=\"https:\/\/www.equatorcoffees.com\/account\/login?return_url=%2Faccount\" title=\"Log In to Equator Coffees\"><em>Manage my Subscription<\/em><\/a>. Here you will have the option to update your shipping info, billing info, adjust product quantities, pause your subscription, add one-time products to your next shipment to try, or make a cancellation.<br\/><br\/>For any issues accessing your subscriber portal, or issues making updates to your information, please contact our support team at: <a href=\"mailto:info@equatorcoffees.com\" target=\"_blank\">info@equatorcoffees.com<\/a>.<\/p>"
           }
         },
         "question_pmqqDw": {
           "type": "question",
           "settings": {
             "title": "How can I swap to a new coffee?",
-            "content": "<p>You can make changes to your coffee  selection at any time in your Equator subscriber portal. To access your portal on our website, click on the profile icon on the upper right-hand of your screen— and selecting <a href=\"https://www.equatorcoffees.com/account/login?return_url=%2Faccount\" title=\"Log In to Equator Coffees\"><em>Manage my Subscription</em></a>, following the quick verification for a passwordless login. <br/><br/>Once you're in the subscriber portal, select the <em>Subscriptions</em> tab from the left side of the top menu and click the <em>Manage Subscription</em> button on the active subscription you'd like to change. <br/><br/>From here, select <em>Product</em> from the left column. If you're just looking to customize your current coffee — bag quantity, bag size, or grind size — you can set your new preference and  click <em>Update</em>. </p><p>To swap to a new coffee entirely, scroll down and select <em>Swap Product. </em>Here<em>, </em>you can browse all our subscription-eligible coffees or find an exact coffee more quickly using the search bar. When you're ready to make your choice, click <em>Select</em>, customize your preferences, and click <em>Swap Product</em>.<br/><br/>You are now subscribed to a new coffee! Your new coffee selection will be reflected under <em>Product </em>on the left column.<br/><br/>For any issues accessing your subscriber portal, or issues making updates to your coffee selection, please contact our support team at: info@equatorcoffees.com.</p>"
+            "content": "<p>You can make changes to your coffee  selection at any time in your Equator subscriber portal. To access your portal on our website, click on the profile icon on the upper right-hand of your screen— and selecting <a href=\"https:\/\/www.equatorcoffees.com\/account\/login?return_url=%2Faccount\" title=\"Log In to Equator Coffees\"><em>Manage my Subscription<\/em><\/a>, following the quick verification for a passwordless login. <br\/><br\/>Once you're in the subscriber portal, select the <em>Subscriptions<\/em> tab from the left side of the top menu and click the <em>Manage Subscription<\/em> button on the active subscription you'd like to change. <br\/><br\/>From here, select <em>Product<\/em> from the left column. If you're just looking to customize your current coffee — bag quantity, bag size, or grind size — you can set your new preference and  click <em>Update<\/em>. <\/p><p>To swap to a new coffee entirely, scroll down and select <em>Swap Product. <\/em>Here<em>, <\/em>you can browse all our subscription-eligible coffees or find an exact coffee more quickly using the search bar. When you're ready to make your choice, click <em>Select<\/em>, customize your preferences, and click <em>Swap Product<\/em>.<br\/><br\/>You are now subscribed to a new coffee! Your new coffee selection will be reflected under <em>Product <\/em>on the left column.<br\/><br\/>For any issues accessing your subscriber portal, or issues making updates to your coffee selection, please contact our support team at: info@equatorcoffees.com.<\/p>"
           }
         },
         "question_cQntzV": {
           "type": "question",
           "settings": {
             "title": "How do I update my subscription shipping address?",
-            "content": "<p>You can update a subscription's shipping address from any time in your Equator subscriber portal. To access your portal on our website, click on the profile icon on the upper right-hand of your screen— and selecting <a href=\"https://www.equatorcoffees.com/account/login?return_url=%2Faccount\" title=\"Log In to Equator Coffees\"><em>Manage my Subscription</em></a>, following the quick verification for a passwordless login. <br/><br/>Once you're in the subscriber portal, select the <em>Subscriptions</em> tab from the left side of the top menu and click the <em>Manage Subscription</em> button on the active subscription you'd like to change. <br/><br/>From here, select your <em>Shipping Address</em> from the left column; you will now be presented with an option to change to another existing shipping address, or enter a brand new shipping address. Once your selection has been saved, your subscription's address is now updated! <br/><br/>You can also check your saved addresses at any time by clicking the <em>Shipping Address</em> option on the top menu, located between <em>Purchase History</em> and <em>Payment Methods</em>.<br/><br/>For any issues accessing your subscriber portal, or issues making updates to your information, please contact our support team at: info@equatorcoffees.com.</p>"
+            "content": "<p>You can update a subscription's shipping address from any time in your Equator subscriber portal. To access your portal on our website, click on the profile icon on the upper right-hand of your screen— and selecting <a href=\"https:\/\/www.equatorcoffees.com\/account\/login?return_url=%2Faccount\" title=\"Log In to Equator Coffees\"><em>Manage my Subscription<\/em><\/a>, following the quick verification for a passwordless login. <br\/><br\/>Once you're in the subscriber portal, select the <em>Subscriptions<\/em> tab from the left side of the top menu and click the <em>Manage Subscription<\/em> button on the active subscription you'd like to change. <br\/><br\/>From here, select your <em>Shipping Address<\/em> from the left column; you will now be presented with an option to change to another existing shipping address, or enter a brand new shipping address. Once your selection has been saved, your subscription's address is now updated! <br\/><br\/>You can also check your saved addresses at any time by clicking the <em>Shipping Address<\/em> option on the top menu, located between <em>Purchase History<\/em> and <em>Payment Methods<\/em>.<br\/><br\/>For any issues accessing your subscriber portal, or issues making updates to your information, please contact our support team at: info@equatorcoffees.com.<\/p>"
           }
         },
         "question_fYpD6y": {
           "type": "question",
           "settings": {
             "title": "How do I update my subscription payment method?",
-            "content": "<p>You can update a subscription's payment method from any time in your Equator subscriber portal. To access your portal on our website, click on the profile icon on the upper right-hand of your screen— and selecting <a href=\"https://www.equatorcoffees.com/account/login?return_url=%2Faccount\" title=\"Log In to Equator Coffees\"><em>Manage my Subscription</em></a>, following the quick verification for a passwordless login. <br/><br/>Once you're in the subscriber portal, select <em>Payment Methods </em>on the right side of the top menu, click the <em>Edit</em> button on the payment method you'd like to change, and then select <em>Send Update Email</em>.<br/><br/>Instructions to update your payment method to a new card will be emailed to you automatically by our system. </p><p>Once you've followed the steps to update your card, you will see the new payment method reflected in the Payment Methods section of your subscriber portal. Select <em>Move Subscriptions Here</em>, select the subscriptions you'd like to be charged to that new payment method, and save. <br/><br/>For any issues accessing your subscriber portal, or issues making updates to your information, please contact our support team at: info@equatorcoffees.com.</p>"
+            "content": "<p>You can update a subscription's payment method from any time in your Equator subscriber portal. To access your portal on our website, click on the profile icon on the upper right-hand of your screen— and selecting <a href=\"https:\/\/www.equatorcoffees.com\/account\/login?return_url=%2Faccount\" title=\"Log In to Equator Coffees\"><em>Manage my Subscription<\/em><\/a>, following the quick verification for a passwordless login. <br\/><br\/>Once you're in the subscriber portal, select <em>Payment Methods <\/em>on the right side of the top menu, click the <em>Edit<\/em> button on the payment method you'd like to change, and then select <em>Send Update Email<\/em>.<br\/><br\/>Instructions to update your payment method to a new card will be emailed to you automatically by our system. <\/p><p>Once you've followed the steps to update your card, you will see the new payment method reflected in the Payment Methods section of your subscriber portal. Select <em>Move Subscriptions Here<\/em>, select the subscriptions you'd like to be charged to that new payment method, and save. <br\/><br\/>For any issues accessing your subscriber portal, or issues making updates to your information, please contact our support team at: info@equatorcoffees.com.<\/p>"
           }
         },
         "question_iQppBR": {
           "type": "question",
           "settings": {
             "title": "How do I cancel a subscription?",
-            "content": "<p>You can cancel a subscription at any time in your Equator subscriber portal. To access your portal on our website, click on the profile icon on the upper right-hand of your screen— and selecting <a href=\"https://www.equatorcoffees.com/account/login?return_url=%2Faccount\" title=\"Log In to Equator Coffees\"><em>Manage my Subscription</em></a>, following the quick verification for a passwordless login. <br/><br/>Once you're in the subscriber portal, select the <em>Subscriptions</em> tab from the left side of the top menu and click the <em>Manage Subscription</em> button on the active subscription you'd like to change. <br/><br/>From here, scroll down on the left column and select <em>Cancel Subscription.</em><br/><br/>If you'd like to re-activate a cancelled subscription in the future, select the <em>Subscriptions</em> tab from the left side of the top menu and click the <em>Re-Activate</em> button on the inactive subscription you'd like to bring back.<br/><br/>For any issues accessing your subscriber portal, or issues making updates to your information, please contact our support team at: info@equatorcoffees.com.</p>"
+            "content": "<p>You can cancel a subscription at any time in your Equator subscriber portal. To access your portal on our website, click on the profile icon on the upper right-hand of your screen— and selecting <a href=\"https:\/\/www.equatorcoffees.com\/account\/login?return_url=%2Faccount\" title=\"Log In to Equator Coffees\"><em>Manage my Subscription<\/em><\/a>, following the quick verification for a passwordless login. <br\/><br\/>Once you're in the subscriber portal, select the <em>Subscriptions<\/em> tab from the left side of the top menu and click the <em>Manage Subscription<\/em> button on the active subscription you'd like to change. <br\/><br\/>From here, scroll down on the left column and select <em>Cancel Subscription.<\/em><br\/><br\/>If you'd like to re-activate a cancelled subscription in the future, select the <em>Subscriptions<\/em> tab from the left side of the top menu and click the <em>Re-Activate<\/em> button on the inactive subscription you'd like to bring back.<br\/><br\/>For any issues accessing your subscriber portal, or issues making updates to your information, please contact our support team at: info@equatorcoffees.com.<\/p>"
           }
         },
         "e16ade9d-89fd-4c91-b714-642e3f0ae563": {
           "type": "question",
           "settings": {
             "title": "Can I gift a coffee subscription?",
-            "content": "<p>Yes, you can! Our <a href=\"/products/gift-a-coffee-subscription\" title=\"Coffee Subscription Gift\">Coffee Subscription Gift</a> is a great way to introduce your friends and family to a variety of our coffees, with zero hassle.<br/><br/>Each gift subscription includes a rotating monthly selection of our most popular and widely beloved coffees of the season for 3 months, curated by our expert roasters.<br/><br/>Unlike our other subscriptions, Gift a Subscription is a one-time charge only with no recurring fee or shipping charges. At the end of the 3 months, the subscription comes to an end and will not auto-renew.</p>"
+            "content": "<p>Yes, you can! Our <a href=\"\/products\/gift-a-coffee-subscription\" title=\"Coffee Subscription Gift\">Coffee Subscription Gift<\/a> is a great way to introduce your friends and family to a variety of our coffees, with zero hassle.<br\/><br\/>Each gift subscription includes a rotating monthly selection of our most popular and widely beloved coffees of the season for 3 months, curated by our expert roasters.<br\/><br\/>Unlike our other subscriptions, Gift a Subscription is a one-time charge only with no recurring fee or shipping charges. At the end of the 3 months, the subscription comes to an end and will not auto-renew.<\/p>"
           }
         }
       },
@@ -498,7 +489,7 @@
         "image_ng9y83": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/EQ_Tiger_RED_916f6202-6346-4792-8532-ae1495615b30.png"
+            "image": "shopify:\/\/shop_images\/EQ_Tiger_RED_916f6202-6346-4792-8532-ae1495615b30.png"
           }
         },
         "text_BAPE7V": {

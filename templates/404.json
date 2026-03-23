@@ -1,1 +1,11 @@
-{"sections":{"main":{"type":"section-404","settings":{}}},"order":["main"]}
+{
+  "sections": {
+    "main": {
+      "type": "section-404",
+      "settings": {}
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

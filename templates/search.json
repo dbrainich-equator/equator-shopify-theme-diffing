@@ -1,1 +1,15 @@
-{"sections":{"main":{"type":"search","settings":{"enable_sort":true,"enable_filters":false,"filter_layout":"inline-open"}}},"order":["main"]}
+{
+  "sections": {
+    "main": {
+      "type": "search",
+      "settings": {
+        "enable_sort": true,
+        "enable_filters": false,
+        "filter_layout": "inline-open"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

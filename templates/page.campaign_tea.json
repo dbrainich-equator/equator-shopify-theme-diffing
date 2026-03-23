@@ -1,1 +1,200 @@
-{"sections":{"07e54947-126d-4349-bed2-ca49061ccfbc":{"type":"section-hero","settings":{"image":"shopify:\/\/shop_images\/dragon_well_homepage4__19042-1.jpg","mobile_image":"shopify:\/\/shop_images\/dragon_well_homepage4__19042-1.jpg","bg_position":"center-center","height":"screen-height-one-half","overlay_opacity":0,"overlay_color":"#000000","title":"Artisan Teas","description":"Loose Leaf Tea, Sachets, & Matcha |  Curated by Equator","flex_align":"align--middle-center","text_color":"text-dark","transparent":false,"link_text":"","link":"","button_color":"btn--white","button_style":"hero__btn btn btn--large btn--outline caps"}},"d15c6356-a29e-4356-8833-03255b28a516":{"type":"section-collection","settings":{"heading":"Organic Tea Sachets","description":"<p>Enjoy world-class tea with single serving convenience of Silk Road Tea sachets: biodegradable cornstarch sachets with all Certified Organic teas.<\/p>","text_alignment":"center","link_text":"SHOP THE COLLECTION","link_url":"shopify:\/\/collections\/organic-tea","button_color":"btn--link","button_style":"hero__btn btn btn--input btn--outline caps","featured_collection":"organic-tea","grid":3,"rows":2,"layout_mobile":"carousel"}},"64bf0b68-811d-4c3e-b724-903e8426a57d":{"type":"section-custom-content","blocks":{"template--14579216351314__64bf0b68-811d-4c3e-b724-903e8426a57d-text-1":{"type":"text","settings":{"subheading":"Now Available","title":"Organic Matcha","text":"<p>Our Ceremonial Matcha is made from the tender young leaves of shaded tea plants, crafted by a family of tea artisans in Shizouka, Japan.<\/p>","text_size":2,"text_columns":1,"align_text":"text-left","text_color":"text-dark","bg_color":"#f4f5f5","button_text":"Order Now","button_url":"shopify:\/\/products\/organic-matcha","button_color":"btn--primary","button_style":"hero__btn btn btn--large btn--outline"}},"b800bc70-11cd-4ae0-b0f6-7cbc982a8954":{"type":"product","settings":{"title":"","product":"organic-matcha","text_color":"text-dark","bg_color":"#f4f5f5"}}},"block_order":["template--14579216351314__64bf0b68-811d-4c3e-b724-903e8426a57d-text-1","b800bc70-11cd-4ae0-b0f6-7cbc982a8954"],"settings":{"height":"screen-height-one-half","padding":false,"padding_bottom":false,"borders":false,"wrapper":false}},"165670732012ee94a8":{"type":"section-image-with-text","blocks":{"1656707320590877f7-1":{"type":"text","settings":{"content_settings":"","preheading":"About Our Tea Partner","title":"Silk Road Teas","text":"<p>Silk Road Teas specializes in sourcing rare and artisan teas – single origin varieties of white, green, oolong, black and Pu-erh as well as a wide selection of tisanes and Certified Organic options. Purchased early in the spring harvest season, the teas they source are full-leaf with pronounced flavors. Silk Road customers know they consistently enjoy the finest teas of the season.<br\/><br\/>Each harvest season, this team travels in the tea-rich provinces of China, visiting farms, out-of-the-way markets and specialty tea companies to find organic and conventional teas that offer customers a distinctive taste experience. You will taste the difference!<br\/><br\/><\/p>","preheading_size":"h3","heading_size":"h3","text_size":2,"text_columns":1,"align_text":"text-left","padding":"brick__block__text--center-medium","padding_top":"","content_vertical_position":"","text_color":"text-dark","preheading_color":"#ed1c24","heading_color":"#000000","bg_color":"#ffffff","button_text":"","button_url":"","button_color":"btn--neutral","button_style":"hero__btn btn btn--large btn--outline"}},"1656707320590877f7-0":{"type":"image","settings":{"image":"shopify:\/\/shop_images\/tea-campaign-page.jpg","image_with":"section-one-half","bg_position":"center-center","margin_left":10,"margin_right":10,"overlay_opacity":0,"overlay_color":"#000000","text_under_image":false,"title":"","heading_size":"h3","description":"","flex_align":"align--middle-center","text_color":"text-light","transparent":true,"link_text":"","product_for_link":"","btn_text_transform":"uppercase","link":"https:\/\/www.womenincoffee.org\/","button_color":"btn--white","button_style":"hero__btn btn btn--large btn--outline caps"}}},"block_order":["1656707320590877f7-1","1656707320590877f7-0"],"settings":{"height":"fifty-height-hero","padding":"brick--margin-top","borders":false,"wrapper":false}},"1657008335ad614f6d":{"type":"section-recommended-products","settings":{"heading":"shop the holiday collection","default_collection":"","product_list":[]}},"cs_flex_image_text_jKDNcw":{"type":"cs-flex-image-text","blocks":{"text_mD3dWj":{"type":"text","settings":{"text":"Drinking good coffee"}},"image_LtkYw8":{"type":"image","settings":{"image":"shopify:\/\/shop_images\/EQ_Tiger_RED_916f6202-6346-4792-8532-ae1495615b30.png"}},"text_bC49eQ":{"type":"text","settings":{"text":"leads to good things."}}},"block_order":["text_mD3dWj","image_LtkYw8","text_bC49eQ"],"name":"CS Flex Image with Text","settings":{"section_background":"","section_font_color":"#ed1c24","top_margin":0,"bottom_margin":0,"top_padding":5,"bottom_padding":2}}},"order":["07e54947-126d-4349-bed2-ca49061ccfbc","d15c6356-a29e-4356-8833-03255b28a516","64bf0b68-811d-4c3e-b724-903e8426a57d","165670732012ee94a8","1657008335ad614f6d","cs_flex_image_text_jKDNcw"]}
+{
+  "sections": {
+    "07e54947-126d-4349-bed2-ca49061ccfbc": {
+      "type": "section-hero",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/dragon_well_homepage4__19042-1.jpg",
+        "mobile_image": "shopify:\/\/shop_images\/dragon_well_homepage4__19042-1.jpg",
+        "bg_position": "center-center",
+        "height": "screen-height-one-half",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "title": "Artisan Teas",
+        "description": "Loose Leaf Tea, Sachets, & Matcha |  Curated by Equator",
+        "flex_align": "align--middle-center",
+        "text_color": "text-dark",
+        "transparent": false,
+        "link_text": "",
+        "link": "",
+        "button_color": "btn--white",
+        "button_style": "hero__btn btn btn--large btn--outline caps"
+      }
+    },
+    "d15c6356-a29e-4356-8833-03255b28a516": {
+      "type": "section-collection",
+      "settings": {
+        "heading": "Organic Tea Sachets",
+        "description": "<p>Enjoy world-class tea with single serving convenience of Silk Road Tea sachets: biodegradable cornstarch sachets with all Certified Organic teas.<\/p>",
+        "text_alignment": "center",
+        "link_text": "SHOP THE COLLECTION",
+        "link_url": "shopify:\/\/collections\/organic-tea",
+        "button_color": "btn--link",
+        "button_style": "hero__btn btn btn--input btn--outline caps",
+        "featured_collection": "organic-tea",
+        "grid": 3,
+        "rows": 2,
+        "layout_mobile": "carousel"
+      }
+    },
+    "64bf0b68-811d-4c3e-b724-903e8426a57d": {
+      "type": "section-custom-content",
+      "blocks": {
+        "template--14579216351314__64bf0b68-811d-4c3e-b724-903e8426a57d-text-1": {
+          "type": "text",
+          "settings": {
+            "subheading": "Now Available",
+            "title": "Organic Matcha",
+            "text": "<p>Our Ceremonial Matcha is made from the tender young leaves of shaded tea plants, crafted by a family of tea artisans in Shizouka, Japan.<\/p>",
+            "text_size": 2,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "text_color": "text-dark",
+            "bg_color": "#f4f5f5",
+            "button_text": "Order Now",
+            "button_url": "shopify:\/\/products\/organic-matcha",
+            "button_color": "btn--primary",
+            "button_style": "hero__btn btn btn--large btn--outline"
+          }
+        },
+        "b800bc70-11cd-4ae0-b0f6-7cbc982a8954": {
+          "type": "product",
+          "settings": {
+            "title": "",
+            "product": "organic-matcha",
+            "text_color": "text-dark",
+            "bg_color": "#f4f5f5"
+          }
+        }
+      },
+      "block_order": [
+        "template--14579216351314__64bf0b68-811d-4c3e-b724-903e8426a57d-text-1",
+        "b800bc70-11cd-4ae0-b0f6-7cbc982a8954"
+      ],
+      "settings": {
+        "height": "screen-height-one-half",
+        "padding": false,
+        "padding_bottom": false,
+        "borders": false,
+        "wrapper": false
+      }
+    },
+    "165670732012ee94a8": {
+      "type": "section-image-with-text",
+      "blocks": {
+        "1656707320590877f7-1": {
+          "type": "text",
+          "settings": {
+            "content_settings": "",
+            "preheading": "About Our Tea Partner",
+            "title": "Silk Road Teas",
+            "text": "<p>Silk Road Teas specializes in sourcing rare and artisan teas – single origin varieties of white, green, oolong, black and Pu-erh as well as a wide selection of tisanes and Certified Organic options. Purchased early in the spring harvest season, the teas they source are full-leaf with pronounced flavors. Silk Road customers know they consistently enjoy the finest teas of the season.<br\/><br\/>Each harvest season, this team travels in the tea-rich provinces of China, visiting farms, out-of-the-way markets and specialty tea companies to find organic and conventional teas that offer customers a distinctive taste experience. You will taste the difference!<br\/><br\/><\/p>",
+            "preheading_size": "h3",
+            "heading_size": "h3",
+            "text_size": 2,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "padding": "brick__block__text--center-medium",
+            "padding_top": "",
+            "content_vertical_position": "",
+            "text_color": "text-dark",
+            "preheading_color": "#ed1c24",
+            "heading_color": "#000000",
+            "bg_color": "#ffffff",
+            "button_text": "",
+            "button_url": "",
+            "button_color": "btn--neutral",
+            "button_style": "hero__btn btn btn--large btn--outline"
+          }
+        },
+        "1656707320590877f7-0": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/tea-campaign-page.jpg",
+            "image_with": "section-one-half",
+            "bg_position": "center-center",
+            "margin_left": 10,
+            "margin_right": 10,
+            "overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "text_under_image": false,
+            "title": "",
+            "heading_size": "h3",
+            "description": "",
+            "flex_align": "align--middle-center",
+            "text_color": "text-light",
+            "transparent": true,
+            "link_text": "",
+            "product_for_link": "",
+            "btn_text_transform": "uppercase",
+            "link": "https:\/\/www.womenincoffee.org\/",
+            "button_color": "btn--white",
+            "button_style": "hero__btn btn btn--large btn--outline caps"
+          }
+        }
+      },
+      "block_order": [
+        "1656707320590877f7-1",
+        "1656707320590877f7-0"
+      ],
+      "settings": {
+        "height": "fifty-height-hero",
+        "padding": "brick--margin-top",
+        "borders": false,
+        "wrapper": false
+      }
+    },
+    "1657008335ad614f6d": {
+      "type": "section-recommended-products",
+      "settings": {
+        "heading": "shop the holiday collection",
+        "default_collection": "",
+        "product_list": []
+      }
+    },
+    "cs_flex_image_text_jKDNcw": {
+      "type": "cs-flex-image-text",
+      "blocks": {
+        "text_mD3dWj": {
+          "type": "text",
+          "settings": {
+            "text": "Drinking good coffee"
+          }
+        },
+        "image_LtkYw8": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/EQ_Tiger_RED_916f6202-6346-4792-8532-ae1495615b30.png"
+          }
+        },
+        "text_bC49eQ": {
+          "type": "text",
+          "settings": {
+            "text": "leads to good things."
+          }
+        }
+      },
+      "block_order": [
+        "text_mD3dWj",
+        "image_LtkYw8",
+        "text_bC49eQ"
+      ],
+      "name": "CS Flex Image with Text",
+      "settings": {
+        "section_background": "",
+        "section_font_color": "#ed1c24",
+        "top_margin": 0,
+        "bottom_margin": 0,
+        "top_padding": 5,
+        "bottom_padding": 2
+      }
+    }
+  },
+  "order": [
+    "07e54947-126d-4349-bed2-ca49061ccfbc",
+    "d15c6356-a29e-4356-8833-03255b28a516",
+    "64bf0b68-811d-4c3e-b724-903e8426a57d",
+    "165670732012ee94a8",
+    "1657008335ad614f6d",
+    "cs_flex_image_text_jKDNcw"
+  ]
+}

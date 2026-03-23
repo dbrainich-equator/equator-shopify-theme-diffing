@@ -1,1 +1,254 @@
-{"sections":{"hero":{"type":"collection-image-with-title","settings":{"show_title":true,"show_description":true,"text_color":"text-light","flex_align":"align--middle-center","transparent":true,"show_image":true,"banner_layout":"overlay","height":"two-fifty-height-hero","overlay_opacity":50,"overlay_color":"#000000"}},"1657265233c9f3aaba":{"type":"subcollections","disabled":true,"settings":{"section_heading":"{{ collection.metafields.custom.subcollections_heading.value }}","bg_color":"#f4f5f5","section_text":"<p>{{ collection.metafields.custom.subcollection_text | metafield_tag }}<\/p>"}},"main":{"type":"collection","blocks":{"f45a361c-1ace-4e97-ba2f-a2e483821d2e":{"type":"featured_image","disabled":true,"settings":{"featured_image_index":"8","featured_image_bg_position":"center-center","featured_heading":"","featured_text":"","featured_button_text":"","featured_button_link":"shopify:\/\/pages\/equator-subscriptions","featured_color_text":"#ffffff","featured_color_overlay":"#222222","featured_overlay_opacity":0}},"3003df6b-a819-4bcd-ac79-e02f85fbd907":{"type":"featured_image","disabled":true,"settings":{"featured_image_index":"{{ collection.metafields.custom.banner_position_2.value }}","featured_image":"{{ collection.metafields.custom.banner_image_2.value }}","featured_image_bg_position":"center-center","featured_heading":"{{ collection.metafields.custom.banner_heading_2.value }}","featured_text":"<p>{{ collection.metafields.custom.banner_text_2 | metafield_tag }}<\/p>","featured_button_text":"","featured_button_link":"{{ collection.metafields.custom.banner_link_2.value }}","featured_color_text":"#ffffff","featured_color_overlay":"#222222","featured_overlay_opacity":0}}},"block_order":["f45a361c-1ace-4e97-ba2f-a2e483821d2e","3003df6b-a819-4bcd-ac79-e02f85fbd907"],"settings":{"enable_sort":true,"enable_filters":false,"show_result_quantity":true,"filter_layout":"slide-out","grid":3,"grid_mobile":"1","product_limit":50}},"section_image_with_text_D8mCnq":{"type":"section-image-with-text","blocks":{"text_hJRAaK":{"type":"text","settings":{"content_settings":"","preheading":"","title":"How to Brew","text":"<p>Discover and learn about the right brewing technique for you.<\/p>","preheading_size":"h6","heading_size":"h2","text_size":3,"text_columns":1,"align_text":"text-left","padding":"","padding_top":"","content_vertical_position":"","text_color":"text-dark","preheading_color":"#000000","heading_color":"#000000","bg_color":"#ffffff","button_text":"brew guides","button_url":"shopify:\/\/pages\/brew-guides","button_color":"btn--primary","button_style":"hero__btn btn btn--large"}},"image_nKwgt8":{"type":"image","settings":{"image":"shopify:\/\/shop_images\/Brew-Guides-Equator-Coffees-NAV.jpg","image_with":"section-one-half","bg_position":"center-center","margin_left":0,"margin_right":0,"overlay_opacity":0,"overlay_color":"#000","text_under_image":false,"title":"","heading_size":"h1","description":"","flex_align":"align--middle-center","text_color":"text-light","transparent":true,"link_text":"","product_for_link":"","btn_text_transform":"uppercase","link":"","button_color":"btn--white","button_style":"hero__btn btn btn--large btn--outline caps"}}},"block_order":["text_hJRAaK","image_nKwgt8"],"name":"Image with text","settings":{"height":"image-height","padding":"none","borders":false,"wrapper":false}},"section_image_with_text_4H7M6C":{"type":"section-image-with-text","blocks":{"image_Ead69z":{"type":"image","settings":{"image":"shopify:\/\/shop_images\/20240228_Core_Pack_Shoot-0681_SUBCRIPTION_2.jpg","image_with":"section-one-half","bg_position":"center-center","margin_left":0,"margin_right":0,"overlay_opacity":0,"overlay_color":"#000","text_under_image":false,"title":"","heading_size":"h1","description":"","flex_align":"align--middle-center","text_color":"text-light","transparent":true,"link_text":"","product_for_link":"","btn_text_transform":"uppercase","link":"","button_color":"btn--white","button_style":"hero__btn btn btn--large btn--outline caps"}},"text_waAMth":{"type":"text","settings":{"content_settings":"","preheading":"","title":"Subscribe & Save","text":"<p>Subscribe to your favorite coffee and start saving on every bag.<\/p>","preheading_size":"h6","heading_size":"h2","text_size":3,"text_columns":1,"align_text":"text-left","padding":"","padding_top":"","content_vertical_position":"","text_color":"text-dark","preheading_color":"#000000","heading_color":"#000000","bg_color":"#ffffff","button_text":"subscribe & save","button_url":"shopify:\/\/pages\/equator-subscriptions","button_color":"btn--primary","button_style":"hero__btn btn btn--large"}}},"block_order":["image_Ead69z","text_waAMth"],"name":"Image with text","settings":{"height":"image-height","padding":"none","borders":false,"wrapper":false}},"cs_flex_image_text_6HpHdn":{"type":"cs-flex-image-text","blocks":{"text_Tarhxd":{"type":"text","settings":{"text":"Drinking good coffee"}},"image_L4fJwV":{"type":"image","settings":{"image":"shopify:\/\/shop_images\/EQ_Tiger_RED_916f6202-6346-4792-8532-ae1495615b30.png"}},"text_K4YWNT":{"type":"text","settings":{"text":"leads to good things."}}},"block_order":["text_Tarhxd","image_L4fJwV","text_K4YWNT"],"name":"CS Flex Image with Text","settings":{"section_background":"","section_font_color":"#ed1c24","top_margin":0,"bottom_margin":0,"top_padding":5,"bottom_padding":2}}},"order":["hero","1657265233c9f3aaba","main","section_image_with_text_D8mCnq","section_image_with_text_4H7M6C","cs_flex_image_text_6HpHdn"]}
+{
+  "sections": {
+    "hero": {
+      "type": "collection-image-with-title",
+      "settings": {
+        "show_title": true,
+        "show_description": true,
+        "text_color": "text-light",
+        "flex_align": "align--middle-center",
+        "transparent": true,
+        "show_image": true,
+        "banner_layout": "overlay",
+        "height": "two-fifty-height-hero",
+        "overlay_opacity": 50,
+        "overlay_color": "#000000"
+      }
+    },
+    "1657265233c9f3aaba": {
+      "type": "subcollections",
+      "disabled": true,
+      "settings": {
+        "section_heading": "{{ collection.metafields.custom.subcollections_heading.value }}",
+        "bg_color": "#f4f5f5",
+        "section_text": "<p>{{ collection.metafields.custom.subcollection_text | metafield_tag }}<\/p>"
+      }
+    },
+    "main": {
+      "type": "collection",
+      "blocks": {
+        "f45a361c-1ace-4e97-ba2f-a2e483821d2e": {
+          "type": "featured_image",
+          "disabled": true,
+          "settings": {
+            "featured_image_index": "8",
+            "featured_image_bg_position": "center-center",
+            "featured_heading": "",
+            "featured_text": "",
+            "featured_button_text": "",
+            "featured_button_link": "shopify:\/\/pages\/equator-subscriptions",
+            "featured_color_text": "#ffffff",
+            "featured_color_overlay": "#222222",
+            "featured_overlay_opacity": 0
+          }
+        },
+        "3003df6b-a819-4bcd-ac79-e02f85fbd907": {
+          "type": "featured_image",
+          "disabled": true,
+          "settings": {
+            "featured_image_index": "{{ collection.metafields.custom.banner_position_2.value }}",
+            "featured_image": "{{ collection.metafields.custom.banner_image_2.value }}",
+            "featured_image_bg_position": "center-center",
+            "featured_heading": "{{ collection.metafields.custom.banner_heading_2.value }}",
+            "featured_text": "<p>{{ collection.metafields.custom.banner_text_2 | metafield_tag }}<\/p>",
+            "featured_button_text": "",
+            "featured_button_link": "{{ collection.metafields.custom.banner_link_2.value }}",
+            "featured_color_text": "#ffffff",
+            "featured_color_overlay": "#222222",
+            "featured_overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "f45a361c-1ace-4e97-ba2f-a2e483821d2e",
+        "3003df6b-a819-4bcd-ac79-e02f85fbd907"
+      ],
+      "settings": {
+        "enable_sort": true,
+        "enable_filters": false,
+        "show_result_quantity": true,
+        "filter_layout": "slide-out",
+        "grid": 3,
+        "grid_mobile": "1",
+        "product_limit": 50
+      }
+    },
+    "section_image_with_text_D8mCnq": {
+      "type": "section-image-with-text",
+      "blocks": {
+        "text_hJRAaK": {
+          "type": "text",
+          "settings": {
+            "content_settings": "",
+            "preheading": "",
+            "title": "How to Brew",
+            "text": "<p>Discover and learn about the right brewing technique for you.<\/p>",
+            "preheading_size": "h6",
+            "heading_size": "h2",
+            "text_size": 3,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "padding": "",
+            "padding_top": "",
+            "content_vertical_position": "",
+            "text_color": "text-dark",
+            "preheading_color": "#000000",
+            "heading_color": "#000000",
+            "bg_color": "#ffffff",
+            "button_text": "brew guides",
+            "button_url": "shopify:\/\/pages\/brew-guides",
+            "button_color": "btn--primary",
+            "button_style": "hero__btn btn btn--large"
+          }
+        },
+        "image_nKwgt8": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Brew-Guides-Equator-Coffees-NAV.jpg",
+            "image_with": "section-one-half",
+            "bg_position": "center-center",
+            "margin_left": 0,
+            "margin_right": 0,
+            "overlay_opacity": 0,
+            "overlay_color": "#000",
+            "text_under_image": false,
+            "title": "",
+            "heading_size": "h1",
+            "description": "",
+            "flex_align": "align--middle-center",
+            "text_color": "text-light",
+            "transparent": true,
+            "link_text": "",
+            "product_for_link": "",
+            "btn_text_transform": "uppercase",
+            "link": "",
+            "button_color": "btn--white",
+            "button_style": "hero__btn btn btn--large btn--outline caps"
+          }
+        }
+      },
+      "block_order": [
+        "text_hJRAaK",
+        "image_nKwgt8"
+      ],
+      "name": "Image with text",
+      "settings": {
+        "height": "image-height",
+        "padding": "none",
+        "borders": false,
+        "wrapper": false
+      }
+    },
+    "section_image_with_text_4H7M6C": {
+      "type": "section-image-with-text",
+      "blocks": {
+        "image_Ead69z": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/20240228_Core_Pack_Shoot-0681_SUBCRIPTION_2.jpg",
+            "image_with": "section-one-half",
+            "bg_position": "center-center",
+            "margin_left": 0,
+            "margin_right": 0,
+            "overlay_opacity": 0,
+            "overlay_color": "#000",
+            "text_under_image": false,
+            "title": "",
+            "heading_size": "h1",
+            "description": "",
+            "flex_align": "align--middle-center",
+            "text_color": "text-light",
+            "transparent": true,
+            "link_text": "",
+            "product_for_link": "",
+            "btn_text_transform": "uppercase",
+            "link": "",
+            "button_color": "btn--white",
+            "button_style": "hero__btn btn btn--large btn--outline caps"
+          }
+        },
+        "text_waAMth": {
+          "type": "text",
+          "settings": {
+            "content_settings": "",
+            "preheading": "",
+            "title": "Subscribe & Save",
+            "text": "<p>Subscribe to your favorite coffee and start saving on every bag.<\/p>",
+            "preheading_size": "h6",
+            "heading_size": "h2",
+            "text_size": 3,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "padding": "",
+            "padding_top": "",
+            "content_vertical_position": "",
+            "text_color": "text-dark",
+            "preheading_color": "#000000",
+            "heading_color": "#000000",
+            "bg_color": "#ffffff",
+            "button_text": "subscribe & save",
+            "button_url": "shopify:\/\/pages\/equator-subscriptions",
+            "button_color": "btn--primary",
+            "button_style": "hero__btn btn btn--large"
+          }
+        }
+      },
+      "block_order": [
+        "image_Ead69z",
+        "text_waAMth"
+      ],
+      "name": "Image with text",
+      "settings": {
+        "height": "image-height",
+        "padding": "none",
+        "borders": false,
+        "wrapper": false
+      }
+    },
+    "cs_flex_image_text_6HpHdn": {
+      "type": "cs-flex-image-text",
+      "blocks": {
+        "text_Tarhxd": {
+          "type": "text",
+          "settings": {
+            "text": "Drinking good coffee"
+          }
+        },
+        "image_L4fJwV": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/EQ_Tiger_RED_916f6202-6346-4792-8532-ae1495615b30.png"
+          }
+        },
+        "text_K4YWNT": {
+          "type": "text",
+          "settings": {
+            "text": "leads to good things."
+          }
+        }
+      },
+      "block_order": [
+        "text_Tarhxd",
+        "image_L4fJwV",
+        "text_K4YWNT"
+      ],
+      "name": "CS Flex Image with Text",
+      "settings": {
+        "section_background": "",
+        "section_font_color": "#ed1c24",
+        "top_margin": 0,
+        "bottom_margin": 0,
+        "top_padding": 5,
+        "bottom_padding": 2
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "1657265233c9f3aaba",
+    "main",
+    "section_image_with_text_D8mCnq",
+    "section_image_with_text_4H7M6C",
+    "cs_flex_image_text_6HpHdn"
+  ]
+}

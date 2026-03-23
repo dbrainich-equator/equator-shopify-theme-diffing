@@ -1,1 +1,56 @@
-{"sections":{"main":{"type":"customer-addresses","blocks":{"account":{"type":"account","settings":{}},"email":{"type":"email","settings":{"title":"Support","link":""}}},"block_order":["account","email"],"settings":{}},"91c5dae2-8851-4200-96c0-17b4bd370398":{"type":"section-rich-text","settings":{"preheading":"","title":"","text":"","preheading_size":"h6","heading_size":"h4","text_size":2,"blocks_heading_size":2,"text_columns":1,"align_text":"text-center","button_text":"","button_url":"","button_color":"btn--neutral","button_style":"caps--large","height":"margin--medium","width":"wrapper","paddings":"60px","headings_transform":"uppercase","headings_weight":"bold","preheading_color":"#000000","heading_color":"#000000","text_color":"text-dark","bg_color":"#ffffff"}}},"order":["main","91c5dae2-8851-4200-96c0-17b4bd370398"]}
+{
+  "sections": {
+    "main": {
+      "type": "customer-addresses",
+      "blocks": {
+        "account": {
+          "type": "account",
+          "settings": {}
+        },
+        "email": {
+          "type": "email",
+          "settings": {
+            "title": "Support",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "account",
+        "email"
+      ],
+      "settings": {}
+    },
+    "91c5dae2-8851-4200-96c0-17b4bd370398": {
+      "type": "section-rich-text",
+      "settings": {
+        "preheading": "",
+        "title": "",
+        "text": "",
+        "preheading_size": "h6",
+        "heading_size": "h4",
+        "text_size": 2,
+        "blocks_heading_size": 2,
+        "text_columns": 1,
+        "align_text": "text-center",
+        "button_text": "",
+        "button_url": "",
+        "button_color": "btn--neutral",
+        "button_style": "caps--large",
+        "height": "margin--medium",
+        "width": "wrapper",
+        "paddings": "60px",
+        "headings_transform": "uppercase",
+        "headings_weight": "bold",
+        "preheading_color": "#000000",
+        "heading_color": "#000000",
+        "text_color": "text-dark",
+        "bg_color": "#ffffff"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "91c5dae2-8851-4200-96c0-17b4bd370398"
+  ]
+}
